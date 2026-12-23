@@ -1,0 +1,291 @@
+{
+ "note": "Frozen 2026-12-14 before cross-level evaluation. Development on L4 only: runs A1 (4 configs), A1c (4), A2 (3) = 11 configs; dev_log.csv. Primary chosen by best L4 nested-CV accuracy.",
+ "primary": "N_mlp",
+ "seeds": [
+  0,
+  1,
+  2
+ ],
+ "selection": "5-fold CV over all 100 L4 sources: choose config and epochs by minimum mean validation Plackett-Luce loss; refit 3 seeds on all 100; average scores.",
+ "candidates": {
+  "N_mlp": {
+   "desc": "DreamSim-anchored linear over 14 scalars + MLP residual on 5 projected embedding branches",
+   "grid": [
+    {
+     "loss": "pl",
+     "lr": 0.001,
+     "bs": 64,
+     "epochs": 60,
+     "k": 16,
+     "cols": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+     ],
+     "branches": [
+      "ds0",
+      "ds1",
+      "ds2",
+      "dino",
+      "clip"
+     ],
+     "hidden": [
+      64
+     ],
+     "act": "gelu",
+     "drop": 0.2,
+     "lam": 0.001,
+     "wd": 0.01
+    },
+    {
+     "loss": "pl",
+     "lr": 0.001,
+     "bs": 64,
+     "epochs": 60,
+     "k": 16,
+     "cols": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+     ],
+     "branches": [
+      "ds0",
+      "ds1",
+      "ds2",
+      "dino",
+      "clip"
+     ],
+     "hidden": [
+      64
+     ],
+     "act": "gelu",
+     "drop": 0.2,
+     "lam": 0.001,
+     "wd": 0.1
+    },
+    {
+     "loss": "pl",
+     "lr": 0.001,
+     "bs": 64,
+     "epochs": 60,
+     "k": 16,
+     "cols": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+     ],
+     "branches": [
+      "ds0",
+      "ds1",
+      "ds2",
+      "dino",
+      "clip"
+     ],
+     "hidden": [
+      64
+     ],
+     "act": "gelu",
+     "drop": 0.2,
+     "lam": 0.001,
+     "wd": 1.0
+    }
+   ]
+  },
+  "N_lin14": {
+   "desc": "DreamSim-anchored linear over 14 scalars",
+   "grid": [
+    {
+     "loss": "pl",
+     "lr": 0.01,
+     "bs": 64,
+     "epochs": 60,
+     "k": 0,
+     "cols": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+     ],
+     "lam": 1.0
+    },
+    {
+     "loss": "pl",
+     "lr": 0.01,
+     "bs": 64,
+     "epochs": 60,
+     "k": 0,
+     "cols": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+     ],
+     "lam": 0.1
+    },
+    {
+     "loss": "pl",
+     "lr": 0.01,
+     "bs": 64,
+     "epochs": 60,
+     "k": 0,
+     "cols": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+     ],
+     "lam": 0.01
+    },
+    {
+     "loss": "pl",
+     "lr": 0.01,
+     "bs": 64,
+     "epochs": 60,
+     "k": 0,
+     "cols": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+     ],
+     "lam": 0.001
+    }
+   ]
+  },
+  "N_ds3": {
+   "desc": "DreamSim-Q + DINOv2, CLIP, LPIPS-Q (linear scorer metrics)",
+   "grid": [
+    {
+     "loss": "pl",
+     "lr": 0.01,
+     "bs": 64,
+     "epochs": 60,
+     "k": 0,
+     "cols": [
+      0,
+      4,
+      5,
+      14
+     ],
+     "lam": 1.0
+    },
+    {
+     "loss": "pl",
+     "lr": 0.01,
+     "bs": 64,
+     "epochs": 60,
+     "k": 0,
+     "cols": [
+      0,
+      4,
+      5,
+      14
+     ],
+     "lam": 0.1
+    },
+    {
+     "loss": "pl",
+     "lr": 0.01,
+     "bs": 64,
+     "epochs": 60,
+     "k": 0,
+     "cols": [
+      0,
+      4,
+      5,
+      14
+     ],
+     "lam": 0.01
+    },
+    {
+     "loss": "pl",
+     "lr": 0.01,
+     "bs": 64,
+     "epochs": 60,
+     "k": 0,
+     "cols": [
+      0,
+      4,
+      5,
+      14
+     ],
+     "lam": 0.001
+    }
+   ]
+  }
+ },
+ "evaluation": "X3 crosslevel27, 108 tasks; references consensus3 and consensus_non_author primary; reference ties excluded; predicted ties 0.5; X3 bootstrap draws (2000)."
+}

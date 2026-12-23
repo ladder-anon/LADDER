@@ -1,0 +1,751 @@
+scope,ladder_level,metric_name,metric_direction,valid_pair_count,valid_source_image_count,estimator_type,point_estimate,ci_95_lower,ci_95_upper,n_bootstrap,effective_bootstrap_draws,bootstrap_seed
+combination:doubao_chat_doubao-seed-2-0-mini-260428/ernie,L1,CLIP,higher_is_better,0,0,cluster_macro_mean,NA,NA (insufficient_clusters),NA (insufficient_clusters),2000,0,20260724
+combination:doubao_chat_doubao-seed-2-0-mini-260428/ernie,L1,CLIP,higher_is_better,0,0,pair_micro_mean,NA,NA (insufficient_clusters),NA (insufficient_clusters),2000,0,20260724
+combination:doubao_chat_doubao-seed-2-0-mini-260428/ernie,L1,DINOv2,higher_is_better,0,0,cluster_macro_mean,NA,NA (insufficient_clusters),NA (insufficient_clusters),2000,0,20260724
+combination:doubao_chat_doubao-seed-2-0-mini-260428/ernie,L1,DINOv2,higher_is_better,0,0,pair_micro_mean,NA,NA (insufficient_clusters),NA (insufficient_clusters),2000,0,20260724
+combination:doubao_chat_doubao-seed-2-0-mini-260428/ernie,L1,LPIPS-Q,higher_is_better,0,0,cluster_macro_mean,NA,NA (insufficient_clusters),NA (insufficient_clusters),2000,0,20260724
+combination:doubao_chat_doubao-seed-2-0-mini-260428/ernie,L1,LPIPS-Q,higher_is_better,0,0,pair_micro_mean,NA,NA (insufficient_clusters),NA (insufficient_clusters),2000,0,20260724
+combination:doubao_chat_doubao-seed-2-0-mini-260428/ernie,L1-L3,CLIP,higher_is_better,94,50,cluster_macro_mean,0.053438655933718,0.03797867951054704,0.07006115587548564,2000,2000,20260724
+combination:doubao_chat_doubao-seed-2-0-mini-260428/ernie,L1-L3,CLIP,higher_is_better,94,50,pair_micro_mean,0.05525934149001914,0.03923708593726278,0.0719168401771363,2000,2000,20260724
+combination:doubao_chat_doubao-seed-2-0-mini-260428/ernie,L1-L3,DINOv2,higher_is_better,94,50,cluster_macro_mean,0.11092093784360939,0.06708245733849418,0.15303027944606779,2000,2000,20260724
+combination:doubao_chat_doubao-seed-2-0-mini-260428/ernie,L1-L3,DINOv2,higher_is_better,94,50,pair_micro_mean,0.1169850242457679,0.07154675814243293,0.15917460546556364,2000,2000,20260724
+combination:doubao_chat_doubao-seed-2-0-mini-260428/ernie,L1-L3,LPIPS-Q,higher_is_better,94,50,cluster_macro_mean,0.0326121440692981,0.017084645267475867,0.04960410162180474,2000,2000,20260724
+combination:doubao_chat_doubao-seed-2-0-mini-260428/ernie,L1-L3,LPIPS-Q,higher_is_better,94,50,pair_micro_mean,0.03503452292350853,0.01848380656375762,0.05238114750594511,2000,2000,20260724
+combination:doubao_chat_doubao-seed-2-0-mini-260428/ernie,L2,CLIP,higher_is_better,44,44,cluster_macro_mean,0.08081874294954706,0.05371921846499244,0.10608321027699516,2000,2000,20260724
+combination:doubao_chat_doubao-seed-2-0-mini-260428/ernie,L2,CLIP,higher_is_better,44,44,pair_micro_mean,0.08081874294954706,0.05371921846499244,0.10608321027699516,2000,2000,20260724
+combination:doubao_chat_doubao-seed-2-0-mini-260428/ernie,L2,DINOv2,higher_is_better,44,44,cluster_macro_mean,0.1804647716085519,0.11447483714213962,0.2423448515260463,2000,2000,20260724
+combination:doubao_chat_doubao-seed-2-0-mini-260428/ernie,L2,DINOv2,higher_is_better,44,44,pair_micro_mean,0.1804647716085519,0.11447483714213962,0.2423448515260463,2000,2000,20260724
+combination:doubao_chat_doubao-seed-2-0-mini-260428/ernie,L2,LPIPS-Q,higher_is_better,44,44,cluster_macro_mean,0.04232599651037761,0.018730831033569744,0.06687914903419263,2000,2000,20260724
+combination:doubao_chat_doubao-seed-2-0-mini-260428/ernie,L2,LPIPS-Q,higher_is_better,44,44,pair_micro_mean,0.04232599651037761,0.018730831033569744,0.06687914903419263,2000,2000,20260724
+combination:doubao_chat_doubao-seed-2-0-mini-260428/ernie,L3,CLIP,higher_is_better,50,50,cluster_macro_mean,0.03276706820563455,0.014983567000993687,0.05111552413203393,2000,2000,20260724
+combination:doubao_chat_doubao-seed-2-0-mini-260428/ernie,L3,CLIP,higher_is_better,50,50,pair_micro_mean,0.03276706820563455,0.014983567000993687,0.05111552413203393,2000,2000,20260724
+combination:doubao_chat_doubao-seed-2-0-mini-260428/ernie,L3,DINOv2,higher_is_better,50,50,cluster_macro_mean,0.06112284656651795,0.014824522058643375,0.10518291665411125,2000,2000,20260724
+combination:doubao_chat_doubao-seed-2-0-mini-260428/ernie,L3,DINOv2,higher_is_better,50,50,pair_micro_mean,0.06112284656651795,0.014824522058643375,0.10518291665411125,2000,2000,20260724
+combination:doubao_chat_doubao-seed-2-0-mini-260428/ernie,L3,LPIPS-Q,higher_is_better,50,50,cluster_macro_mean,0.028618026167063743,0.011335929557384094,0.047496439815574595,2000,2000,20260724
+combination:doubao_chat_doubao-seed-2-0-mini-260428/ernie,L3,LPIPS-Q,higher_is_better,50,50,pair_micro_mean,0.028618026167063743,0.011335929557384094,0.047496439815574595,2000,2000,20260724
+combination:doubao_chat_doubao-seed-2-0-mini-260428/ernie,L4,CLIP,higher_is_better,50,50,cluster_macro_mean,0.0,0.0,0.0,2000,2000,20260724
+combination:doubao_chat_doubao-seed-2-0-mini-260428/ernie,L4,CLIP,higher_is_better,50,50,pair_micro_mean,0.0,0.0,0.0,2000,2000,20260724
+combination:doubao_chat_doubao-seed-2-0-mini-260428/ernie,L4,DINOv2,higher_is_better,50,50,cluster_macro_mean,0.0,0.0,0.0,2000,2000,20260724
+combination:doubao_chat_doubao-seed-2-0-mini-260428/ernie,L4,DINOv2,higher_is_better,50,50,pair_micro_mean,0.0,0.0,0.0,2000,2000,20260724
+combination:doubao_chat_doubao-seed-2-0-mini-260428/ernie,L4,LPIPS-Q,higher_is_better,50,50,cluster_macro_mean,0.0,0.0,0.0,2000,2000,20260724
+combination:doubao_chat_doubao-seed-2-0-mini-260428/ernie,L4,LPIPS-Q,higher_is_better,50,50,pair_micro_mean,0.0,0.0,0.0,2000,2000,20260724
+combination:doubao_chat_doubao-seed-2-0-mini-260428/flux,L1,CLIP,higher_is_better,0,0,cluster_macro_mean,NA,NA (insufficient_clusters),NA (insufficient_clusters),2000,0,20260724
+combination:doubao_chat_doubao-seed-2-0-mini-260428/flux,L1,CLIP,higher_is_better,0,0,pair_micro_mean,NA,NA (insufficient_clusters),NA (insufficient_clusters),2000,0,20260724
+combination:doubao_chat_doubao-seed-2-0-mini-260428/flux,L1,DINOv2,higher_is_better,0,0,cluster_macro_mean,NA,NA (insufficient_clusters),NA (insufficient_clusters),2000,0,20260724
+combination:doubao_chat_doubao-seed-2-0-mini-260428/flux,L1,DINOv2,higher_is_better,0,0,pair_micro_mean,NA,NA (insufficient_clusters),NA (insufficient_clusters),2000,0,20260724
+combination:doubao_chat_doubao-seed-2-0-mini-260428/flux,L1,LPIPS-Q,higher_is_better,0,0,cluster_macro_mean,NA,NA (insufficient_clusters),NA (insufficient_clusters),2000,0,20260724
+combination:doubao_chat_doubao-seed-2-0-mini-260428/flux,L1,LPIPS-Q,higher_is_better,0,0,pair_micro_mean,NA,NA (insufficient_clusters),NA (insufficient_clusters),2000,0,20260724
+combination:doubao_chat_doubao-seed-2-0-mini-260428/flux,L1-L3,CLIP,higher_is_better,94,50,cluster_macro_mean,0.07200020465461927,0.056164199202395196,0.0888182696492611,2000,2000,20260724
+combination:doubao_chat_doubao-seed-2-0-mini-260428/flux,L1-L3,CLIP,higher_is_better,94,50,pair_micro_mean,0.07471496946685523,0.058514110209439495,0.09173596974568755,2000,2000,20260724
+combination:doubao_chat_doubao-seed-2-0-mini-260428/flux,L1-L3,DINOv2,higher_is_better,94,50,cluster_macro_mean,0.13842721889899767,0.09977083537554815,0.17913271056666485,2000,2000,20260724
+combination:doubao_chat_doubao-seed-2-0-mini-260428/flux,L1-L3,DINOv2,higher_is_better,94,50,pair_micro_mean,0.14292483846967624,0.10265014057005988,0.18392929771349886,2000,2000,20260724
+combination:doubao_chat_doubao-seed-2-0-mini-260428/flux,L1-L3,LPIPS-Q,higher_is_better,94,50,cluster_macro_mean,0.03402393029228717,0.013950786177737779,0.05241040437186868,2000,2000,20260724
+combination:doubao_chat_doubao-seed-2-0-mini-260428/flux,L1-L3,LPIPS-Q,higher_is_better,94,50,pair_micro_mean,0.036610012697393356,0.018828269660741224,0.053588437568282465,2000,2000,20260724
+combination:doubao_chat_doubao-seed-2-0-mini-260428/flux,L2,CLIP,higher_is_better,44,44,cluster_macro_mean,0.10303192382839564,0.0766336617058543,0.1294840946208137,2000,2000,20260724
+combination:doubao_chat_doubao-seed-2-0-mini-260428/flux,L2,CLIP,higher_is_better,44,44,pair_micro_mean,0.10303192382839564,0.0766336617058543,0.1294840946208137,2000,2000,20260724
+combination:doubao_chat_doubao-seed-2-0-mini-260428/flux,L2,DINOv2,higher_is_better,44,44,cluster_macro_mean,0.18403761107154093,0.12791154079728081,0.23762213851973235,2000,2000,20260724
+combination:doubao_chat_doubao-seed-2-0-mini-260428/flux,L2,DINOv2,higher_is_better,44,44,pair_micro_mean,0.18403761107154093,0.12791154079728081,0.23762213851973235,2000,2000,20260724
+combination:doubao_chat_doubao-seed-2-0-mini-260428/flux,L2,LPIPS-Q,higher_is_better,44,44,cluster_macro_mean,0.028254908933033927,0.004426032706589917,0.0521350084975284,2000,2000,20260724
+combination:doubao_chat_doubao-seed-2-0-mini-260428/flux,L2,LPIPS-Q,higher_is_better,44,44,pair_micro_mean,0.028254908933033927,0.004426032706589917,0.0521350084975284,2000,2000,20260724
+combination:doubao_chat_doubao-seed-2-0-mini-260428/flux,L3,CLIP,higher_is_better,50,50,cluster_macro_mean,0.04979604962869965,0.03267132957781825,0.06746344896204162,2000,2000,20260724
+combination:doubao_chat_doubao-seed-2-0-mini-260428/flux,L3,CLIP,higher_is_better,50,50,pair_micro_mean,0.04979604962869965,0.03267132957781825,0.06746344896204162,2000,2000,20260724
+combination:doubao_chat_doubao-seed-2-0-mini-260428/flux,L3,DINOv2,higher_is_better,50,50,cluster_macro_mean,0.10674559858003532,0.06510002212577937,0.1505457633391497,2000,2000,20260724
+combination:doubao_chat_doubao-seed-2-0-mini-260428/flux,L3,DINOv2,higher_is_better,50,50,pair_micro_mean,0.10674559858003532,0.06510002212577937,0.1505457633391497,2000,2000,20260724
+combination:doubao_chat_doubao-seed-2-0-mini-260428/flux,L3,LPIPS-Q,higher_is_better,50,50,cluster_macro_mean,0.04396250401002964,0.019485205650362252,0.06678952538775189,2000,2000,20260724
+combination:doubao_chat_doubao-seed-2-0-mini-260428/flux,L3,LPIPS-Q,higher_is_better,50,50,pair_micro_mean,0.04396250401002964,0.019485205650362252,0.06678952538775189,2000,2000,20260724
+combination:doubao_chat_doubao-seed-2-0-mini-260428/flux,L4,CLIP,higher_is_better,50,50,cluster_macro_mean,0.0,0.0,0.0,2000,2000,20260724
+combination:doubao_chat_doubao-seed-2-0-mini-260428/flux,L4,CLIP,higher_is_better,50,50,pair_micro_mean,0.0,0.0,0.0,2000,2000,20260724
+combination:doubao_chat_doubao-seed-2-0-mini-260428/flux,L4,DINOv2,higher_is_better,50,50,cluster_macro_mean,0.0,0.0,0.0,2000,2000,20260724
+combination:doubao_chat_doubao-seed-2-0-mini-260428/flux,L4,DINOv2,higher_is_better,50,50,pair_micro_mean,0.0,0.0,0.0,2000,2000,20260724
+combination:doubao_chat_doubao-seed-2-0-mini-260428/flux,L4,LPIPS-Q,higher_is_better,50,50,cluster_macro_mean,0.0,0.0,0.0,2000,2000,20260724
+combination:doubao_chat_doubao-seed-2-0-mini-260428/flux,L4,LPIPS-Q,higher_is_better,50,50,pair_micro_mean,0.0,0.0,0.0,2000,2000,20260724
+combination:doubao_chat_doubao-seed-2-0-mini-260428/qwen,L1,CLIP,higher_is_better,0,0,cluster_macro_mean,NA,NA (insufficient_clusters),NA (insufficient_clusters),2000,0,20260724
+combination:doubao_chat_doubao-seed-2-0-mini-260428/qwen,L1,CLIP,higher_is_better,0,0,pair_micro_mean,NA,NA (insufficient_clusters),NA (insufficient_clusters),2000,0,20260724
+combination:doubao_chat_doubao-seed-2-0-mini-260428/qwen,L1,DINOv2,higher_is_better,0,0,cluster_macro_mean,NA,NA (insufficient_clusters),NA (insufficient_clusters),2000,0,20260724
+combination:doubao_chat_doubao-seed-2-0-mini-260428/qwen,L1,DINOv2,higher_is_better,0,0,pair_micro_mean,NA,NA (insufficient_clusters),NA (insufficient_clusters),2000,0,20260724
+combination:doubao_chat_doubao-seed-2-0-mini-260428/qwen,L1,LPIPS-Q,higher_is_better,0,0,cluster_macro_mean,NA,NA (insufficient_clusters),NA (insufficient_clusters),2000,0,20260724
+combination:doubao_chat_doubao-seed-2-0-mini-260428/qwen,L1,LPIPS-Q,higher_is_better,0,0,pair_micro_mean,NA,NA (insufficient_clusters),NA (insufficient_clusters),2000,0,20260724
+combination:doubao_chat_doubao-seed-2-0-mini-260428/qwen,L1-L3,CLIP,higher_is_better,94,50,cluster_macro_mean,0.06947877711266505,0.04975768753753639,0.09011035176962125,2000,2000,20260724
+combination:doubao_chat_doubao-seed-2-0-mini-260428/qwen,L1-L3,CLIP,higher_is_better,94,50,pair_micro_mean,0.06974475294246833,0.049439993127319566,0.0907255774378461,2000,2000,20260724
+combination:doubao_chat_doubao-seed-2-0-mini-260428/qwen,L1-L3,DINOv2,higher_is_better,94,50,cluster_macro_mean,0.11863365452727331,0.07577466585654247,0.15980580275065343,2000,2000,20260724
+combination:doubao_chat_doubao-seed-2-0-mini-260428/qwen,L1-L3,DINOv2,higher_is_better,94,50,pair_micro_mean,0.11908465438109608,0.07316036110558619,0.1615701922360394,2000,2000,20260724
+combination:doubao_chat_doubao-seed-2-0-mini-260428/qwen,L1-L3,LPIPS-Q,higher_is_better,94,50,cluster_macro_mean,0.03761572000301669,0.019960347031444874,0.05657124291155968,2000,2000,20260724
+combination:doubao_chat_doubao-seed-2-0-mini-260428/qwen,L1-L3,LPIPS-Q,higher_is_better,94,50,pair_micro_mean,0.039874719839362555,0.02185580163577618,0.05871538322079155,2000,2000,20260724
+combination:doubao_chat_doubao-seed-2-0-mini-260428/qwen,L2,CLIP,higher_is_better,44,44,cluster_macro_mean,0.0955107335873925,0.06584508148702052,0.1262517725490251,2000,2000,20260724
+combination:doubao_chat_doubao-seed-2-0-mini-260428/qwen,L2,CLIP,higher_is_better,44,44,pair_micro_mean,0.0955107335873925,0.06584508148702052,0.1262517725490251,2000,2000,20260724
+combination:doubao_chat_doubao-seed-2-0-mini-260428/qwen,L2,DINOv2,higher_is_better,44,44,cluster_macro_mean,0.16917595293007698,0.10307378826242457,0.23217101746363739,2000,2000,20260724
+combination:doubao_chat_doubao-seed-2-0-mini-260428/qwen,L2,DINOv2,higher_is_better,44,44,pair_micro_mean,0.16917595293007698,0.10307378826242457,0.23217101746363739,2000,2000,20260724
+combination:doubao_chat_doubao-seed-2-0-mini-260428/qwen,L2,LPIPS-Q,higher_is_better,44,44,cluster_macro_mean,0.030366746474067032,0.004368805151510775,0.05488401315627631,2000,2000,20260724
+combination:doubao_chat_doubao-seed-2-0-mini-260428/qwen,L2,LPIPS-Q,higher_is_better,44,44,pair_micro_mean,0.030366746474067032,0.004368805151510775,0.05488401315627631,2000,2000,20260724
+combination:doubao_chat_doubao-seed-2-0-mini-260428/qwen,L3,CLIP,higher_is_better,50,50,cluster_macro_mean,0.04707068997493505,0.027932282259716164,0.06677187601019968,2000,2000,20260724
+combination:doubao_chat_doubao-seed-2-0-mini-260428/qwen,L3,CLIP,higher_is_better,50,50,pair_micro_mean,0.04707068997493505,0.027932282259716164,0.06677187601019968,2000,2000,20260724
+combination:doubao_chat_doubao-seed-2-0-mini-260428/qwen,L3,DINOv2,higher_is_better,50,50,cluster_macro_mean,0.07500431165799286,0.03022531017018959,0.12051687962784256,2000,2000,20260724
+combination:doubao_chat_doubao-seed-2-0-mini-260428/qwen,L3,DINOv2,higher_is_better,50,50,pair_micro_mean,0.07500431165799286,0.03022531017018959,0.12051687962784256,2000,2000,20260724
+combination:doubao_chat_doubao-seed-2-0-mini-260428/qwen,L3,LPIPS-Q,higher_is_better,50,50,cluster_macro_mean,0.04824173640082261,0.026372212586954494,0.06968934664024459,2000,2000,20260724
+combination:doubao_chat_doubao-seed-2-0-mini-260428/qwen,L3,LPIPS-Q,higher_is_better,50,50,pair_micro_mean,0.04824173640082261,0.026372212586954494,0.06968934664024459,2000,2000,20260724
+combination:doubao_chat_doubao-seed-2-0-mini-260428/qwen,L4,CLIP,higher_is_better,50,50,cluster_macro_mean,0.0,0.0,0.0,2000,2000,20260724
+combination:doubao_chat_doubao-seed-2-0-mini-260428/qwen,L4,CLIP,higher_is_better,50,50,pair_micro_mean,0.0,0.0,0.0,2000,2000,20260724
+combination:doubao_chat_doubao-seed-2-0-mini-260428/qwen,L4,DINOv2,higher_is_better,50,50,cluster_macro_mean,0.0,0.0,0.0,2000,2000,20260724
+combination:doubao_chat_doubao-seed-2-0-mini-260428/qwen,L4,DINOv2,higher_is_better,50,50,pair_micro_mean,0.0,0.0,0.0,2000,2000,20260724
+combination:doubao_chat_doubao-seed-2-0-mini-260428/qwen,L4,LPIPS-Q,higher_is_better,50,50,cluster_macro_mean,0.0,0.0,0.0,2000,2000,20260724
+combination:doubao_chat_doubao-seed-2-0-mini-260428/qwen,L4,LPIPS-Q,higher_is_better,50,50,pair_micro_mean,0.0,0.0,0.0,2000,2000,20260724
+combination:doubao_chat_doubao-seed-2-0-mini-260428/zimage,L1,CLIP,higher_is_better,0,0,cluster_macro_mean,NA,NA (insufficient_clusters),NA (insufficient_clusters),2000,0,20260724
+combination:doubao_chat_doubao-seed-2-0-mini-260428/zimage,L1,CLIP,higher_is_better,0,0,pair_micro_mean,NA,NA (insufficient_clusters),NA (insufficient_clusters),2000,0,20260724
+combination:doubao_chat_doubao-seed-2-0-mini-260428/zimage,L1,DINOv2,higher_is_better,0,0,cluster_macro_mean,NA,NA (insufficient_clusters),NA (insufficient_clusters),2000,0,20260724
+combination:doubao_chat_doubao-seed-2-0-mini-260428/zimage,L1,DINOv2,higher_is_better,0,0,pair_micro_mean,NA,NA (insufficient_clusters),NA (insufficient_clusters),2000,0,20260724
+combination:doubao_chat_doubao-seed-2-0-mini-260428/zimage,L1,LPIPS-Q,higher_is_better,0,0,cluster_macro_mean,NA,NA (insufficient_clusters),NA (insufficient_clusters),2000,0,20260724
+combination:doubao_chat_doubao-seed-2-0-mini-260428/zimage,L1,LPIPS-Q,higher_is_better,0,0,pair_micro_mean,NA,NA (insufficient_clusters),NA (insufficient_clusters),2000,0,20260724
+combination:doubao_chat_doubao-seed-2-0-mini-260428/zimage,L1-L3,CLIP,higher_is_better,94,50,cluster_macro_mean,0.058048372184228356,0.04020473025508397,0.07606304238150766,2000,2000,20260724
+combination:doubao_chat_doubao-seed-2-0-mini-260428/zimage,L1-L3,CLIP,higher_is_better,94,50,pair_micro_mean,0.059640031546988645,0.041412167068864116,0.07792190579734377,2000,2000,20260724
+combination:doubao_chat_doubao-seed-2-0-mini-260428/zimage,L1-L3,DINOv2,higher_is_better,94,50,cluster_macro_mean,0.11946255816289007,0.07520192935150465,0.16337308755718047,2000,2000,20260724
+combination:doubao_chat_doubao-seed-2-0-mini-260428/zimage,L1-L3,DINOv2,higher_is_better,94,50,pair_micro_mean,0.1247983163409685,0.07899975422762916,0.17041866424046143,2000,2000,20260724
+combination:doubao_chat_doubao-seed-2-0-mini-260428/zimage,L1-L3,LPIPS-Q,higher_is_better,94,50,cluster_macro_mean,0.02722157892905325,0.009333858008375153,0.04588234627664025,2000,2000,20260724
+combination:doubao_chat_doubao-seed-2-0-mini-260428/zimage,L1-L3,LPIPS-Q,higher_is_better,94,50,pair_micro_mean,0.029639447054966895,0.011324490203773274,0.0487982917687048,2000,2000,20260724
+combination:doubao_chat_doubao-seed-2-0-mini-260428/zimage,L2,CLIP,higher_is_better,44,44,cluster_macro_mean,0.08101155726528422,0.051526062395031866,0.11046061711125116,2000,2000,20260724
+combination:doubao_chat_doubao-seed-2-0-mini-260428/zimage,L2,CLIP,higher_is_better,44,44,pair_micro_mean,0.08101155726528422,0.051526062395031866,0.11046061711125116,2000,2000,20260724
+combination:doubao_chat_doubao-seed-2-0-mini-260428/zimage,L2,DINOv2,higher_is_better,44,44,cluster_macro_mean,0.17505560241216161,0.10310907744021298,0.24239689827829206,2000,2000,20260724
+combination:doubao_chat_doubao-seed-2-0-mini-260428/zimage,L2,DINOv2,higher_is_better,44,44,pair_micro_mean,0.17505560241216161,0.10310907744021298,0.24239689827829206,2000,2000,20260724
+combination:doubao_chat_doubao-seed-2-0-mini-260428/zimage,L2,LPIPS-Q,higher_is_better,44,44,cluster_macro_mean,0.027633263437557464,-0.0008950921832381446,0.05514366253561122,2000,2000,20260724
+combination:doubao_chat_doubao-seed-2-0-mini-260428/zimage,L2,LPIPS-Q,higher_is_better,44,44,pair_micro_mean,0.027633263437557464,-0.0008950921832381446,0.05514366253561122,2000,2000,20260724
+combination:doubao_chat_doubao-seed-2-0-mini-260428/zimage,L3,CLIP,higher_is_better,50,50,cluster_macro_mean,0.04083308891488852,0.022057762727056732,0.06058434673564009,2000,2000,20260724
+combination:doubao_chat_doubao-seed-2-0-mini-260428/zimage,L3,CLIP,higher_is_better,50,50,pair_micro_mean,0.04083308891488852,0.022057762727056732,0.06058434673564009,2000,2000,20260724
+combination:doubao_chat_doubao-seed-2-0-mini-260428/zimage,L3,DINOv2,higher_is_better,50,50,cluster_macro_mean,0.08057190459831853,0.039683536192454585,0.12326639284238296,2000,2000,20260724
+combination:doubao_chat_doubao-seed-2-0-mini-260428/zimage,L3,DINOv2,higher_is_better,50,50,pair_micro_mean,0.08057190459831853,0.039683536192454585,0.12326639284238296,2000,2000,20260724
+combination:doubao_chat_doubao-seed-2-0-mini-260428/zimage,L3,LPIPS-Q,higher_is_better,50,50,cluster_macro_mean,0.031404888638287186,0.011250958207178344,0.05252110604780164,2000,2000,20260724
+combination:doubao_chat_doubao-seed-2-0-mini-260428/zimage,L3,LPIPS-Q,higher_is_better,50,50,pair_micro_mean,0.031404888638287186,0.011250958207178344,0.05252110604780164,2000,2000,20260724
+combination:doubao_chat_doubao-seed-2-0-mini-260428/zimage,L4,CLIP,higher_is_better,50,50,cluster_macro_mean,0.0,0.0,0.0,2000,2000,20260724
+combination:doubao_chat_doubao-seed-2-0-mini-260428/zimage,L4,CLIP,higher_is_better,50,50,pair_micro_mean,0.0,0.0,0.0,2000,2000,20260724
+combination:doubao_chat_doubao-seed-2-0-mini-260428/zimage,L4,DINOv2,higher_is_better,50,50,cluster_macro_mean,0.0,0.0,0.0,2000,2000,20260724
+combination:doubao_chat_doubao-seed-2-0-mini-260428/zimage,L4,DINOv2,higher_is_better,50,50,pair_micro_mean,0.0,0.0,0.0,2000,2000,20260724
+combination:doubao_chat_doubao-seed-2-0-mini-260428/zimage,L4,LPIPS-Q,higher_is_better,50,50,cluster_macro_mean,0.0,0.0,0.0,2000,2000,20260724
+combination:doubao_chat_doubao-seed-2-0-mini-260428/zimage,L4,LPIPS-Q,higher_is_better,50,50,pair_micro_mean,0.0,0.0,0.0,2000,2000,20260724
+combination:internvl_chat_internvl/ernie,L1,CLIP,higher_is_better,0,0,cluster_macro_mean,NA,NA (insufficient_clusters),NA (insufficient_clusters),2000,0,20260724
+combination:internvl_chat_internvl/ernie,L1,CLIP,higher_is_better,0,0,pair_micro_mean,NA,NA (insufficient_clusters),NA (insufficient_clusters),2000,0,20260724
+combination:internvl_chat_internvl/ernie,L1,DINOv2,higher_is_better,0,0,cluster_macro_mean,NA,NA (insufficient_clusters),NA (insufficient_clusters),2000,0,20260724
+combination:internvl_chat_internvl/ernie,L1,DINOv2,higher_is_better,0,0,pair_micro_mean,NA,NA (insufficient_clusters),NA (insufficient_clusters),2000,0,20260724
+combination:internvl_chat_internvl/ernie,L1,LPIPS-Q,higher_is_better,0,0,cluster_macro_mean,NA,NA (insufficient_clusters),NA (insufficient_clusters),2000,0,20260724
+combination:internvl_chat_internvl/ernie,L1,LPIPS-Q,higher_is_better,0,0,pair_micro_mean,NA,NA (insufficient_clusters),NA (insufficient_clusters),2000,0,20260724
+combination:internvl_chat_internvl/ernie,L1-L3,CLIP,higher_is_better,75,49,cluster_macro_mean,0.010178625514871514,-0.004841934142634007,0.025275040288609246,2000,2000,20260724
+combination:internvl_chat_internvl/ernie,L1-L3,CLIP,higher_is_better,75,49,pair_micro_mean,0.012474920681662454,-0.003956033004162638,0.028747335226268995,2000,2000,20260724
+combination:internvl_chat_internvl/ernie,L1-L3,DINOv2,higher_is_better,75,49,cluster_macro_mean,0.021444423226543278,-0.01275642867048749,0.05819986643295994,2000,2000,20260724
+combination:internvl_chat_internvl/ernie,L1-L3,DINOv2,higher_is_better,75,49,pair_micro_mean,0.0211590433925771,-0.016467247202747073,0.06092411493804937,2000,2000,20260724
+combination:internvl_chat_internvl/ernie,L1-L3,LPIPS-Q,higher_is_better,75,49,cluster_macro_mean,0.014285936694162905,-0.0016775183033322556,0.030615848476827034,2000,2000,20260724
+combination:internvl_chat_internvl/ernie,L1-L3,LPIPS-Q,higher_is_better,75,49,pair_micro_mean,0.014960524784434026,-0.0029652616002830527,0.03387374565247674,2000,2000,20260724
+combination:internvl_chat_internvl/ernie,L2,CLIP,higher_is_better,26,26,cluster_macro_mean,0.011971596336439157,-0.01498508443360243,0.03886405247450271,2000,2000,20260724
+combination:internvl_chat_internvl/ernie,L2,CLIP,higher_is_better,26,26,pair_micro_mean,0.011971596336439157,-0.01498508443360243,0.03886405247450271,2000,2000,20260724
+combination:internvl_chat_internvl/ernie,L2,DINOv2,higher_is_better,26,26,cluster_macro_mean,0.02872723086664251,-0.04511076734982873,0.09743393993329974,2000,2000,20260724
+combination:internvl_chat_internvl/ernie,L2,DINOv2,higher_is_better,26,26,pair_micro_mean,0.02872723086664251,-0.04511076734982873,0.09743393993329974,2000,2000,20260724
+combination:internvl_chat_internvl/ernie,L2,LPIPS-Q,higher_is_better,26,26,cluster_macro_mean,0.006633377967289375,-0.022099687701197936,0.035980452717573615,2000,2000,20260724
+combination:internvl_chat_internvl/ernie,L2,LPIPS-Q,higher_is_better,26,26,pair_micro_mean,0.006633377967289375,-0.022099687701197936,0.035980452717573615,2000,2000,20260724
+combination:internvl_chat_internvl/ernie,L3,CLIP,higher_is_better,49,49,cluster_macro_mean,0.012741990742393182,-0.00204442158834706,0.027517260782153115,2000,2000,20260724
+combination:internvl_chat_internvl/ernie,L3,CLIP,higher_is_better,49,49,pair_micro_mean,0.012741990742393182,-0.00204442158834706,0.027517260782153115,2000,2000,20260724
+combination:internvl_chat_internvl/ernie,L3,DINOv2,higher_is_better,49,49,cluster_macro_mean,0.01714327044715465,-0.015144244906561403,0.051818643039332146,2000,2000,20260724
+combination:internvl_chat_internvl/ernie,L3,DINOv2,higher_is_better,49,49,pair_micro_mean,0.01714327044715465,-0.015144244906561403,0.051818643039332146,2000,2000,20260724
+combination:internvl_chat_internvl/ernie,L3,LPIPS-Q,higher_is_better,49,49,cluster_macro_mean,0.01937901085067404,0.0037799894694507045,0.03625769446092813,2000,2000,20260724
+combination:internvl_chat_internvl/ernie,L3,LPIPS-Q,higher_is_better,49,49,pair_micro_mean,0.01937901085067404,0.0037799894694507045,0.03625769446092813,2000,2000,20260724
+combination:internvl_chat_internvl/ernie,L4,CLIP,higher_is_better,50,50,cluster_macro_mean,0.0,0.0,0.0,2000,2000,20260724
+combination:internvl_chat_internvl/ernie,L4,CLIP,higher_is_better,50,50,pair_micro_mean,0.0,0.0,0.0,2000,2000,20260724
+combination:internvl_chat_internvl/ernie,L4,DINOv2,higher_is_better,50,50,cluster_macro_mean,0.0,0.0,0.0,2000,2000,20260724
+combination:internvl_chat_internvl/ernie,L4,DINOv2,higher_is_better,50,50,pair_micro_mean,0.0,0.0,0.0,2000,2000,20260724
+combination:internvl_chat_internvl/ernie,L4,LPIPS-Q,higher_is_better,50,50,cluster_macro_mean,0.0,0.0,0.0,2000,2000,20260724
+combination:internvl_chat_internvl/ernie,L4,LPIPS-Q,higher_is_better,50,50,pair_micro_mean,0.0,0.0,0.0,2000,2000,20260724
+combination:internvl_chat_internvl/flux,L1,CLIP,higher_is_better,0,0,cluster_macro_mean,NA,NA (insufficient_clusters),NA (insufficient_clusters),2000,0,20260724
+combination:internvl_chat_internvl/flux,L1,CLIP,higher_is_better,0,0,pair_micro_mean,NA,NA (insufficient_clusters),NA (insufficient_clusters),2000,0,20260724
+combination:internvl_chat_internvl/flux,L1,DINOv2,higher_is_better,0,0,cluster_macro_mean,NA,NA (insufficient_clusters),NA (insufficient_clusters),2000,0,20260724
+combination:internvl_chat_internvl/flux,L1,DINOv2,higher_is_better,0,0,pair_micro_mean,NA,NA (insufficient_clusters),NA (insufficient_clusters),2000,0,20260724
+combination:internvl_chat_internvl/flux,L1,LPIPS-Q,higher_is_better,0,0,cluster_macro_mean,NA,NA (insufficient_clusters),NA (insufficient_clusters),2000,0,20260724
+combination:internvl_chat_internvl/flux,L1,LPIPS-Q,higher_is_better,0,0,pair_micro_mean,NA,NA (insufficient_clusters),NA (insufficient_clusters),2000,0,20260724
+combination:internvl_chat_internvl/flux,L1-L3,CLIP,higher_is_better,75,49,cluster_macro_mean,0.030601666451001125,0.012833740786398396,0.049272463655847865,2000,2000,20260724
+combination:internvl_chat_internvl/flux,L1-L3,CLIP,higher_is_better,75,49,pair_micro_mean,0.027672488088575548,0.00895542282162535,0.04669330523236248,2000,2000,20260724
+combination:internvl_chat_internvl/flux,L1-L3,DINOv2,higher_is_better,75,49,cluster_macro_mean,0.03453668808312421,0.0029531772129914873,0.06601352724404125,2000,2000,20260724
+combination:internvl_chat_internvl/flux,L1-L3,DINOv2,higher_is_better,75,49,pair_micro_mean,0.04011474481410291,0.0039049399519971656,0.0753852988386417,2000,2000,20260724
+combination:internvl_chat_internvl/flux,L1-L3,LPIPS-Q,higher_is_better,75,49,cluster_macro_mean,0.01280146825730334,-0.001600748147526137,0.02676512648104586,2000,2000,20260724
+combination:internvl_chat_internvl/flux,L1-L3,LPIPS-Q,higher_is_better,75,49,pair_micro_mean,0.011174630382705431,-0.004361654165825303,0.026939801216766573,2000,2000,20260724
+combination:internvl_chat_internvl/flux,L2,CLIP,higher_is_better,26,26,cluster_macro_mean,0.026335186171479254,-0.0016903313937367637,0.054725190845202,2000,2000,20260724
+combination:internvl_chat_internvl/flux,L2,CLIP,higher_is_better,26,26,pair_micro_mean,0.026335186171479254,-0.0016903313937367637,0.054725190845202,2000,2000,20260724
+combination:internvl_chat_internvl/flux,L2,DINOv2,higher_is_better,26,26,cluster_macro_mean,0.057080804313187176,-0.023489274846063203,0.12938012501787602,2000,2000,20260724
+combination:internvl_chat_internvl/flux,L2,DINOv2,higher_is_better,26,26,pair_micro_mean,0.057080804313187176,-0.023489274846063203,0.12938012501787602,2000,2000,20260724
+combination:internvl_chat_internvl/flux,L2,LPIPS-Q,higher_is_better,26,26,cluster_macro_mean,0.00930288337444356,-0.012525580540952383,0.03367316696859001,2000,2000,20260724
+combination:internvl_chat_internvl/flux,L2,LPIPS-Q,higher_is_better,26,26,pair_micro_mean,0.00930288337444356,-0.012525580540952383,0.03367316696859001,2000,2000,20260724
+combination:internvl_chat_internvl/flux,L3,CLIP,higher_is_better,49,49,cluster_macro_mean,0.028382076860912347,0.009610637955503678,0.04760980097766172,2000,2000,20260724
+combination:internvl_chat_internvl/flux,L3,CLIP,higher_is_better,49,49,pair_micro_mean,0.028382076860912347,0.009610637955503678,0.04760980097766172,2000,2000,20260724
+combination:internvl_chat_internvl/flux,L3,DINOv2,higher_is_better,49,49,cluster_macro_mean,0.031112345896221454,-0.000940754157377215,0.06464776913296656,2000,2000,20260724
+combination:internvl_chat_internvl/flux,L3,DINOv2,higher_is_better,49,49,pair_micro_mean,0.031112345896221454,-0.000940754157377215,0.06464776913296656,2000,2000,20260724
+combination:internvl_chat_internvl/flux,L3,LPIPS-Q,higher_is_better,49,49,cluster_macro_mean,0.012167802264640298,-0.004557568806939853,0.029063790599228066,2000,2000,20260724
+combination:internvl_chat_internvl/flux,L3,LPIPS-Q,higher_is_better,49,49,pair_micro_mean,0.012167802264640298,-0.004557568806939853,0.029063790599228066,2000,2000,20260724
+combination:internvl_chat_internvl/flux,L4,CLIP,higher_is_better,50,50,cluster_macro_mean,0.0,0.0,0.0,2000,2000,20260724
+combination:internvl_chat_internvl/flux,L4,CLIP,higher_is_better,50,50,pair_micro_mean,0.0,0.0,0.0,2000,2000,20260724
+combination:internvl_chat_internvl/flux,L4,DINOv2,higher_is_better,50,50,cluster_macro_mean,0.0,0.0,0.0,2000,2000,20260724
+combination:internvl_chat_internvl/flux,L4,DINOv2,higher_is_better,50,50,pair_micro_mean,0.0,0.0,0.0,2000,2000,20260724
+combination:internvl_chat_internvl/flux,L4,LPIPS-Q,higher_is_better,50,50,cluster_macro_mean,0.0,0.0,0.0,2000,2000,20260724
+combination:internvl_chat_internvl/flux,L4,LPIPS-Q,higher_is_better,50,50,pair_micro_mean,0.0,0.0,0.0,2000,2000,20260724
+combination:internvl_chat_internvl/qwen,L1,CLIP,higher_is_better,0,0,cluster_macro_mean,NA,NA (insufficient_clusters),NA (insufficient_clusters),2000,0,20260724
+combination:internvl_chat_internvl/qwen,L1,CLIP,higher_is_better,0,0,pair_micro_mean,NA,NA (insufficient_clusters),NA (insufficient_clusters),2000,0,20260724
+combination:internvl_chat_internvl/qwen,L1,DINOv2,higher_is_better,0,0,cluster_macro_mean,NA,NA (insufficient_clusters),NA (insufficient_clusters),2000,0,20260724
+combination:internvl_chat_internvl/qwen,L1,DINOv2,higher_is_better,0,0,pair_micro_mean,NA,NA (insufficient_clusters),NA (insufficient_clusters),2000,0,20260724
+combination:internvl_chat_internvl/qwen,L1,LPIPS-Q,higher_is_better,0,0,cluster_macro_mean,NA,NA (insufficient_clusters),NA (insufficient_clusters),2000,0,20260724
+combination:internvl_chat_internvl/qwen,L1,LPIPS-Q,higher_is_better,0,0,pair_micro_mean,NA,NA (insufficient_clusters),NA (insufficient_clusters),2000,0,20260724
+combination:internvl_chat_internvl/qwen,L1-L3,CLIP,higher_is_better,75,49,cluster_macro_mean,0.02424936314817068,0.00856655622022438,0.041672319956079,2000,2000,20260724
+combination:internvl_chat_internvl/qwen,L1-L3,CLIP,higher_is_better,75,49,pair_micro_mean,0.023248287655966957,0.003972721371247739,0.044356180337436366,2000,2000,20260724
+combination:internvl_chat_internvl/qwen,L1-L3,DINOv2,higher_is_better,75,49,cluster_macro_mean,0.023630722829679294,-0.014322560647117134,0.060518209445621966,2000,2000,20260724
+combination:internvl_chat_internvl/qwen,L1-L3,DINOv2,higher_is_better,75,49,pair_micro_mean,0.0211138263187459,-0.02212552720045922,0.06513940663001952,2000,2000,20260724
+combination:internvl_chat_internvl/qwen,L1-L3,LPIPS-Q,higher_is_better,75,49,cluster_macro_mean,0.017349079150234377,-0.0016984604659836377,0.035477676346307635,2000,2000,20260724
+combination:internvl_chat_internvl/qwen,L1-L3,LPIPS-Q,higher_is_better,75,49,pair_micro_mean,0.015340018996110543,-0.0063067186603922906,0.037298149255638166,2000,2000,20260724
+combination:internvl_chat_internvl/qwen,L2,CLIP,higher_is_better,26,26,cluster_macro_mean,0.013954812176849527,-0.019381156985242246,0.05242145148930916,2000,2000,20260724
+combination:internvl_chat_internvl/qwen,L2,CLIP,higher_is_better,26,26,pair_micro_mean,0.013954812176849527,-0.019381156985242246,0.05242145148930916,2000,2000,20260724
+combination:internvl_chat_internvl/qwen,L2,DINOv2,higher_is_better,26,26,cluster_macro_mean,0.00465431666691748,-0.07643812163397615,0.0786388765215152,2000,2000,20260724
+combination:internvl_chat_internvl/qwen,L2,DINOv2,higher_is_better,26,26,pair_micro_mean,0.00465431666691748,-0.07643812163397615,0.0786388765215152,2000,2000,20260724
+combination:internvl_chat_internvl/qwen,L2,LPIPS-Q,higher_is_better,26,26,cluster_macro_mean,0.0006491719228104453,-0.03163357585894197,0.03153269503636062,2000,2000,20260724
+combination:internvl_chat_internvl/qwen,L2,LPIPS-Q,higher_is_better,26,26,pair_micro_mean,0.0006491719228104453,-0.03163357585894197,0.03153269503636062,2000,2000,20260724
+combination:internvl_chat_internvl/qwen,L3,CLIP,higher_is_better,49,49,cluster_macro_mean,0.02817951954284559,0.011998366382733636,0.04709708455839169,2000,2000,20260724
+combination:internvl_chat_internvl/qwen,L3,CLIP,higher_is_better,49,49,pair_micro_mean,0.02817951954284559,0.011998366382733636,0.04709708455839169,2000,2000,20260724
+combination:internvl_chat_internvl/qwen,L3,DINOv2,higher_is_better,49,49,cluster_macro_mean,0.029847443685022207,-0.007361465183124544,0.06619517335185543,2000,2000,20260724
+combination:internvl_chat_internvl/qwen,L3,DINOv2,higher_is_better,49,49,pair_micro_mean,0.029847443685022207,-0.007361465183124544,0.06619517335185543,2000,2000,20260724
+combination:internvl_chat_internvl/qwen,L3,LPIPS-Q,higher_is_better,49,49,cluster_macro_mean,0.02313516234112692,0.0033894520100949716,0.04313721924976519,2000,2000,20260724
+combination:internvl_chat_internvl/qwen,L3,LPIPS-Q,higher_is_better,49,49,pair_micro_mean,0.02313516234112692,0.0033894520100949716,0.04313721924976519,2000,2000,20260724
+combination:internvl_chat_internvl/qwen,L4,CLIP,higher_is_better,50,50,cluster_macro_mean,0.0,0.0,0.0,2000,2000,20260724
+combination:internvl_chat_internvl/qwen,L4,CLIP,higher_is_better,50,50,pair_micro_mean,0.0,0.0,0.0,2000,2000,20260724
+combination:internvl_chat_internvl/qwen,L4,DINOv2,higher_is_better,50,50,cluster_macro_mean,0.0,0.0,0.0,2000,2000,20260724
+combination:internvl_chat_internvl/qwen,L4,DINOv2,higher_is_better,50,50,pair_micro_mean,0.0,0.0,0.0,2000,2000,20260724
+combination:internvl_chat_internvl/qwen,L4,LPIPS-Q,higher_is_better,50,50,cluster_macro_mean,0.0,0.0,0.0,2000,2000,20260724
+combination:internvl_chat_internvl/qwen,L4,LPIPS-Q,higher_is_better,50,50,pair_micro_mean,0.0,0.0,0.0,2000,2000,20260724
+combination:internvl_chat_internvl/zimage,L1,CLIP,higher_is_better,0,0,cluster_macro_mean,NA,NA (insufficient_clusters),NA (insufficient_clusters),2000,0,20260724
+combination:internvl_chat_internvl/zimage,L1,CLIP,higher_is_better,0,0,pair_micro_mean,NA,NA (insufficient_clusters),NA (insufficient_clusters),2000,0,20260724
+combination:internvl_chat_internvl/zimage,L1,DINOv2,higher_is_better,0,0,cluster_macro_mean,NA,NA (insufficient_clusters),NA (insufficient_clusters),2000,0,20260724
+combination:internvl_chat_internvl/zimage,L1,DINOv2,higher_is_better,0,0,pair_micro_mean,NA,NA (insufficient_clusters),NA (insufficient_clusters),2000,0,20260724
+combination:internvl_chat_internvl/zimage,L1,LPIPS-Q,higher_is_better,0,0,cluster_macro_mean,NA,NA (insufficient_clusters),NA (insufficient_clusters),2000,0,20260724
+combination:internvl_chat_internvl/zimage,L1,LPIPS-Q,higher_is_better,0,0,pair_micro_mean,NA,NA (insufficient_clusters),NA (insufficient_clusters),2000,0,20260724
+combination:internvl_chat_internvl/zimage,L1-L3,CLIP,higher_is_better,75,49,cluster_macro_mean,0.021377452590856803,0.0030385117102315843,0.039290153633958574,2000,2000,20260724
+combination:internvl_chat_internvl/zimage,L1-L3,CLIP,higher_is_better,75,49,pair_micro_mean,0.021874239557507016,0.0014335611434433174,0.041961480998759904,2000,2000,20260724
+combination:internvl_chat_internvl/zimage,L1-L3,DINOv2,higher_is_better,75,49,cluster_macro_mean,0.01113099253192851,-0.014983502902810322,0.03669596628534702,2000,2000,20260724
+combination:internvl_chat_internvl/zimage,L1-L3,DINOv2,higher_is_better,75,49,pair_micro_mean,0.007490904434806948,-0.02385739669956671,0.035979393341928054,2000,2000,20260724
+combination:internvl_chat_internvl/zimage,L1-L3,LPIPS-Q,higher_is_better,75,49,cluster_macro_mean,0.015285972137035503,-0.001915033633262521,0.031589590574994726,2000,2000,20260724
+combination:internvl_chat_internvl/zimage,L1-L3,LPIPS-Q,higher_is_better,75,49,pair_micro_mean,0.009503945701172913,-0.007975335387500542,0.02628844546102211,2000,2000,20260724
+combination:internvl_chat_internvl/zimage,L2,CLIP,higher_is_better,26,26,cluster_macro_mean,0.01810085250137385,-0.018580956629833015,0.05560106165844243,2000,2000,20260724
+combination:internvl_chat_internvl/zimage,L2,CLIP,higher_is_better,26,26,pair_micro_mean,0.01810085250137385,-0.018580956629833015,0.05560106165844243,2000,2000,20260724
+combination:internvl_chat_internvl/zimage,L2,DINOv2,higher_is_better,26,26,cluster_macro_mean,-0.02868978720237244,-0.09700541660282076,0.03145884483719292,2000,2000,20260724
+combination:internvl_chat_internvl/zimage,L2,DINOv2,higher_is_better,26,26,pair_micro_mean,-0.02868978720237244,-0.09700541660282076,0.03145884483719292,2000,2000,20260724
+combination:internvl_chat_internvl/zimage,L2,LPIPS-Q,higher_is_better,26,26,cluster_macro_mean,-0.017240666052478943,-0.04626321594789838,0.010378632675435253,2000,2000,20260724
+combination:internvl_chat_internvl/zimage,L2,LPIPS-Q,higher_is_better,26,26,pair_micro_mean,-0.017240666052478943,-0.04626321594789838,0.010378632675435253,2000,2000,20260724
+combination:internvl_chat_internvl/zimage,L3,CLIP,higher_is_better,49,49,cluster_macro_mean,0.023876444934230738,0.008271059249805916,0.03978913786753747,2000,2000,20260724
+combination:internvl_chat_internvl/zimage,L3,CLIP,higher_is_better,49,49,pair_micro_mean,0.023876444934230738,0.008271059249805916,0.03978913786753747,2000,2000,20260724
+combination:internvl_chat_internvl/zimage,L3,DINOv2,higher_is_better,49,49,cluster_macro_mean,0.026688822446371524,0.0029030213440135537,0.051041683237190445,2000,2000,20260724
+combination:internvl_chat_internvl/zimage,L3,DINOv2,higher_is_better,49,49,pair_micro_mean,0.026688822446371524,0.0029030213440135537,0.051041683237190445,2000,2000,20260724
+combination:internvl_chat_internvl/zimage,L3,LPIPS-Q,higher_is_better,49,49,cluster_macro_mean,0.023694964182702467,0.007316606740858387,0.03992718664290262,2000,2000,20260724
+combination:internvl_chat_internvl/zimage,L3,LPIPS-Q,higher_is_better,49,49,pair_micro_mean,0.023694964182702467,0.007316606740858387,0.03992718664290262,2000,2000,20260724
+combination:internvl_chat_internvl/zimage,L4,CLIP,higher_is_better,50,50,cluster_macro_mean,0.0,0.0,0.0,2000,2000,20260724
+combination:internvl_chat_internvl/zimage,L4,CLIP,higher_is_better,50,50,pair_micro_mean,0.0,0.0,0.0,2000,2000,20260724
+combination:internvl_chat_internvl/zimage,L4,DINOv2,higher_is_better,50,50,cluster_macro_mean,0.0,0.0,0.0,2000,2000,20260724
+combination:internvl_chat_internvl/zimage,L4,DINOv2,higher_is_better,50,50,pair_micro_mean,0.0,0.0,0.0,2000,2000,20260724
+combination:internvl_chat_internvl/zimage,L4,LPIPS-Q,higher_is_better,50,50,cluster_macro_mean,0.0,0.0,0.0,2000,2000,20260724
+combination:internvl_chat_internvl/zimage,L4,LPIPS-Q,higher_is_better,50,50,pair_micro_mean,0.0,0.0,0.0,2000,2000,20260724
+combination:openai_responses_gpt-5.4-mini/ernie,L1,CLIP,higher_is_better,0,0,cluster_macro_mean,NA,NA (insufficient_clusters),NA (insufficient_clusters),2000,0,20260724
+combination:openai_responses_gpt-5.4-mini/ernie,L1,CLIP,higher_is_better,0,0,pair_micro_mean,NA,NA (insufficient_clusters),NA (insufficient_clusters),2000,0,20260724
+combination:openai_responses_gpt-5.4-mini/ernie,L1,DINOv2,higher_is_better,0,0,cluster_macro_mean,NA,NA (insufficient_clusters),NA (insufficient_clusters),2000,0,20260724
+combination:openai_responses_gpt-5.4-mini/ernie,L1,DINOv2,higher_is_better,0,0,pair_micro_mean,NA,NA (insufficient_clusters),NA (insufficient_clusters),2000,0,20260724
+combination:openai_responses_gpt-5.4-mini/ernie,L1,LPIPS-Q,higher_is_better,0,0,cluster_macro_mean,NA,NA (insufficient_clusters),NA (insufficient_clusters),2000,0,20260724
+combination:openai_responses_gpt-5.4-mini/ernie,L1,LPIPS-Q,higher_is_better,0,0,pair_micro_mean,NA,NA (insufficient_clusters),NA (insufficient_clusters),2000,0,20260724
+combination:openai_responses_gpt-5.4-mini/ernie,L1-L3,CLIP,higher_is_better,98,50,cluster_macro_mean,0.025698858171550487,0.013111229260948907,0.03880394803949654,2000,2000,20260724
+combination:openai_responses_gpt-5.4-mini/ernie,L1-L3,CLIP,higher_is_better,98,50,pair_micro_mean,0.026439187743520345,0.013686833297786683,0.039554572417430336,2000,2000,20260724
+combination:openai_responses_gpt-5.4-mini/ernie,L1-L3,DINOv2,higher_is_better,98,50,cluster_macro_mean,0.040639509570825565,0.011790866107826715,0.0689438728725494,2000,2000,20260724
+combination:openai_responses_gpt-5.4-mini/ernie,L1-L3,DINOv2,higher_is_better,98,50,pair_micro_mean,0.04133233800297888,0.012113630850153111,0.06999022652181086,2000,2000,20260724
+combination:openai_responses_gpt-5.4-mini/ernie,L1-L3,LPIPS-Q,higher_is_better,98,50,cluster_macro_mean,0.03713502376078909,0.02452314924049562,0.049842417113927305,2000,2000,20260724
+combination:openai_responses_gpt-5.4-mini/ernie,L1-L3,LPIPS-Q,higher_is_better,98,50,pair_micro_mean,0.03564227920718033,0.023750224757697037,0.04819245620842931,2000,2000,20260724
+combination:openai_responses_gpt-5.4-mini/ernie,L2,CLIP,higher_is_better,48,48,cluster_macro_mean,0.04214895277278272,0.02360870711609209,0.061097597431175446,2000,2000,20260724
+combination:openai_responses_gpt-5.4-mini/ernie,L2,CLIP,higher_is_better,48,48,pair_micro_mean,0.04214895277278272,0.02360870711609209,0.061097597431175446,2000,2000,20260724
+combination:openai_responses_gpt-5.4-mini/ernie,L2,DINOv2,higher_is_better,48,48,cluster_macro_mean,0.08128327224430214,0.04019599013373451,0.12362569870598358,2000,2000,20260724
+combination:openai_responses_gpt-5.4-mini/ernie,L2,DINOv2,higher_is_better,48,48,pair_micro_mean,0.08128327224430214,0.04019599013373451,0.12362569870598358,2000,2000,20260724
+combination:openai_responses_gpt-5.4-mini/ernie,L2,LPIPS-Q,higher_is_better,48,48,cluster_macro_mean,0.032034227614168104,0.014369809472013427,0.05121346627547038,2000,2000,20260724
+combination:openai_responses_gpt-5.4-mini/ernie,L2,LPIPS-Q,higher_is_better,48,48,pair_micro_mean,0.032034227614168104,0.014369809472013427,0.05121346627547038,2000,2000,20260724
+combination:openai_responses_gpt-5.4-mini/ernie,L3,CLIP,higher_is_better,50,50,cluster_macro_mean,0.011357813315428466,-0.0005323676648835386,0.023801049607756287,2000,2000,20260724
+combination:openai_responses_gpt-5.4-mini/ernie,L3,CLIP,higher_is_better,50,50,pair_micro_mean,0.011357813315428466,-0.0005323676648835386,0.023801049607756287,2000,2000,20260724
+combination:openai_responses_gpt-5.4-mini/ernie,L3,DINOv2,higher_is_better,50,50,cluster_macro_mean,0.0029794411313085424,-0.03363863936090234,0.03882852525736983,2000,2000,20260724
+combination:openai_responses_gpt-5.4-mini/ernie,L3,DINOv2,higher_is_better,50,50,pair_micro_mean,0.0029794411313085424,-0.03363863936090234,0.03882852525736983,2000,2000,20260724
+combination:openai_responses_gpt-5.4-mini/ernie,L3,LPIPS-Q,higher_is_better,50,50,cluster_macro_mean,0.039106008736472075,0.024071654802434245,0.05470703172840875,2000,2000,20260724
+combination:openai_responses_gpt-5.4-mini/ernie,L3,LPIPS-Q,higher_is_better,50,50,pair_micro_mean,0.039106008736472075,0.024071654802434245,0.05470703172840875,2000,2000,20260724
+combination:openai_responses_gpt-5.4-mini/ernie,L4,CLIP,higher_is_better,50,50,cluster_macro_mean,0.0,0.0,0.0,2000,2000,20260724
+combination:openai_responses_gpt-5.4-mini/ernie,L4,CLIP,higher_is_better,50,50,pair_micro_mean,0.0,0.0,0.0,2000,2000,20260724
+combination:openai_responses_gpt-5.4-mini/ernie,L4,DINOv2,higher_is_better,50,50,cluster_macro_mean,0.0,0.0,0.0,2000,2000,20260724
+combination:openai_responses_gpt-5.4-mini/ernie,L4,DINOv2,higher_is_better,50,50,pair_micro_mean,0.0,0.0,0.0,2000,2000,20260724
+combination:openai_responses_gpt-5.4-mini/ernie,L4,LPIPS-Q,higher_is_better,50,50,cluster_macro_mean,0.0,0.0,0.0,2000,2000,20260724
+combination:openai_responses_gpt-5.4-mini/ernie,L4,LPIPS-Q,higher_is_better,50,50,pair_micro_mean,0.0,0.0,0.0,2000,2000,20260724
+combination:openai_responses_gpt-5.4-mini/flux,L1,CLIP,higher_is_better,0,0,cluster_macro_mean,NA,NA (insufficient_clusters),NA (insufficient_clusters),2000,0,20260724
+combination:openai_responses_gpt-5.4-mini/flux,L1,CLIP,higher_is_better,0,0,pair_micro_mean,NA,NA (insufficient_clusters),NA (insufficient_clusters),2000,0,20260724
+combination:openai_responses_gpt-5.4-mini/flux,L1,DINOv2,higher_is_better,0,0,cluster_macro_mean,NA,NA (insufficient_clusters),NA (insufficient_clusters),2000,0,20260724
+combination:openai_responses_gpt-5.4-mini/flux,L1,DINOv2,higher_is_better,0,0,pair_micro_mean,NA,NA (insufficient_clusters),NA (insufficient_clusters),2000,0,20260724
+combination:openai_responses_gpt-5.4-mini/flux,L1,LPIPS-Q,higher_is_better,0,0,cluster_macro_mean,NA,NA (insufficient_clusters),NA (insufficient_clusters),2000,0,20260724
+combination:openai_responses_gpt-5.4-mini/flux,L1,LPIPS-Q,higher_is_better,0,0,pair_micro_mean,NA,NA (insufficient_clusters),NA (insufficient_clusters),2000,0,20260724
+combination:openai_responses_gpt-5.4-mini/flux,L1-L3,CLIP,higher_is_better,98,50,cluster_macro_mean,0.036444364568256164,0.022545051139521034,0.05080338334767861,2000,2000,20260724
+combination:openai_responses_gpt-5.4-mini/flux,L1-L3,CLIP,higher_is_better,98,50,pair_micro_mean,0.03714931640896927,0.023024795770094267,0.05179841295253993,2000,2000,20260724
+combination:openai_responses_gpt-5.4-mini/flux,L1-L3,DINOv2,higher_is_better,98,50,cluster_macro_mean,0.08091723186789414,0.05608929908785389,0.10723506522854495,2000,2000,20260724
+combination:openai_responses_gpt-5.4-mini/flux,L1-L3,DINOv2,higher_is_better,98,50,pair_micro_mean,0.08231551512089194,0.05685758284214866,0.10877983891022118,2000,2000,20260724
+combination:openai_responses_gpt-5.4-mini/flux,L1-L3,LPIPS-Q,higher_is_better,98,50,cluster_macro_mean,0.04902170430033305,0.03377840836635372,0.0649204349279774,2000,2000,20260724
+combination:openai_responses_gpt-5.4-mini/flux,L1-L3,LPIPS-Q,higher_is_better,98,50,pair_micro_mean,0.04779737736133418,0.03272663254631667,0.06408469461970938,2000,2000,20260724
+combination:openai_responses_gpt-5.4-mini/flux,L2,CLIP,higher_is_better,48,48,cluster_macro_mean,0.06331407955374767,0.04478378945565132,0.0822187888940204,2000,2000,20260724
+combination:openai_responses_gpt-5.4-mini/flux,L2,CLIP,higher_is_better,48,48,pair_micro_mean,0.06331407955374767,0.04478378945565132,0.0822187888940204,2000,2000,20260724
+combination:openai_responses_gpt-5.4-mini/flux,L2,DINOv2,higher_is_better,48,48,cluster_macro_mean,0.12104924239883191,0.08602782323999539,0.15646133812866242,2000,2000,20260724
+combination:openai_responses_gpt-5.4-mini/flux,L2,DINOv2,higher_is_better,48,48,pair_micro_mean,0.12104924239883191,0.08602782323999539,0.15646133812866242,2000,2000,20260724
+combination:openai_responses_gpt-5.4-mini/flux,L2,LPIPS-Q,higher_is_better,48,48,cluster_macro_mean,0.039947708563406556,0.023741018614961938,0.05750070467851113,2000,2000,20260724
+combination:openai_responses_gpt-5.4-mini/flux,L2,LPIPS-Q,higher_is_better,48,48,pair_micro_mean,0.039947708563406556,0.023741018614961938,0.05750070467851113,2000,2000,20260724
+combination:openai_responses_gpt-5.4-mini/flux,L3,CLIP,higher_is_better,50,50,cluster_macro_mean,0.012031143789981998,-0.0047529364686649395,0.02912721830171794,2000,2000,20260724
+combination:openai_responses_gpt-5.4-mini/flux,L3,CLIP,higher_is_better,50,50,pair_micro_mean,0.012031143789981998,-0.0047529364686649395,0.02912721830171794,2000,2000,20260724
+combination:openai_responses_gpt-5.4-mini/flux,L3,DINOv2,higher_is_better,50,50,cluster_macro_mean,0.045131136934069546,0.018511210732850114,0.07324718771971998,2000,2000,20260724
+combination:openai_responses_gpt-5.4-mini/flux,L3,DINOv2,higher_is_better,50,50,pair_micro_mean,0.045131136934069546,0.018511210732850114,0.07324718771971998,2000,2000,20260724
+combination:openai_responses_gpt-5.4-mini/flux,L3,LPIPS-Q,higher_is_better,50,50,cluster_macro_mean,0.05533305940734473,0.035835056953570005,0.07503869581989571,2000,2000,20260724
+combination:openai_responses_gpt-5.4-mini/flux,L3,LPIPS-Q,higher_is_better,50,50,pair_micro_mean,0.05533305940734473,0.035835056953570005,0.07503869581989571,2000,2000,20260724
+combination:openai_responses_gpt-5.4-mini/flux,L4,CLIP,higher_is_better,50,50,cluster_macro_mean,0.0,0.0,0.0,2000,2000,20260724
+combination:openai_responses_gpt-5.4-mini/flux,L4,CLIP,higher_is_better,50,50,pair_micro_mean,0.0,0.0,0.0,2000,2000,20260724
+combination:openai_responses_gpt-5.4-mini/flux,L4,DINOv2,higher_is_better,50,50,cluster_macro_mean,0.0,0.0,0.0,2000,2000,20260724
+combination:openai_responses_gpt-5.4-mini/flux,L4,DINOv2,higher_is_better,50,50,pair_micro_mean,0.0,0.0,0.0,2000,2000,20260724
+combination:openai_responses_gpt-5.4-mini/flux,L4,LPIPS-Q,higher_is_better,50,50,cluster_macro_mean,0.0,0.0,0.0,2000,2000,20260724
+combination:openai_responses_gpt-5.4-mini/flux,L4,LPIPS-Q,higher_is_better,50,50,pair_micro_mean,0.0,0.0,0.0,2000,2000,20260724
+combination:openai_responses_gpt-5.4-mini/qwen,L1,CLIP,higher_is_better,0,0,cluster_macro_mean,NA,NA (insufficient_clusters),NA (insufficient_clusters),2000,0,20260724
+combination:openai_responses_gpt-5.4-mini/qwen,L1,CLIP,higher_is_better,0,0,pair_micro_mean,NA,NA (insufficient_clusters),NA (insufficient_clusters),2000,0,20260724
+combination:openai_responses_gpt-5.4-mini/qwen,L1,DINOv2,higher_is_better,0,0,cluster_macro_mean,NA,NA (insufficient_clusters),NA (insufficient_clusters),2000,0,20260724
+combination:openai_responses_gpt-5.4-mini/qwen,L1,DINOv2,higher_is_better,0,0,pair_micro_mean,NA,NA (insufficient_clusters),NA (insufficient_clusters),2000,0,20260724
+combination:openai_responses_gpt-5.4-mini/qwen,L1,LPIPS-Q,higher_is_better,0,0,cluster_macro_mean,NA,NA (insufficient_clusters),NA (insufficient_clusters),2000,0,20260724
+combination:openai_responses_gpt-5.4-mini/qwen,L1,LPIPS-Q,higher_is_better,0,0,pair_micro_mean,NA,NA (insufficient_clusters),NA (insufficient_clusters),2000,0,20260724
+combination:openai_responses_gpt-5.4-mini/qwen,L1-L3,CLIP,higher_is_better,98,50,cluster_macro_mean,0.035961174653144044,0.022094712041563557,0.05063044787001661,2000,2000,20260724
+combination:openai_responses_gpt-5.4-mini/qwen,L1-L3,CLIP,higher_is_better,98,50,pair_micro_mean,0.03642434228102705,0.022100348490063884,0.05146046287965094,2000,2000,20260724
+combination:openai_responses_gpt-5.4-mini/qwen,L1-L3,DINOv2,higher_is_better,98,50,cluster_macro_mean,0.04473679747723892,0.014211830024705267,0.07566381075819252,2000,2000,20260724
+combination:openai_responses_gpt-5.4-mini/qwen,L1-L3,DINOv2,higher_is_better,98,50,pair_micro_mean,0.04531940709223097,0.014766697815858598,0.07686862730932147,2000,2000,20260724
+combination:openai_responses_gpt-5.4-mini/qwen,L1-L3,LPIPS-Q,higher_is_better,98,50,cluster_macro_mean,0.04266457151632694,0.02891130874942842,0.05602637789453893,2000,2000,20260724
+combination:openai_responses_gpt-5.4-mini/qwen,L1-L3,LPIPS-Q,higher_is_better,98,50,pair_micro_mean,0.042145875364220625,0.028294241089010613,0.05550770783219205,2000,2000,20260724
+combination:openai_responses_gpt-5.4-mini/qwen,L2,CLIP,higher_is_better,48,48,cluster_macro_mean,0.0467186582731511,0.02410274558750218,0.06809759300272274,2000,2000,20260724
+combination:openai_responses_gpt-5.4-mini/qwen,L2,CLIP,higher_is_better,48,48,pair_micro_mean,0.0467186582731511,0.02410274558750218,0.06809759300272274,2000,2000,20260724
+combination:openai_responses_gpt-5.4-mini/qwen,L2,DINOv2,higher_is_better,48,48,cluster_macro_mean,0.06427709322987644,0.013433486713585586,0.11171787948601253,2000,2000,20260724
+combination:openai_responses_gpt-5.4-mini/qwen,L2,DINOv2,higher_is_better,48,48,pair_micro_mean,0.06427709322987644,0.013433486713585586,0.11171787948601253,2000,2000,20260724
+combination:openai_responses_gpt-5.4-mini/qwen,L2,LPIPS-Q,higher_is_better,48,48,cluster_macro_mean,0.03535174991263602,0.013133018331854507,0.055716106680052224,2000,2000,20260724
+combination:openai_responses_gpt-5.4-mini/qwen,L2,LPIPS-Q,higher_is_better,48,48,pair_micro_mean,0.03535174991263602,0.013133018331854507,0.055716106680052224,2000,2000,20260724
+combination:openai_responses_gpt-5.4-mini/qwen,L3,CLIP,higher_is_better,50,50,cluster_macro_mean,0.026541798928587948,0.012333768065048987,0.041417733431862315,2000,2000,20260724
+combination:openai_responses_gpt-5.4-mini/qwen,L3,CLIP,higher_is_better,50,50,pair_micro_mean,0.026541798928587948,0.012333768065048987,0.041417733431862315,2000,2000,20260724
+combination:openai_responses_gpt-5.4-mini/qwen,L3,DINOv2,higher_is_better,50,50,cluster_macro_mean,0.027120028400091353,-0.010297837531207363,0.06311454247918862,2000,2000,20260724
+combination:openai_responses_gpt-5.4-mini/qwen,L3,DINOv2,higher_is_better,50,50,pair_micro_mean,0.027120028400091353,-0.010297837531207363,0.06311454247918862,2000,2000,20260724
+combination:openai_responses_gpt-5.4-mini/qwen,L3,LPIPS-Q,higher_is_better,50,50,cluster_macro_mean,0.04866823579774184,0.033820746017666846,0.06409833520698481,2000,2000,20260724
+combination:openai_responses_gpt-5.4-mini/qwen,L3,LPIPS-Q,higher_is_better,50,50,pair_micro_mean,0.04866823579774184,0.033820746017666846,0.06409833520698481,2000,2000,20260724
+combination:openai_responses_gpt-5.4-mini/qwen,L4,CLIP,higher_is_better,50,50,cluster_macro_mean,0.0,0.0,0.0,2000,2000,20260724
+combination:openai_responses_gpt-5.4-mini/qwen,L4,CLIP,higher_is_better,50,50,pair_micro_mean,0.0,0.0,0.0,2000,2000,20260724
+combination:openai_responses_gpt-5.4-mini/qwen,L4,DINOv2,higher_is_better,50,50,cluster_macro_mean,0.0,0.0,0.0,2000,2000,20260724
+combination:openai_responses_gpt-5.4-mini/qwen,L4,DINOv2,higher_is_better,50,50,pair_micro_mean,0.0,0.0,0.0,2000,2000,20260724
+combination:openai_responses_gpt-5.4-mini/qwen,L4,LPIPS-Q,higher_is_better,50,50,cluster_macro_mean,0.0,0.0,0.0,2000,2000,20260724
+combination:openai_responses_gpt-5.4-mini/qwen,L4,LPIPS-Q,higher_is_better,50,50,pair_micro_mean,0.0,0.0,0.0,2000,2000,20260724
+combination:openai_responses_gpt-5.4-mini/zimage,L1,CLIP,higher_is_better,0,0,cluster_macro_mean,NA,NA (insufficient_clusters),NA (insufficient_clusters),2000,0,20260724
+combination:openai_responses_gpt-5.4-mini/zimage,L1,CLIP,higher_is_better,0,0,pair_micro_mean,NA,NA (insufficient_clusters),NA (insufficient_clusters),2000,0,20260724
+combination:openai_responses_gpt-5.4-mini/zimage,L1,DINOv2,higher_is_better,0,0,cluster_macro_mean,NA,NA (insufficient_clusters),NA (insufficient_clusters),2000,0,20260724
+combination:openai_responses_gpt-5.4-mini/zimage,L1,DINOv2,higher_is_better,0,0,pair_micro_mean,NA,NA (insufficient_clusters),NA (insufficient_clusters),2000,0,20260724
+combination:openai_responses_gpt-5.4-mini/zimage,L1,LPIPS-Q,higher_is_better,0,0,cluster_macro_mean,NA,NA (insufficient_clusters),NA (insufficient_clusters),2000,0,20260724
+combination:openai_responses_gpt-5.4-mini/zimage,L1,LPIPS-Q,higher_is_better,0,0,pair_micro_mean,NA,NA (insufficient_clusters),NA (insufficient_clusters),2000,0,20260724
+combination:openai_responses_gpt-5.4-mini/zimage,L1-L3,CLIP,higher_is_better,98,50,cluster_macro_mean,0.036197088584845376,0.023770271737579476,0.049239706628196614,2000,2000,20260724
+combination:openai_responses_gpt-5.4-mini/zimage,L1-L3,CLIP,higher_is_better,98,50,pair_micro_mean,0.03615501291142411,0.023470403227044707,0.04941937659342581,2000,2000,20260724
+combination:openai_responses_gpt-5.4-mini/zimage,L1-L3,DINOv2,higher_is_better,98,50,cluster_macro_mean,0.05700703911106904,0.02578453462838022,0.0888215701314247,2000,2000,20260724
+combination:openai_responses_gpt-5.4-mini/zimage,L1-L3,DINOv2,higher_is_better,98,50,pair_micro_mean,0.056364581717275715,0.025022618372885087,0.08843627602567547,2000,2000,20260724
+combination:openai_responses_gpt-5.4-mini/zimage,L1-L3,LPIPS-Q,higher_is_better,98,50,cluster_macro_mean,0.0398275434994473,0.024809658298569324,0.05432524198615266,2000,2000,20260724
+combination:openai_responses_gpt-5.4-mini/zimage,L1-L3,LPIPS-Q,higher_is_better,98,50,pair_micro_mean,0.03851344367800895,0.02410778499134668,0.05251370371797267,2000,2000,20260724
+combination:openai_responses_gpt-5.4-mini/zimage,L2,CLIP,higher_is_better,48,48,cluster_macro_mean,0.05194715520985193,0.03466244761470781,0.07082563229863166,2000,2000,20260724
+combination:openai_responses_gpt-5.4-mini/zimage,L2,CLIP,higher_is_better,48,48,pair_micro_mean,0.05194715520985193,0.03466244761470781,0.07082563229863166,2000,2000,20260724
+combination:openai_responses_gpt-5.4-mini/zimage,L2,DINOv2,higher_is_better,48,48,cluster_macro_mean,0.07570028318657161,0.032713361237777676,0.119176382077525,2000,2000,20260724
+combination:openai_responses_gpt-5.4-mini/zimage,L2,DINOv2,higher_is_better,48,48,pair_micro_mean,0.07570028318657161,0.032713361237777676,0.119176382077525,2000,2000,20260724
+combination:openai_responses_gpt-5.4-mini/zimage,L2,LPIPS-Q,higher_is_better,48,48,cluster_macro_mean,0.022081332128093514,0.0009339441010300952,0.03989640024033577,2000,2000,20260724
+combination:openai_responses_gpt-5.4-mini/zimage,L2,LPIPS-Q,higher_is_better,48,48,pair_micro_mean,0.022081332128093514,0.0009339441010300952,0.03989640024033577,2000,2000,20260724
+combination:openai_responses_gpt-5.4-mini/zimage,L3,CLIP,higher_is_better,50,50,cluster_macro_mean,0.0209945563049334,0.0078524947631602,0.033879785907739414,2000,2000,20260724
+combination:openai_responses_gpt-5.4-mini/zimage,L3,CLIP,higher_is_better,50,50,pair_micro_mean,0.0209945563049334,0.0078524947631602,0.033879785907739414,2000,2000,20260724
+combination:openai_responses_gpt-5.4-mini/zimage,L3,DINOv2,higher_is_better,50,50,cluster_macro_mean,0.037802308306751645,0.0024440186692043803,0.0762676086966024,2000,2000,20260724
+combination:openai_responses_gpt-5.4-mini/zimage,L3,DINOv2,higher_is_better,50,50,pair_micro_mean,0.037802308306751645,0.0024440186692043803,0.0762676086966024,2000,2000,20260724
+combination:openai_responses_gpt-5.4-mini/zimage,L3,LPIPS-Q,higher_is_better,50,50,cluster_macro_mean,0.05428827076592776,0.03633769841712959,0.07200229515834237,2000,2000,20260724
+combination:openai_responses_gpt-5.4-mini/zimage,L3,LPIPS-Q,higher_is_better,50,50,pair_micro_mean,0.05428827076592776,0.03633769841712959,0.07200229515834237,2000,2000,20260724
+combination:openai_responses_gpt-5.4-mini/zimage,L4,CLIP,higher_is_better,50,50,cluster_macro_mean,0.0,0.0,0.0,2000,2000,20260724
+combination:openai_responses_gpt-5.4-mini/zimage,L4,CLIP,higher_is_better,50,50,pair_micro_mean,0.0,0.0,0.0,2000,2000,20260724
+combination:openai_responses_gpt-5.4-mini/zimage,L4,DINOv2,higher_is_better,50,50,cluster_macro_mean,0.0,0.0,0.0,2000,2000,20260724
+combination:openai_responses_gpt-5.4-mini/zimage,L4,DINOv2,higher_is_better,50,50,pair_micro_mean,0.0,0.0,0.0,2000,2000,20260724
+combination:openai_responses_gpt-5.4-mini/zimage,L4,LPIPS-Q,higher_is_better,50,50,cluster_macro_mean,0.0,0.0,0.0,2000,2000,20260724
+combination:openai_responses_gpt-5.4-mini/zimage,L4,LPIPS-Q,higher_is_better,50,50,pair_micro_mean,0.0,0.0,0.0,2000,2000,20260724
+combination:qwen-vl_chat_qwen-vl/ernie,L1,CLIP,higher_is_better,0,0,cluster_macro_mean,NA,NA (insufficient_clusters),NA (insufficient_clusters),2000,0,20260724
+combination:qwen-vl_chat_qwen-vl/ernie,L1,CLIP,higher_is_better,0,0,pair_micro_mean,NA,NA (insufficient_clusters),NA (insufficient_clusters),2000,0,20260724
+combination:qwen-vl_chat_qwen-vl/ernie,L1,DINOv2,higher_is_better,0,0,cluster_macro_mean,NA,NA (insufficient_clusters),NA (insufficient_clusters),2000,0,20260724
+combination:qwen-vl_chat_qwen-vl/ernie,L1,DINOv2,higher_is_better,0,0,pair_micro_mean,NA,NA (insufficient_clusters),NA (insufficient_clusters),2000,0,20260724
+combination:qwen-vl_chat_qwen-vl/ernie,L1,LPIPS-Q,higher_is_better,0,0,cluster_macro_mean,NA,NA (insufficient_clusters),NA (insufficient_clusters),2000,0,20260724
+combination:qwen-vl_chat_qwen-vl/ernie,L1,LPIPS-Q,higher_is_better,0,0,pair_micro_mean,NA,NA (insufficient_clusters),NA (insufficient_clusters),2000,0,20260724
+combination:qwen-vl_chat_qwen-vl/ernie,L1-L3,CLIP,higher_is_better,94,50,cluster_macro_mean,0.017312817118741275,0.00044971532801493927,0.03271289885865479,2000,2000,20260724
+combination:qwen-vl_chat_qwen-vl/ernie,L1-L3,CLIP,higher_is_better,94,50,pair_micro_mean,0.015971920592030404,-0.0010395562059571806,0.03157588957400565,2000,2000,20260724
+combination:qwen-vl_chat_qwen-vl/ernie,L1-L3,DINOv2,higher_is_better,94,50,cluster_macro_mean,0.03983965453440202,0.008914277987200462,0.07301068356352462,2000,2000,20260724
+combination:qwen-vl_chat_qwen-vl/ernie,L1-L3,DINOv2,higher_is_better,94,50,pair_micro_mean,0.03980188655468938,0.01000871769230047,0.0717095929924578,2000,2000,20260724
+combination:qwen-vl_chat_qwen-vl/ernie,L1-L3,LPIPS-Q,higher_is_better,94,50,cluster_macro_mean,0.02234794608646689,0.008370066814595173,0.036810802961964685,2000,2000,20260724
+combination:qwen-vl_chat_qwen-vl/ernie,L1-L3,LPIPS-Q,higher_is_better,94,50,pair_micro_mean,0.022751715963197007,0.008623318211474882,0.03725604032638193,2000,2000,20260724
+combination:qwen-vl_chat_qwen-vl/ernie,L2,CLIP,higher_is_better,44,44,cluster_macro_mean,0.019910821499410453,-0.0006873016784287173,0.03854678465796261,2000,2000,20260724
+combination:qwen-vl_chat_qwen-vl/ernie,L2,CLIP,higher_is_better,44,44,pair_micro_mean,0.019910821499410453,-0.0006873016784287173,0.03854678465796261,2000,2000,20260724
+combination:qwen-vl_chat_qwen-vl/ernie,L2,DINOv2,higher_is_better,44,44,cluster_macro_mean,0.050538499989683426,0.015717833125129033,0.08597924655104422,2000,2000,20260724
+combination:qwen-vl_chat_qwen-vl/ernie,L2,DINOv2,higher_is_better,44,44,pair_micro_mean,0.050538499989683426,0.015717833125129033,0.08597924655104422,2000,2000,20260724
+combination:qwen-vl_chat_qwen-vl/ernie,L2,LPIPS-Q,higher_is_better,44,44,cluster_macro_mean,0.026853926316271957,0.007239563140859627,0.045279042465704106,2000,2000,20260724
+combination:qwen-vl_chat_qwen-vl/ernie,L2,LPIPS-Q,higher_is_better,44,44,pair_micro_mean,0.026853926316271957,0.007239563140859627,0.045279042465704106,2000,2000,20260724
+combination:qwen-vl_chat_qwen-vl/ernie,L3,CLIP,higher_is_better,50,50,cluster_macro_mean,0.012505687793535962,-0.00446030530956173,0.029365996804221778,2000,2000,20260724
+combination:qwen-vl_chat_qwen-vl/ernie,L3,CLIP,higher_is_better,50,50,pair_micro_mean,0.012505687793535962,-0.00446030530956173,0.029365996804221778,2000,2000,20260724
+combination:qwen-vl_chat_qwen-vl/ernie,L3,DINOv2,higher_is_better,50,50,cluster_macro_mean,0.03035366673189463,-0.009929813021409708,0.07085857413323482,2000,2000,20260724
+combination:qwen-vl_chat_qwen-vl/ernie,L3,DINOv2,higher_is_better,50,50,pair_micro_mean,0.03035366673189463,-0.009929813021409708,0.07085857413323482,2000,2000,20260724
+combination:qwen-vl_chat_qwen-vl/ernie,L3,LPIPS-Q,higher_is_better,50,50,cluster_macro_mean,0.019141770852491052,0.003486156016988559,0.03560850081350447,2000,2000,20260724
+combination:qwen-vl_chat_qwen-vl/ernie,L3,LPIPS-Q,higher_is_better,50,50,pair_micro_mean,0.019141770852491052,0.003486156016988559,0.03560850081350447,2000,2000,20260724
+combination:qwen-vl_chat_qwen-vl/ernie,L4,CLIP,higher_is_better,50,50,cluster_macro_mean,0.0,0.0,0.0,2000,2000,20260724
+combination:qwen-vl_chat_qwen-vl/ernie,L4,CLIP,higher_is_better,50,50,pair_micro_mean,0.0,0.0,0.0,2000,2000,20260724
+combination:qwen-vl_chat_qwen-vl/ernie,L4,DINOv2,higher_is_better,50,50,cluster_macro_mean,0.0,0.0,0.0,2000,2000,20260724
+combination:qwen-vl_chat_qwen-vl/ernie,L4,DINOv2,higher_is_better,50,50,pair_micro_mean,0.0,0.0,0.0,2000,2000,20260724
+combination:qwen-vl_chat_qwen-vl/ernie,L4,LPIPS-Q,higher_is_better,50,50,cluster_macro_mean,0.0,0.0,0.0,2000,2000,20260724
+combination:qwen-vl_chat_qwen-vl/ernie,L4,LPIPS-Q,higher_is_better,50,50,pair_micro_mean,0.0,0.0,0.0,2000,2000,20260724
+combination:qwen-vl_chat_qwen-vl/flux,L1,CLIP,higher_is_better,0,0,cluster_macro_mean,NA,NA (insufficient_clusters),NA (insufficient_clusters),2000,0,20260724
+combination:qwen-vl_chat_qwen-vl/flux,L1,CLIP,higher_is_better,0,0,pair_micro_mean,NA,NA (insufficient_clusters),NA (insufficient_clusters),2000,0,20260724
+combination:qwen-vl_chat_qwen-vl/flux,L1,DINOv2,higher_is_better,0,0,cluster_macro_mean,NA,NA (insufficient_clusters),NA (insufficient_clusters),2000,0,20260724
+combination:qwen-vl_chat_qwen-vl/flux,L1,DINOv2,higher_is_better,0,0,pair_micro_mean,NA,NA (insufficient_clusters),NA (insufficient_clusters),2000,0,20260724
+combination:qwen-vl_chat_qwen-vl/flux,L1,LPIPS-Q,higher_is_better,0,0,cluster_macro_mean,NA,NA (insufficient_clusters),NA (insufficient_clusters),2000,0,20260724
+combination:qwen-vl_chat_qwen-vl/flux,L1,LPIPS-Q,higher_is_better,0,0,pair_micro_mean,NA,NA (insufficient_clusters),NA (insufficient_clusters),2000,0,20260724
+combination:qwen-vl_chat_qwen-vl/flux,L1-L3,CLIP,higher_is_better,94,50,cluster_macro_mean,0.016908469076023485,-0.0006831876218955816,0.03261196859806387,2000,2000,20260724
+combination:qwen-vl_chat_qwen-vl/flux,L1-L3,CLIP,higher_is_better,94,50,pair_micro_mean,0.01923324667872004,0.004668731618886951,0.03345161688058003,2000,2000,20260724
+combination:qwen-vl_chat_qwen-vl/flux,L1-L3,DINOv2,higher_is_better,94,50,cluster_macro_mean,0.0442508627256393,0.013671878190673281,0.07690864205540576,2000,2000,20260724
+combination:qwen-vl_chat_qwen-vl/flux,L1-L3,DINOv2,higher_is_better,94,50,pair_micro_mean,0.0459913455578356,0.01534593823129915,0.07797462828852622,2000,2000,20260724
+combination:qwen-vl_chat_qwen-vl/flux,L1-L3,LPIPS-Q,higher_is_better,94,50,cluster_macro_mean,0.026080683766602566,0.006848211546234007,0.04315462650632879,2000,2000,20260724
+combination:qwen-vl_chat_qwen-vl/flux,L1-L3,LPIPS-Q,higher_is_better,94,50,pair_micro_mean,0.026197713980961348,0.006010616660787441,0.044006697702697814,2000,2000,20260724
+combination:qwen-vl_chat_qwen-vl/flux,L2,CLIP,higher_is_better,44,44,cluster_macro_mean,0.03121641365601507,0.014982590556347108,0.04755274865425206,2000,2000,20260724
+combination:qwen-vl_chat_qwen-vl/flux,L2,CLIP,higher_is_better,44,44,pair_micro_mean,0.03121641365601507,0.014982590556347108,0.04755274865425206,2000,2000,20260724
+combination:qwen-vl_chat_qwen-vl/flux,L2,DINOv2,higher_is_better,44,44,cluster_macro_mean,0.05136432384346929,0.013020860283096581,0.0908156975212041,2000,2000,20260724
+combination:qwen-vl_chat_qwen-vl/flux,L2,DINOv2,higher_is_better,44,44,pair_micro_mean,0.05136432384346929,0.013020860283096581,0.0908156975212041,2000,2000,20260724
+combination:qwen-vl_chat_qwen-vl/flux,L2,LPIPS-Q,higher_is_better,44,44,cluster_macro_mean,0.023893969309302543,-0.0013344809704373094,0.045952638794577304,2000,2000,20260724
+combination:qwen-vl_chat_qwen-vl/flux,L2,LPIPS-Q,higher_is_better,44,44,pair_micro_mean,0.023893969309302543,-0.0013344809704373094,0.045952638794577304,2000,2000,20260724
+combination:qwen-vl_chat_qwen-vl/flux,L3,CLIP,higher_is_better,50,50,cluster_macro_mean,0.00868805973870042,-0.012927867571361624,0.028514714734461957,2000,2000,20260724
+combination:qwen-vl_chat_qwen-vl/flux,L3,CLIP,higher_is_better,50,50,pair_micro_mean,0.00868805973870042,-0.012927867571361624,0.028514714734461957,2000,2000,20260724
+combination:qwen-vl_chat_qwen-vl/flux,L3,DINOv2,higher_is_better,50,50,cluster_macro_mean,0.04126312466647793,-0.0021824711501515,0.08750281034235641,2000,2000,20260724
+combination:qwen-vl_chat_qwen-vl/flux,L3,DINOv2,higher_is_better,50,50,pair_micro_mean,0.04126312466647793,-0.0021824711501515,0.08750281034235641,2000,2000,20260724
+combination:qwen-vl_chat_qwen-vl/flux,L3,LPIPS-Q,higher_is_better,50,50,cluster_macro_mean,0.028225009292021097,0.007887580288877255,0.04783272009572738,2000,2000,20260724
+combination:qwen-vl_chat_qwen-vl/flux,L3,LPIPS-Q,higher_is_better,50,50,pair_micro_mean,0.028225009292021097,0.007887580288877255,0.04783272009572738,2000,2000,20260724
+combination:qwen-vl_chat_qwen-vl/flux,L4,CLIP,higher_is_better,50,50,cluster_macro_mean,0.0,0.0,0.0,2000,2000,20260724
+combination:qwen-vl_chat_qwen-vl/flux,L4,CLIP,higher_is_better,50,50,pair_micro_mean,0.0,0.0,0.0,2000,2000,20260724
+combination:qwen-vl_chat_qwen-vl/flux,L4,DINOv2,higher_is_better,50,50,cluster_macro_mean,0.0,0.0,0.0,2000,2000,20260724
+combination:qwen-vl_chat_qwen-vl/flux,L4,DINOv2,higher_is_better,50,50,pair_micro_mean,0.0,0.0,0.0,2000,2000,20260724
+combination:qwen-vl_chat_qwen-vl/flux,L4,LPIPS-Q,higher_is_better,50,50,cluster_macro_mean,0.0,0.0,0.0,2000,2000,20260724
+combination:qwen-vl_chat_qwen-vl/flux,L4,LPIPS-Q,higher_is_better,50,50,pair_micro_mean,0.0,0.0,0.0,2000,2000,20260724
+combination:qwen-vl_chat_qwen-vl/qwen,L1,CLIP,higher_is_better,0,0,cluster_macro_mean,NA,NA (insufficient_clusters),NA (insufficient_clusters),2000,0,20260724
+combination:qwen-vl_chat_qwen-vl/qwen,L1,CLIP,higher_is_better,0,0,pair_micro_mean,NA,NA (insufficient_clusters),NA (insufficient_clusters),2000,0,20260724
+combination:qwen-vl_chat_qwen-vl/qwen,L1,DINOv2,higher_is_better,0,0,cluster_macro_mean,NA,NA (insufficient_clusters),NA (insufficient_clusters),2000,0,20260724
+combination:qwen-vl_chat_qwen-vl/qwen,L1,DINOv2,higher_is_better,0,0,pair_micro_mean,NA,NA (insufficient_clusters),NA (insufficient_clusters),2000,0,20260724
+combination:qwen-vl_chat_qwen-vl/qwen,L1,LPIPS-Q,higher_is_better,0,0,cluster_macro_mean,NA,NA (insufficient_clusters),NA (insufficient_clusters),2000,0,20260724
+combination:qwen-vl_chat_qwen-vl/qwen,L1,LPIPS-Q,higher_is_better,0,0,pair_micro_mean,NA,NA (insufficient_clusters),NA (insufficient_clusters),2000,0,20260724
+combination:qwen-vl_chat_qwen-vl/qwen,L1-L3,CLIP,higher_is_better,94,50,cluster_macro_mean,0.019739887597673075,0.00731261499664493,0.033098058355288076,2000,2000,20260724
+combination:qwen-vl_chat_qwen-vl/qwen,L1-L3,CLIP,higher_is_better,94,50,pair_micro_mean,0.01959774806720145,0.0064976282771717336,0.03356916019483879,2000,2000,20260724
+combination:qwen-vl_chat_qwen-vl/qwen,L1-L3,DINOv2,higher_is_better,94,50,cluster_macro_mean,0.024765449684867,-0.006999916959621261,0.055506135089367394,2000,2000,20260724
+combination:qwen-vl_chat_qwen-vl/qwen,L1-L3,DINOv2,higher_is_better,94,50,pair_micro_mean,0.029331326165845457,0.0018112818381909495,0.05804551194026882,2000,2000,20260724
+combination:qwen-vl_chat_qwen-vl/qwen,L1-L3,LPIPS-Q,higher_is_better,94,50,cluster_macro_mean,0.030481486498259748,0.015731530169294777,0.04455875374885904,2000,2000,20260724
+combination:qwen-vl_chat_qwen-vl/qwen,L1-L3,LPIPS-Q,higher_is_better,94,50,pair_micro_mean,0.03096248246801837,0.015675110329743044,0.04526826494357822,2000,2000,20260724
+combination:qwen-vl_chat_qwen-vl/qwen,L2,CLIP,higher_is_better,44,44,cluster_macro_mean,0.03087800365984993,0.015700684698810453,0.0479978892127451,2000,2000,20260724
+combination:qwen-vl_chat_qwen-vl/qwen,L2,CLIP,higher_is_better,44,44,pair_micro_mean,0.03087800365984993,0.015700684698810453,0.0479978892127451,2000,2000,20260724
+combination:qwen-vl_chat_qwen-vl/qwen,L2,DINOv2,higher_is_better,44,44,cluster_macro_mean,0.04610457601357218,0.00941147344025147,0.08145674195275478,2000,2000,20260724
+combination:qwen-vl_chat_qwen-vl/qwen,L2,DINOv2,higher_is_better,44,44,pair_micro_mean,0.04610457601357218,0.00941147344025147,0.08145674195275478,2000,2000,20260724
+combination:qwen-vl_chat_qwen-vl/qwen,L2,LPIPS-Q,higher_is_better,44,44,cluster_macro_mean,0.026929846927865073,0.008624151036327502,0.04475507774098818,2000,2000,20260724
+combination:qwen-vl_chat_qwen-vl/qwen,L2,LPIPS-Q,higher_is_better,44,44,pair_micro_mean,0.026929846927865073,0.008624151036327502,0.04475507774098818,2000,2000,20260724
+combination:qwen-vl_chat_qwen-vl/qwen,L3,CLIP,higher_is_better,50,50,cluster_macro_mean,0.009671123145670792,-0.005212519255436795,0.023966873679270362,2000,2000,20260724
+combination:qwen-vl_chat_qwen-vl/qwen,L3,CLIP,higher_is_better,50,50,pair_micro_mean,0.009671123145670792,-0.005212519255436795,0.023966873679270362,2000,2000,20260724
+combination:qwen-vl_chat_qwen-vl/qwen,L3,DINOv2,higher_is_better,50,50,cluster_macro_mean,0.014570866299845947,-0.02364758536475041,0.05431890855647501,2000,2000,20260724
+combination:qwen-vl_chat_qwen-vl/qwen,L3,DINOv2,higher_is_better,50,50,pair_micro_mean,0.014570866299845947,-0.02364758536475041,0.05431890855647501,2000,2000,20260724
+combination:qwen-vl_chat_qwen-vl/qwen,L3,LPIPS-Q,higher_is_better,50,50,cluster_macro_mean,0.03451120174335326,0.015017969802868139,0.05399622817334379,2000,2000,20260724
+combination:qwen-vl_chat_qwen-vl/qwen,L3,LPIPS-Q,higher_is_better,50,50,pair_micro_mean,0.03451120174335326,0.015017969802868139,0.05399622817334379,2000,2000,20260724
+combination:qwen-vl_chat_qwen-vl/qwen,L4,CLIP,higher_is_better,50,50,cluster_macro_mean,0.0,0.0,0.0,2000,2000,20260724
+combination:qwen-vl_chat_qwen-vl/qwen,L4,CLIP,higher_is_better,50,50,pair_micro_mean,0.0,0.0,0.0,2000,2000,20260724
+combination:qwen-vl_chat_qwen-vl/qwen,L4,DINOv2,higher_is_better,50,50,cluster_macro_mean,0.0,0.0,0.0,2000,2000,20260724
+combination:qwen-vl_chat_qwen-vl/qwen,L4,DINOv2,higher_is_better,50,50,pair_micro_mean,0.0,0.0,0.0,2000,2000,20260724
+combination:qwen-vl_chat_qwen-vl/qwen,L4,LPIPS-Q,higher_is_better,50,50,cluster_macro_mean,0.0,0.0,0.0,2000,2000,20260724
+combination:qwen-vl_chat_qwen-vl/qwen,L4,LPIPS-Q,higher_is_better,50,50,pair_micro_mean,0.0,0.0,0.0,2000,2000,20260724
+combination:qwen-vl_chat_qwen-vl/zimage,L1,CLIP,higher_is_better,0,0,cluster_macro_mean,NA,NA (insufficient_clusters),NA (insufficient_clusters),2000,0,20260724
+combination:qwen-vl_chat_qwen-vl/zimage,L1,CLIP,higher_is_better,0,0,pair_micro_mean,NA,NA (insufficient_clusters),NA (insufficient_clusters),2000,0,20260724
+combination:qwen-vl_chat_qwen-vl/zimage,L1,DINOv2,higher_is_better,0,0,cluster_macro_mean,NA,NA (insufficient_clusters),NA (insufficient_clusters),2000,0,20260724
+combination:qwen-vl_chat_qwen-vl/zimage,L1,DINOv2,higher_is_better,0,0,pair_micro_mean,NA,NA (insufficient_clusters),NA (insufficient_clusters),2000,0,20260724
+combination:qwen-vl_chat_qwen-vl/zimage,L1,LPIPS-Q,higher_is_better,0,0,cluster_macro_mean,NA,NA (insufficient_clusters),NA (insufficient_clusters),2000,0,20260724
+combination:qwen-vl_chat_qwen-vl/zimage,L1,LPIPS-Q,higher_is_better,0,0,pair_micro_mean,NA,NA (insufficient_clusters),NA (insufficient_clusters),2000,0,20260724
+combination:qwen-vl_chat_qwen-vl/zimage,L1-L3,CLIP,higher_is_better,94,50,cluster_macro_mean,0.027735557302887914,0.01412826289272345,0.041903258830044594,2000,2000,20260724
+combination:qwen-vl_chat_qwen-vl/zimage,L1-L3,CLIP,higher_is_better,94,50,pair_micro_mean,0.029303666043553958,0.016333615774737707,0.04296991962418917,2000,2000,20260724
+combination:qwen-vl_chat_qwen-vl/zimage,L1-L3,DINOv2,higher_is_better,94,50,cluster_macro_mean,0.06848218679613498,0.038727809188403226,0.10074729267749004,2000,2000,20260724
+combination:qwen-vl_chat_qwen-vl/zimage,L1-L3,DINOv2,higher_is_better,94,50,pair_micro_mean,0.07087721443634319,0.04221472277549317,0.10167258672117617,2000,2000,20260724
+combination:qwen-vl_chat_qwen-vl/zimage,L1-L3,LPIPS-Q,higher_is_better,94,50,cluster_macro_mean,0.03959145029931194,0.024603523642241065,0.05463184923769121,2000,2000,20260724
+combination:qwen-vl_chat_qwen-vl/zimage,L1-L3,LPIPS-Q,higher_is_better,94,50,pair_micro_mean,0.038852580489942494,0.023858917142173357,0.05404746079884058,2000,2000,20260724
+combination:qwen-vl_chat_qwen-vl/zimage,L2,CLIP,higher_is_better,44,44,cluster_macro_mean,0.04002862621434118,0.0237824330833022,0.05686446218457804,2000,2000,20260724
+combination:qwen-vl_chat_qwen-vl/zimage,L2,CLIP,higher_is_better,44,44,pair_micro_mean,0.04002862621434118,0.0237824330833022,0.05686446218457804,2000,2000,20260724
+combination:qwen-vl_chat_qwen-vl/zimage,L2,DINOv2,higher_is_better,44,44,cluster_macro_mean,0.09521407016310737,0.06342233581583355,0.12957090096062626,2000,2000,20260724
+combination:qwen-vl_chat_qwen-vl/zimage,L2,DINOv2,higher_is_better,44,44,pair_micro_mean,0.09521407016310737,0.06342233581583355,0.12957090096062626,2000,2000,20260724
+combination:qwen-vl_chat_qwen-vl/zimage,L2,LPIPS-Q,higher_is_better,44,44,cluster_macro_mean,0.04197161785620871,0.021245362861493432,0.06270736455555535,2000,2000,20260724
+combination:qwen-vl_chat_qwen-vl/zimage,L2,LPIPS-Q,higher_is_better,44,44,pair_micro_mean,0.04197161785620871,0.021245362861493432,0.06270736455555535,2000,2000,20260724
+combination:qwen-vl_chat_qwen-vl/zimage,L3,CLIP,higher_is_better,50,50,cluster_macro_mean,0.0198657010932612,0.0026096364532576404,0.0367582441968774,2000,2000,20260724
+combination:qwen-vl_chat_qwen-vl/zimage,L3,CLIP,higher_is_better,50,50,pair_micro_mean,0.0198657010932612,0.0026096364532576404,0.0367582441968774,2000,2000,20260724
+combination:qwen-vl_chat_qwen-vl/zimage,L3,DINOv2,higher_is_better,50,50,cluster_macro_mean,0.04946078139679073,0.009365418994314928,0.09072988690301266,2000,2000,20260724
+combination:qwen-vl_chat_qwen-vl/zimage,L3,DINOv2,higher_is_better,50,50,pair_micro_mean,0.04946078139679073,0.009365418994314928,0.09072988690301266,2000,2000,20260724
+combination:qwen-vl_chat_qwen-vl/zimage,L3,LPIPS-Q,higher_is_better,50,50,cluster_macro_mean,0.03610782760762822,0.019823178738395775,0.053793684679030465,2000,2000,20260724
+combination:qwen-vl_chat_qwen-vl/zimage,L3,LPIPS-Q,higher_is_better,50,50,pair_micro_mean,0.03610782760762822,0.019823178738395775,0.053793684679030465,2000,2000,20260724
+combination:qwen-vl_chat_qwen-vl/zimage,L4,CLIP,higher_is_better,50,50,cluster_macro_mean,0.0,0.0,0.0,2000,2000,20260724
+combination:qwen-vl_chat_qwen-vl/zimage,L4,CLIP,higher_is_better,50,50,pair_micro_mean,0.0,0.0,0.0,2000,2000,20260724
+combination:qwen-vl_chat_qwen-vl/zimage,L4,DINOv2,higher_is_better,50,50,cluster_macro_mean,0.0,0.0,0.0,2000,2000,20260724
+combination:qwen-vl_chat_qwen-vl/zimage,L4,DINOv2,higher_is_better,50,50,pair_micro_mean,0.0,0.0,0.0,2000,2000,20260724
+combination:qwen-vl_chat_qwen-vl/zimage,L4,LPIPS-Q,higher_is_better,50,50,cluster_macro_mean,0.0,0.0,0.0,2000,2000,20260724
+combination:qwen-vl_chat_qwen-vl/zimage,L4,LPIPS-Q,higher_is_better,50,50,pair_micro_mean,0.0,0.0,0.0,2000,2000,20260724
+describer:doubao_chat_doubao-seed-2-0-mini-260428,L1,CLIP,higher_is_better,0,0,cluster_macro_mean,NA,NA (insufficient_clusters),NA (insufficient_clusters),2000,0,20260724
+describer:doubao_chat_doubao-seed-2-0-mini-260428,L1,CLIP,higher_is_better,0,0,pair_micro_mean,NA,NA (insufficient_clusters),NA (insufficient_clusters),2000,0,20260724
+describer:doubao_chat_doubao-seed-2-0-mini-260428,L1,DINOv2,higher_is_better,0,0,cluster_macro_mean,NA,NA (insufficient_clusters),NA (insufficient_clusters),2000,0,20260724
+describer:doubao_chat_doubao-seed-2-0-mini-260428,L1,DINOv2,higher_is_better,0,0,pair_micro_mean,NA,NA (insufficient_clusters),NA (insufficient_clusters),2000,0,20260724
+describer:doubao_chat_doubao-seed-2-0-mini-260428,L1,LPIPS-Q,higher_is_better,0,0,cluster_macro_mean,NA,NA (insufficient_clusters),NA (insufficient_clusters),2000,0,20260724
+describer:doubao_chat_doubao-seed-2-0-mini-260428,L1,LPIPS-Q,higher_is_better,0,0,pair_micro_mean,NA,NA (insufficient_clusters),NA (insufficient_clusters),2000,0,20260724
+describer:doubao_chat_doubao-seed-2-0-mini-260428,L1-L3,CLIP,higher_is_better,376,50,cluster_macro_mean,0.06324150247130766,0.047796418961878855,0.07967181795289173,2000,2000,20260724
+describer:doubao_chat_doubao-seed-2-0-mini-260428,L1-L3,CLIP,higher_is_better,376,50,pair_micro_mean,0.06483977386158282,0.04909158011233532,0.08111133218005012,2000,2000,20260724
+describer:doubao_chat_doubao-seed-2-0-mini-260428,L1-L3,DINOv2,higher_is_better,376,50,cluster_macro_mean,0.1218610923581926,0.08330074939839242,0.16004734164236709,2000,2000,20260724
+describer:doubao_chat_doubao-seed-2-0-mini-260428,L1-L3,DINOv2,higher_is_better,376,50,pair_micro_mean,0.12594820835937717,0.08529535697806068,0.16574557514218255,2000,2000,20260724
+describer:doubao_chat_doubao-seed-2-0-mini-260428,L1-L3,LPIPS-Q,higher_is_better,376,50,cluster_macro_mean,0.0328683433234138,0.01757639089701622,0.04882711555688916,2000,2000,20260724
+describer:doubao_chat_doubao-seed-2-0-mini-260428,L1-L3,LPIPS-Q,higher_is_better,376,50,pair_micro_mean,0.03528967562880783,0.020231591300457704,0.05132074397071029,2000,2000,20260724
+describer:doubao_chat_doubao-seed-2-0-mini-260428,L2,CLIP,higher_is_better,176,44,cluster_macro_mean,0.09009323940765486,0.06580264528117032,0.1146046028990437,2000,2000,20260724
+describer:doubao_chat_doubao-seed-2-0-mini-260428,L2,CLIP,higher_is_better,176,44,pair_micro_mean,0.09009323940765486,0.06580264528117032,0.1146046028990437,2000,2000,20260724
+describer:doubao_chat_doubao-seed-2-0-mini-260428,L2,DINOv2,higher_is_better,176,44,cluster_macro_mean,0.17718348450558286,0.11693926193591969,0.23323121769251928,2000,2000,20260724
+describer:doubao_chat_doubao-seed-2-0-mini-260428,L2,DINOv2,higher_is_better,176,44,pair_micro_mean,0.17718348450558286,0.11693926193591969,0.23323121769251928,2000,2000,20260724
+describer:doubao_chat_doubao-seed-2-0-mini-260428,L2,LPIPS-Q,higher_is_better,176,44,cluster_macro_mean,0.032145228838759005,0.009651803873336466,0.05365776730309732,2000,2000,20260724
+describer:doubao_chat_doubao-seed-2-0-mini-260428,L2,LPIPS-Q,higher_is_better,176,44,pair_micro_mean,0.032145228838759005,0.009651803873336466,0.05365776730309732,2000,2000,20260724
+describer:doubao_chat_doubao-seed-2-0-mini-260428,L3,CLIP,higher_is_better,200,50,cluster_macro_mean,0.04261672418103944,0.02756442671991174,0.05811463283475173,2000,2000,20260724
+describer:doubao_chat_doubao-seed-2-0-mini-260428,L3,CLIP,higher_is_better,200,50,pair_micro_mean,0.04261672418103944,0.02756442671991174,0.05811463283475173,2000,2000,20260724
+describer:doubao_chat_doubao-seed-2-0-mini-260428,L3,DINOv2,higher_is_better,200,50,cluster_macro_mean,0.08086116535071616,0.04428349367695245,0.11917456206494488,2000,2000,20260724
+describer:doubao_chat_doubao-seed-2-0-mini-260428,L3,DINOv2,higher_is_better,200,50,pair_micro_mean,0.08086116535071616,0.04428349367695245,0.11917456206494488,2000,2000,20260724
+describer:doubao_chat_doubao-seed-2-0-mini-260428,L3,LPIPS-Q,higher_is_better,200,50,cluster_macro_mean,0.0380567888040508,0.02079147114152085,0.05501444488285374,2000,2000,20260724
+describer:doubao_chat_doubao-seed-2-0-mini-260428,L3,LPIPS-Q,higher_is_better,200,50,pair_micro_mean,0.0380567888040508,0.02079147114152085,0.05501444488285374,2000,2000,20260724
+describer:doubao_chat_doubao-seed-2-0-mini-260428,L4,CLIP,higher_is_better,200,50,cluster_macro_mean,0.0,0.0,0.0,2000,2000,20260724
+describer:doubao_chat_doubao-seed-2-0-mini-260428,L4,CLIP,higher_is_better,200,50,pair_micro_mean,0.0,0.0,0.0,2000,2000,20260724
+describer:doubao_chat_doubao-seed-2-0-mini-260428,L4,DINOv2,higher_is_better,200,50,cluster_macro_mean,0.0,0.0,0.0,2000,2000,20260724
+describer:doubao_chat_doubao-seed-2-0-mini-260428,L4,DINOv2,higher_is_better,200,50,pair_micro_mean,0.0,0.0,0.0,2000,2000,20260724
+describer:doubao_chat_doubao-seed-2-0-mini-260428,L4,LPIPS-Q,higher_is_better,200,50,cluster_macro_mean,0.0,0.0,0.0,2000,2000,20260724
+describer:doubao_chat_doubao-seed-2-0-mini-260428,L4,LPIPS-Q,higher_is_better,200,50,pair_micro_mean,0.0,0.0,0.0,2000,2000,20260724
+describer:internvl_chat_internvl,L1,CLIP,higher_is_better,0,0,cluster_macro_mean,NA,NA (insufficient_clusters),NA (insufficient_clusters),2000,0,20260724
+describer:internvl_chat_internvl,L1,CLIP,higher_is_better,0,0,pair_micro_mean,NA,NA (insufficient_clusters),NA (insufficient_clusters),2000,0,20260724
+describer:internvl_chat_internvl,L1,DINOv2,higher_is_better,0,0,cluster_macro_mean,NA,NA (insufficient_clusters),NA (insufficient_clusters),2000,0,20260724
+describer:internvl_chat_internvl,L1,DINOv2,higher_is_better,0,0,pair_micro_mean,NA,NA (insufficient_clusters),NA (insufficient_clusters),2000,0,20260724
+describer:internvl_chat_internvl,L1,LPIPS-Q,higher_is_better,0,0,cluster_macro_mean,NA,NA (insufficient_clusters),NA (insufficient_clusters),2000,0,20260724
+describer:internvl_chat_internvl,L1,LPIPS-Q,higher_is_better,0,0,pair_micro_mean,NA,NA (insufficient_clusters),NA (insufficient_clusters),2000,0,20260724
+describer:internvl_chat_internvl,L1-L3,CLIP,higher_is_better,300,49,cluster_macro_mean,0.02160177692622503,0.008090182532220509,0.03572540474627113,2000,2000,20260724
+describer:internvl_chat_internvl,L1-L3,CLIP,higher_is_better,300,49,pair_micro_mean,0.021317483995927998,0.0057632616224422605,0.03795138747852885,2000,2000,20260724
+describer:internvl_chat_internvl,L1-L3,DINOv2,higher_is_better,300,49,cluster_macro_mean,0.022685706667818828,-0.004469506406228838,0.0509254699395473,2000,2000,20260724
+describer:internvl_chat_internvl,L1-L3,DINOv2,higher_is_better,300,49,pair_micro_mean,0.022469629740058217,-0.009455465234834759,0.054913347084568395,2000,2000,20260724
+describer:internvl_chat_internvl,L1-L3,LPIPS-Q,higher_is_better,300,49,cluster_macro_mean,0.014930614059684027,0.0014857353354816771,0.028312123431192337,2000,2000,20260724
+describer:internvl_chat_internvl,L1-L3,LPIPS-Q,higher_is_better,300,49,pair_micro_mean,0.012744779966105726,-0.001560394756924537,0.02797573041375971,2000,2000,20260724
+describer:internvl_chat_internvl,L2,CLIP,higher_is_better,104,26,cluster_macro_mean,0.017590611796535448,-0.008012861490761648,0.04638079891459079,2000,2000,20260724
+describer:internvl_chat_internvl,L2,CLIP,higher_is_better,104,26,pair_micro_mean,0.017590611796535448,-0.008012861490761648,0.04638079891459079,2000,2000,20260724
+describer:internvl_chat_internvl,L2,DINOv2,higher_is_better,104,26,cluster_macro_mean,0.015443141161093688,-0.054211136024574,0.07822755444083576,2000,2000,20260724
+describer:internvl_chat_internvl,L2,DINOv2,higher_is_better,104,26,pair_micro_mean,0.015443141161093688,-0.054211136024574,0.07822755444083576,2000,2000,20260724
+describer:internvl_chat_internvl,L2,LPIPS-Q,higher_is_better,104,26,cluster_macro_mean,-0.00016380819698389053,-0.02394284257740834,0.0228515306202832,2000,2000,20260724
+describer:internvl_chat_internvl,L2,LPIPS-Q,higher_is_better,104,26,pair_micro_mean,-0.00016380819698389053,-0.02394284257740834,0.0228515306202832,2000,2000,20260724
+describer:internvl_chat_internvl,L3,CLIP,higher_is_better,196,49,cluster_macro_mean,0.023295008020095466,0.010273608812729698,0.03730329518208336,2000,2000,20260724
+describer:internvl_chat_internvl,L3,CLIP,higher_is_better,196,49,pair_micro_mean,0.023295008020095466,0.010273608812729698,0.03730329518208336,2000,2000,20260724
+describer:internvl_chat_internvl,L3,DINOv2,higher_is_better,196,49,cluster_macro_mean,0.026197970618692466,0.0017167753752177135,0.05200255104926487,2000,2000,20260724
+describer:internvl_chat_internvl,L3,DINOv2,higher_is_better,196,49,pair_micro_mean,0.026197970618692466,0.0017167753752177135,0.05200255104926487,2000,2000,20260724
+describer:internvl_chat_internvl,L3,LPIPS-Q,higher_is_better,196,49,cluster_macro_mean,0.01959423490978593,0.0064249492865739765,0.03380732757641233,2000,2000,20260724
+describer:internvl_chat_internvl,L3,LPIPS-Q,higher_is_better,196,49,pair_micro_mean,0.01959423490978593,0.0064249492865739765,0.03380732757641233,2000,2000,20260724
+describer:internvl_chat_internvl,L4,CLIP,higher_is_better,200,50,cluster_macro_mean,0.0,0.0,0.0,2000,2000,20260724
+describer:internvl_chat_internvl,L4,CLIP,higher_is_better,200,50,pair_micro_mean,0.0,0.0,0.0,2000,2000,20260724
+describer:internvl_chat_internvl,L4,DINOv2,higher_is_better,200,50,cluster_macro_mean,0.0,0.0,0.0,2000,2000,20260724
+describer:internvl_chat_internvl,L4,DINOv2,higher_is_better,200,50,pair_micro_mean,0.0,0.0,0.0,2000,2000,20260724
+describer:internvl_chat_internvl,L4,LPIPS-Q,higher_is_better,200,50,cluster_macro_mean,0.0,0.0,0.0,2000,2000,20260724
+describer:internvl_chat_internvl,L4,LPIPS-Q,higher_is_better,200,50,pair_micro_mean,0.0,0.0,0.0,2000,2000,20260724
+describer:openai_responses_gpt-5.4-mini,L1,CLIP,higher_is_better,0,0,cluster_macro_mean,NA,NA (insufficient_clusters),NA (insufficient_clusters),2000,0,20260724
+describer:openai_responses_gpt-5.4-mini,L1,CLIP,higher_is_better,0,0,pair_micro_mean,NA,NA (insufficient_clusters),NA (insufficient_clusters),2000,0,20260724
+describer:openai_responses_gpt-5.4-mini,L1,DINOv2,higher_is_better,0,0,cluster_macro_mean,NA,NA (insufficient_clusters),NA (insufficient_clusters),2000,0,20260724
+describer:openai_responses_gpt-5.4-mini,L1,DINOv2,higher_is_better,0,0,pair_micro_mean,NA,NA (insufficient_clusters),NA (insufficient_clusters),2000,0,20260724
+describer:openai_responses_gpt-5.4-mini,L1,LPIPS-Q,higher_is_better,0,0,cluster_macro_mean,NA,NA (insufficient_clusters),NA (insufficient_clusters),2000,0,20260724
+describer:openai_responses_gpt-5.4-mini,L1,LPIPS-Q,higher_is_better,0,0,pair_micro_mean,NA,NA (insufficient_clusters),NA (insufficient_clusters),2000,0,20260724
+describer:openai_responses_gpt-5.4-mini,L1-L3,CLIP,higher_is_better,392,50,cluster_macro_mean,0.03357537149444902,0.022354669685122435,0.04552035361233684,2000,2000,20260724
+describer:openai_responses_gpt-5.4-mini,L1-L3,CLIP,higher_is_better,392,50,pair_micro_mean,0.034041964836235186,0.022628517249752726,0.04600118624339716,2000,2000,20260724
+describer:openai_responses_gpt-5.4-mini,L1-L3,DINOv2,higher_is_better,392,50,cluster_macro_mean,0.055825144506756914,0.03076939667048507,0.08162217892715627,2000,2000,20260724
+describer:openai_responses_gpt-5.4-mini,L1-L3,DINOv2,higher_is_better,392,50,pair_micro_mean,0.05633296048334438,0.030718768174426335,0.08197024952079894,2000,2000,20260724
+describer:openai_responses_gpt-5.4-mini,L1-L3,LPIPS-Q,higher_is_better,392,50,cluster_macro_mean,0.0421622107692241,0.031553112042218154,0.05336867502874237,2000,2000,20260724
+describer:openai_responses_gpt-5.4-mini,L1-L3,LPIPS-Q,higher_is_better,392,50,pair_micro_mean,0.041024743902686026,0.030839754020998318,0.052272879761055255,2000,2000,20260724
+describer:openai_responses_gpt-5.4-mini,L2,CLIP,higher_is_better,192,48,cluster_macro_mean,0.051032211452383354,0.035292195097524515,0.06782616761577652,2000,2000,20260724
+describer:openai_responses_gpt-5.4-mini,L2,CLIP,higher_is_better,192,48,pair_micro_mean,0.051032211452383354,0.035292195097524515,0.06782616761577652,2000,2000,20260724
+describer:openai_responses_gpt-5.4-mini,L2,DINOv2,higher_is_better,192,48,cluster_macro_mean,0.08557747276489552,0.04996365276248314,0.12153061746339365,2000,2000,20260724
+describer:openai_responses_gpt-5.4-mini,L2,DINOv2,higher_is_better,192,48,pair_micro_mean,0.08557747276489552,0.04996365276248314,0.12153061746339365,2000,2000,20260724
+describer:openai_responses_gpt-5.4-mini,L2,LPIPS-Q,higher_is_better,192,48,cluster_macro_mean,0.03235375455457605,0.018052957110592568,0.04661102297946414,2000,2000,20260724
+describer:openai_responses_gpt-5.4-mini,L2,LPIPS-Q,higher_is_better,192,48,pair_micro_mean,0.03235375455457605,0.018052957110592568,0.04661102297946414,2000,2000,20260724
+describer:openai_responses_gpt-5.4-mini,L3,CLIP,higher_is_better,200,50,cluster_macro_mean,0.017731328084732954,0.006149466740423421,0.029417210489491436,2000,2000,20260724
+describer:openai_responses_gpt-5.4-mini,L3,CLIP,higher_is_better,200,50,pair_micro_mean,0.017731328084732954,0.006149466740423421,0.029417210489491436,2000,2000,20260724
+describer:openai_responses_gpt-5.4-mini,L3,DINOv2,higher_is_better,200,50,cluster_macro_mean,0.028258228693055276,-0.00029444380447752455,0.05686601822566667,2000,2000,20260724
+describer:openai_responses_gpt-5.4-mini,L3,DINOv2,higher_is_better,200,50,pair_micro_mean,0.028258228693055276,-0.00029444380447752455,0.05686601822566667,2000,2000,20260724
+describer:openai_responses_gpt-5.4-mini,L3,LPIPS-Q,higher_is_better,200,50,cluster_macro_mean,0.0493488936768716,0.03605156364616305,0.06270278828577124,2000,2000,20260724
+describer:openai_responses_gpt-5.4-mini,L3,LPIPS-Q,higher_is_better,200,50,pair_micro_mean,0.0493488936768716,0.03605156364616305,0.06270278828577124,2000,2000,20260724
+describer:openai_responses_gpt-5.4-mini,L4,CLIP,higher_is_better,200,50,cluster_macro_mean,0.0,0.0,0.0,2000,2000,20260724
+describer:openai_responses_gpt-5.4-mini,L4,CLIP,higher_is_better,200,50,pair_micro_mean,0.0,0.0,0.0,2000,2000,20260724
+describer:openai_responses_gpt-5.4-mini,L4,DINOv2,higher_is_better,200,50,cluster_macro_mean,0.0,0.0,0.0,2000,2000,20260724
+describer:openai_responses_gpt-5.4-mini,L4,DINOv2,higher_is_better,200,50,pair_micro_mean,0.0,0.0,0.0,2000,2000,20260724
+describer:openai_responses_gpt-5.4-mini,L4,LPIPS-Q,higher_is_better,200,50,cluster_macro_mean,0.0,0.0,0.0,2000,2000,20260724
+describer:openai_responses_gpt-5.4-mini,L4,LPIPS-Q,higher_is_better,200,50,pair_micro_mean,0.0,0.0,0.0,2000,2000,20260724
+describer:qwen-vl_chat_qwen-vl,L1,CLIP,higher_is_better,0,0,cluster_macro_mean,NA,NA (insufficient_clusters),NA (insufficient_clusters),2000,0,20260724
+describer:qwen-vl_chat_qwen-vl,L1,CLIP,higher_is_better,0,0,pair_micro_mean,NA,NA (insufficient_clusters),NA (insufficient_clusters),2000,0,20260724
+describer:qwen-vl_chat_qwen-vl,L1,DINOv2,higher_is_better,0,0,cluster_macro_mean,NA,NA (insufficient_clusters),NA (insufficient_clusters),2000,0,20260724
+describer:qwen-vl_chat_qwen-vl,L1,DINOv2,higher_is_better,0,0,pair_micro_mean,NA,NA (insufficient_clusters),NA (insufficient_clusters),2000,0,20260724
+describer:qwen-vl_chat_qwen-vl,L1,LPIPS-Q,higher_is_better,0,0,cluster_macro_mean,NA,NA (insufficient_clusters),NA (insufficient_clusters),2000,0,20260724
+describer:qwen-vl_chat_qwen-vl,L1,LPIPS-Q,higher_is_better,0,0,pair_micro_mean,NA,NA (insufficient_clusters),NA (insufficient_clusters),2000,0,20260724
+describer:qwen-vl_chat_qwen-vl,L1-L3,CLIP,higher_is_better,376,50,cluster_macro_mean,0.020424182773831442,0.009416084689055559,0.03130577836249224,2000,2000,20260724
+describer:qwen-vl_chat_qwen-vl,L1-L3,CLIP,higher_is_better,376,50,pair_micro_mean,0.021026645345376464,0.010349873707814915,0.03156916882650696,2000,2000,20260724
+describer:qwen-vl_chat_qwen-vl,L1-L3,DINOv2,higher_is_better,376,50,cluster_macro_mean,0.04433453843526082,0.017274809431271982,0.07227480807145349,2000,2000,20260724
+describer:qwen-vl_chat_qwen-vl,L1-L3,DINOv2,higher_is_better,376,50,pair_micro_mean,0.0465004431786784,0.02171878130326993,0.07303921121151895,2000,2000,20260724
+describer:qwen-vl_chat_qwen-vl,L1-L3,LPIPS-Q,higher_is_better,376,50,cluster_macro_mean,0.02962539166266028,0.015821600928007162,0.042635924278850795,2000,2000,20260724
+describer:qwen-vl_chat_qwen-vl,L1-L3,LPIPS-Q,higher_is_better,376,50,pair_micro_mean,0.0296911232255298,0.01587517412228897,0.04308002512484056,2000,2000,20260724
+describer:qwen-vl_chat_qwen-vl,L2,CLIP,higher_is_better,176,44,cluster_macro_mean,0.030508466257404155,0.019218747834410597,0.04213787807583658,2000,2000,20260724
+describer:qwen-vl_chat_qwen-vl,L2,CLIP,higher_is_better,176,44,pair_micro_mean,0.030508466257404155,0.019218747834410597,0.04213787807583658,2000,2000,20260724
+describer:qwen-vl_chat_qwen-vl,L2,DINOv2,higher_is_better,176,44,cluster_macro_mean,0.06080536750245806,0.03424570333740619,0.08905319981183017,2000,2000,20260724
+describer:qwen-vl_chat_qwen-vl,L2,DINOv2,higher_is_better,176,44,pair_micro_mean,0.06080536750245806,0.03424570333740619,0.08905319981183017,2000,2000,20260724
+describer:qwen-vl_chat_qwen-vl,L2,LPIPS-Q,higher_is_better,176,44,cluster_macro_mean,0.02991234010241207,0.012224641729507968,0.046575215792572,2000,2000,20260724
+describer:qwen-vl_chat_qwen-vl,L2,LPIPS-Q,higher_is_better,176,44,pair_micro_mean,0.02991234010241207,0.012224641729507968,0.046575215792572,2000,2000,20260724
+describer:qwen-vl_chat_qwen-vl,L3,CLIP,higher_is_better,200,50,cluster_macro_mean,0.012682642942792095,-0.0002042341742110079,0.025921702023348675,2000,2000,20260724
+describer:qwen-vl_chat_qwen-vl,L3,CLIP,higher_is_better,200,50,pair_micro_mean,0.012682642942792095,-0.0002042341742110079,0.025921702023348675,2000,2000,20260724
+describer:qwen-vl_chat_qwen-vl,L3,DINOv2,higher_is_better,200,50,cluster_macro_mean,0.03391210977375231,-0.0024865379530964776,0.07047787260533046,2000,2000,20260724
+describer:qwen-vl_chat_qwen-vl,L3,DINOv2,higher_is_better,200,50,pair_micro_mean,0.03391210977375231,-0.0024865379530964776,0.07047787260533046,2000,2000,20260724
+describer:qwen-vl_chat_qwen-vl,L3,LPIPS-Q,higher_is_better,200,50,cluster_macro_mean,0.029496452373873407,0.014297778951920505,0.04520942138554623,2000,2000,20260724
+describer:qwen-vl_chat_qwen-vl,L3,LPIPS-Q,higher_is_better,200,50,pair_micro_mean,0.029496452373873407,0.014297778951920505,0.04520942138554623,2000,2000,20260724
+describer:qwen-vl_chat_qwen-vl,L4,CLIP,higher_is_better,200,50,cluster_macro_mean,0.0,0.0,0.0,2000,2000,20260724
+describer:qwen-vl_chat_qwen-vl,L4,CLIP,higher_is_better,200,50,pair_micro_mean,0.0,0.0,0.0,2000,2000,20260724
+describer:qwen-vl_chat_qwen-vl,L4,DINOv2,higher_is_better,200,50,cluster_macro_mean,0.0,0.0,0.0,2000,2000,20260724
+describer:qwen-vl_chat_qwen-vl,L4,DINOv2,higher_is_better,200,50,pair_micro_mean,0.0,0.0,0.0,2000,2000,20260724
+describer:qwen-vl_chat_qwen-vl,L4,LPIPS-Q,higher_is_better,200,50,cluster_macro_mean,0.0,0.0,0.0,2000,2000,20260724
+describer:qwen-vl_chat_qwen-vl,L4,LPIPS-Q,higher_is_better,200,50,pair_micro_mean,0.0,0.0,0.0,2000,2000,20260724
+generator:ernie,L1,CLIP,higher_is_better,0,0,cluster_macro_mean,NA,NA (insufficient_clusters),NA (insufficient_clusters),2000,0,20260724
+generator:ernie,L1,CLIP,higher_is_better,0,0,pair_micro_mean,NA,NA (insufficient_clusters),NA (insufficient_clusters),2000,0,20260724
+generator:ernie,L1,DINOv2,higher_is_better,0,0,cluster_macro_mean,NA,NA (insufficient_clusters),NA (insufficient_clusters),2000,0,20260724
+generator:ernie,L1,DINOv2,higher_is_better,0,0,pair_micro_mean,NA,NA (insufficient_clusters),NA (insufficient_clusters),2000,0,20260724
+generator:ernie,L1,LPIPS-Q,higher_is_better,0,0,cluster_macro_mean,NA,NA (insufficient_clusters),NA (insufficient_clusters),2000,0,20260724
+generator:ernie,L1,LPIPS-Q,higher_is_better,0,0,pair_micro_mean,NA,NA (insufficient_clusters),NA (insufficient_clusters),2000,0,20260724
+generator:ernie,L1-L3,CLIP,higher_is_better,361,50,cluster_macro_mean,0.028578027026319557,0.020845132420745392,0.0368864080587156,2000,2000,20260724
+generator:ernie,L1-L3,CLIP,higher_is_better,361,50,pair_micro_mean,0.02831689220416159,0.020321152345599707,0.03656458851841062,2000,2000,20260724
+generator:ernie,L1-L3,DINOv2,higher_is_better,361,50,cluster_macro_mean,0.05574418669118895,0.03385900955886951,0.07648749502936435,2000,2000,20260724
+generator:ernie,L1-L3,DINOv2,higher_is_better,361,50,pair_micro_mean,0.05644173682542438,0.03333794516001711,0.07823397619461202,2000,2000,20260724
+generator:ernie,L1-L3,LPIPS-Q,higher_is_better,361,50,cluster_macro_mean,0.02694288069369135,0.017842404370374924,0.03657584741486106,2000,2000,20260724
+generator:ernie,L1-L3,LPIPS-Q,higher_is_better,361,50,pair_micro_mean,0.027830717940405942,0.018451638500881745,0.03771715435916593,2000,2000,20260724
+generator:ernie,L2,CLIP,higher_is_better,162,50,cluster_macro_mean,0.04375784057171551,0.03180066476789554,0.05622260302357429,2000,2000,20260724
+generator:ernie,L2,CLIP,higher_is_better,162,50,pair_micro_mean,0.041768593046883455,0.030187546789653057,0.053695107112136334,2000,2000,20260724
+generator:ernie,L2,DINOv2,higher_is_better,162,50,cluster_macro_mean,0.09220576850303712,0.0598317239656723,0.12256360083029345,2000,2000,20260724
+generator:ernie,L2,DINOv2,higher_is_better,162,50,pair_micro_mean,0.09143610506531828,0.05812213671649256,0.12243920036197539,2000,2000,20260724
+generator:ernie,L2,LPIPS-Q,higher_is_better,162,50,cluster_macro_mean,0.02692590965341429,0.011908013639206499,0.04260039056686928,2000,2000,20260724
+generator:ernie,L2,LPIPS-Q,higher_is_better,162,50,pair_micro_mean,0.029345847882729464,0.014489578269562996,0.044845726447108804,2000,2000,20260724
+generator:ernie,L3,CLIP,higher_is_better,199,50,cluster_macro_mean,0.017274987302978766,0.008856644567193492,0.026163351912168765,2000,2000,20260724
+generator:ernie,L3,CLIP,higher_is_better,199,50,pair_micro_mean,0.017366261367372935,0.008873318694269178,0.02619779563729669,2000,2000,20260724
+generator:ernie,L3,DINOv2,higher_is_better,199,50,cluster_macro_mean,0.02808770133715313,0.005793284157477352,0.05060163244695353,2000,2000,20260724
+generator:ernie,L3,DINOv2,higher_is_better,199,50,pair_micro_mean,0.02795385916279715,0.0056609917174283274,0.05060163244695353,2000,2000,20260724
+generator:ernie,L3,LPIPS-Q,higher_is_better,199,50,cluster_macro_mean,0.026511262324024124,0.018025813293253947,0.03584665573048435,2000,2000,20260724
+generator:ernie,L3,LPIPS-Q,higher_is_better,199,50,pair_micro_mean,0.026597295575298354,0.018076030065569237,0.03595141796901829,2000,2000,20260724
+generator:ernie,L4,CLIP,higher_is_better,200,50,cluster_macro_mean,0.0,0.0,0.0,2000,2000,20260724
+generator:ernie,L4,CLIP,higher_is_better,200,50,pair_micro_mean,0.0,0.0,0.0,2000,2000,20260724
+generator:ernie,L4,DINOv2,higher_is_better,200,50,cluster_macro_mean,0.0,0.0,0.0,2000,2000,20260724
+generator:ernie,L4,DINOv2,higher_is_better,200,50,pair_micro_mean,0.0,0.0,0.0,2000,2000,20260724
+generator:ernie,L4,LPIPS-Q,higher_is_better,200,50,cluster_macro_mean,0.0,0.0,0.0,2000,2000,20260724
+generator:ernie,L4,LPIPS-Q,higher_is_better,200,50,pair_micro_mean,0.0,0.0,0.0,2000,2000,20260724
+generator:flux,L1,CLIP,higher_is_better,0,0,cluster_macro_mean,NA,NA (insufficient_clusters),NA (insufficient_clusters),2000,0,20260724
+generator:flux,L1,CLIP,higher_is_better,0,0,pair_micro_mean,NA,NA (insufficient_clusters),NA (insufficient_clusters),2000,0,20260724
+generator:flux,L1,DINOv2,higher_is_better,0,0,cluster_macro_mean,NA,NA (insufficient_clusters),NA (insufficient_clusters),2000,0,20260724
+generator:flux,L1,DINOv2,higher_is_better,0,0,pair_micro_mean,NA,NA (insufficient_clusters),NA (insufficient_clusters),2000,0,20260724
+generator:flux,L1,LPIPS-Q,higher_is_better,0,0,cluster_macro_mean,NA,NA (insufficient_clusters),NA (insufficient_clusters),2000,0,20260724
+generator:flux,L1,LPIPS-Q,higher_is_better,0,0,pair_micro_mean,NA,NA (insufficient_clusters),NA (insufficient_clusters),2000,0,20260724
+generator:flux,L1-L3,CLIP,higher_is_better,361,50,cluster_macro_mean,0.041084511272428285,0.031655577016864965,0.0501489933693074,2000,2000,20260724
+generator:flux,L1-L3,CLIP,higher_is_better,361,50,pair_micro_mean,0.0402969582615131,0.03099104045474729,0.049425401839477155,2000,2000,20260724
+generator:flux,L1-L3,DINOv2,higher_is_better,361,50,cluster_macro_mean,0.07923227931377762,0.06201057916743379,0.09772478340495712,2000,2000,20260724
+generator:flux,L1-L3,DINOv2,higher_is_better,361,50,pair_micro_mean,0.07987160011493419,0.06192828364302525,0.09892532575433843,2000,2000,20260724
+generator:flux,L1-L3,LPIPS-Q,higher_is_better,361,50,cluster_macro_mean,0.03197723721397496,0.02134568524013946,0.04182832151155646,2000,2000,20260724
+generator:flux,L1-L3,LPIPS-Q,higher_is_better,361,50,pair_micro_mean,0.03165143093595291,0.020906832870381475,0.041775686360323014,2000,2000,20260724
+generator:flux,L2,CLIP,higher_is_better,162,50,cluster_macro_mean,0.06198066307554703,0.049056422880237274,0.07531318615760806,2000,2000,20260724
+generator:flux,L2,CLIP,higher_is_better,162,50,pair_micro_mean,0.059448873508348266,0.04664829719734806,0.07247948614630767,2000,2000,20260724
+generator:flux,L2,DINOv2,higher_is_better,162,50,cluster_macro_mean,0.1106040158674979,0.08302957348782387,0.13776680207273448,2000,2000,20260724
+generator:flux,L2,DINOv2,higher_is_better,162,50,pair_micro_mean,0.10896388693547686,0.0802215090978736,0.13682062416433138,2000,2000,20260724
+generator:flux,L2,LPIPS-Q,higher_is_better,162,50,cluster_macro_mean,0.028249386532356032,0.01462991458584741,0.04137824380790633,2000,2000,20260724
+generator:flux,L2,LPIPS-Q,higher_is_better,162,50,pair_micro_mean,0.027493306305196624,0.014469898471853444,0.039396660441873746,2000,2000,20260724
+generator:flux,L3,CLIP,higher_is_better,199,50,cluster_macro_mean,0.024889579689730438,0.01642020231852259,0.03285136552640778,2000,2000,20260724
+generator:flux,L3,CLIP,higher_is_better,199,50,pair_micro_mean,0.02470595187966738,0.016177047546852598,0.03270551261632853,2000,2000,20260724
+generator:flux,L3,DINOv2,higher_is_better,199,50,cluster_macro_mean,0.05640514878808539,0.03863735490248535,0.0747488012547622,2000,2000,20260724
+generator:flux,L3,DINOv2,higher_is_better,199,50,pair_micro_mean,0.05618843194946728,0.03837838944752849,0.07455779281460564,2000,2000,20260724
+generator:flux,L3,LPIPS-Q,higher_is_better,199,50,cluster_macro_mean,0.035131042406807665,0.02255645302608062,0.04747944752227937,2000,2000,20260724
+generator:flux,L3,LPIPS-Q,higher_is_better,199,50,pair_micro_mean,0.03503643691676958,0.02251629229716585,0.04741561785237573,2000,2000,20260724
+generator:flux,L4,CLIP,higher_is_better,200,50,cluster_macro_mean,0.0,0.0,0.0,2000,2000,20260724
+generator:flux,L4,CLIP,higher_is_better,200,50,pair_micro_mean,0.0,0.0,0.0,2000,2000,20260724
+generator:flux,L4,DINOv2,higher_is_better,200,50,cluster_macro_mean,0.0,0.0,0.0,2000,2000,20260724
+generator:flux,L4,DINOv2,higher_is_better,200,50,pair_micro_mean,0.0,0.0,0.0,2000,2000,20260724
+generator:flux,L4,LPIPS-Q,higher_is_better,200,50,cluster_macro_mean,0.0,0.0,0.0,2000,2000,20260724
+generator:flux,L4,LPIPS-Q,higher_is_better,200,50,pair_micro_mean,0.0,0.0,0.0,2000,2000,20260724
+generator:qwen,L1,CLIP,higher_is_better,0,0,cluster_macro_mean,NA,NA (insufficient_clusters),NA (insufficient_clusters),2000,0,20260724
+generator:qwen,L1,CLIP,higher_is_better,0,0,pair_micro_mean,NA,NA (insufficient_clusters),NA (insufficient_clusters),2000,0,20260724
+generator:qwen,L1,DINOv2,higher_is_better,0,0,cluster_macro_mean,NA,NA (insufficient_clusters),NA (insufficient_clusters),2000,0,20260724
+generator:qwen,L1,DINOv2,higher_is_better,0,0,pair_micro_mean,NA,NA (insufficient_clusters),NA (insufficient_clusters),2000,0,20260724
+generator:qwen,L1,LPIPS-Q,higher_is_better,0,0,cluster_macro_mean,NA,NA (insufficient_clusters),NA (insufficient_clusters),2000,0,20260724
+generator:qwen,L1,LPIPS-Q,higher_is_better,0,0,pair_micro_mean,NA,NA (insufficient_clusters),NA (insufficient_clusters),2000,0,20260724
+generator:qwen,L1-L3,CLIP,higher_is_better,361,50,cluster_macro_mean,0.038046395825545566,0.027383418526412313,0.049729086142035514,2000,2000,20260724
+generator:qwen,L1-L3,CLIP,higher_is_better,361,50,pair_micro_mean,0.03798172358073998,0.02692914457669832,0.04995673709069796,2000,2000,20260724
+generator:qwen,L1-L3,DINOv2,higher_is_better,361,50,cluster_macro_mean,0.05497340410283324,0.03298141473928741,0.07616244764345864,2000,2000,20260724
+generator:qwen,L1-L3,DINOv2,higher_is_better,361,50,pair_micro_mean,0.05533501673229108,0.031948025893921705,0.07775091971465894,2000,2000,20260724
+generator:qwen,L1-L3,LPIPS-Q,higher_is_better,361,50,cluster_macro_mean,0.0326610677079264,0.020445835325043637,0.044590082214863165,2000,2000,20260724
+generator:qwen,L1-L3,LPIPS-Q,higher_is_better,361,50,pair_micro_mean,0.033073391211345476,0.021183868614962954,0.04473293429440756,2000,2000,20260724
+generator:qwen,L2,CLIP,higher_is_better,162,50,cluster_macro_mean,0.051628339713323985,0.036023099637310235,0.06774789336803796,2000,2000,20260724
+generator:qwen,L2,CLIP,higher_is_better,162,50,pair_micro_mean,0.05041003180609881,0.034118921336704536,0.06763473640930938,2000,2000,20260724
+generator:qwen,L2,DINOv2,higher_is_better,162,50,cluster_macro_mean,0.0809723751819755,0.047031394012592584,0.11681572665050137,2000,2000,20260724
+generator:qwen,L2,DINOv2,higher_is_better,162,50,pair_micro_mean,0.07826330853021289,0.039593328971454594,0.11602728408296341,2000,2000,20260724
+generator:qwen,L2,LPIPS-Q,higher_is_better,162,50,cluster_macro_mean,0.025646012627335252,0.007466199940236807,0.042409514187806044,2000,2000,20260724
+generator:qwen,L2,LPIPS-Q,higher_is_better,162,50,pair_micro_mean,0.026140818367188966,0.008769816853163342,0.0421199564576078,2000,2000,20260724
+generator:qwen,L3,CLIP,higher_is_better,199,50,cluster_macro_mean,0.02788187641427812,0.019266010513520202,0.037449685448830365,2000,2000,20260724
+generator:qwen,L3,CLIP,higher_is_better,199,50,pair_micro_mean,0.027864206331955393,0.019201676594333007,0.03747092127085414,2000,2000,20260724
+generator:qwen,L3,DINOv2,higher_is_better,199,50,cluster_macro_mean,0.03678914292361137,0.017401864510602712,0.05812014950179728,2000,2000,20260724
+generator:qwen,L3,DINOv2,higher_is_better,199,50,pair_micro_mean,0.03666977416312862,0.017186990271296592,0.05811594199639623,2000,2000,20260724
+generator:qwen,L3,LPIPS-Q,higher_is_better,199,50,cluster_macro_mean,0.03871901497775277,0.02718090574241822,0.0507988983219411,2000,2000,20260724
+generator:qwen,L3,LPIPS-Q,higher_is_better,199,50,pair_micro_mean,0.03871699322518143,0.027179388305196568,0.050837125961171487,2000,2000,20260724
+generator:qwen,L4,CLIP,higher_is_better,200,50,cluster_macro_mean,0.0,0.0,0.0,2000,2000,20260724
+generator:qwen,L4,CLIP,higher_is_better,200,50,pair_micro_mean,0.0,0.0,0.0,2000,2000,20260724
+generator:qwen,L4,DINOv2,higher_is_better,200,50,cluster_macro_mean,0.0,0.0,0.0,2000,2000,20260724
+generator:qwen,L4,DINOv2,higher_is_better,200,50,pair_micro_mean,0.0,0.0,0.0,2000,2000,20260724
+generator:qwen,L4,LPIPS-Q,higher_is_better,200,50,cluster_macro_mean,0.0,0.0,0.0,2000,2000,20260724
+generator:qwen,L4,LPIPS-Q,higher_is_better,200,50,pair_micro_mean,0.0,0.0,0.0,2000,2000,20260724
+generator:zimage,L1,CLIP,higher_is_better,0,0,cluster_macro_mean,NA,NA (insufficient_clusters),NA (insufficient_clusters),2000,0,20260724
+generator:zimage,L1,CLIP,higher_is_better,0,0,pair_micro_mean,NA,NA (insufficient_clusters),NA (insufficient_clusters),2000,0,20260724
+generator:zimage,L1,DINOv2,higher_is_better,0,0,cluster_macro_mean,NA,NA (insufficient_clusters),NA (insufficient_clusters),2000,0,20260724
+generator:zimage,L1,DINOv2,higher_is_better,0,0,pair_micro_mean,NA,NA (insufficient_clusters),NA (insufficient_clusters),2000,0,20260724
+generator:zimage,L1,LPIPS-Q,higher_is_better,0,0,cluster_macro_mean,NA,NA (insufficient_clusters),NA (insufficient_clusters),2000,0,20260724
+generator:zimage,L1,LPIPS-Q,higher_is_better,0,0,pair_micro_mean,NA,NA (insufficient_clusters),NA (insufficient_clusters),2000,0,20260724
+generator:zimage,L1-L3,CLIP,higher_is_better,361,50,cluster_macro_mean,0.03751854109631889,0.027859837415734584,0.047017045456981384,2000,2000,20260724
+generator:zimage,L1-L3,CLIP,higher_is_better,361,50,pair_micro_mean,0.03751929863059167,0.027572562850189306,0.04744535257696265,2000,2000,20260724
+generator:zimage,L1-L3,DINOv2,higher_is_better,361,50,cluster_macro_mean,0.06723747314027205,0.047152754778761366,0.0875682584184857,2000,2000,20260724
+generator:zimage,L1-L3,DINOv2,higher_is_better,361,50,pair_micro_mean,0.06780899372291091,0.04647197025304251,0.08922263838033988,2000,2000,20260724
+generator:zimage,L1-L3,LPIPS-Q,higher_is_better,361,50,cluster_macro_mean,0.03040496828254321,0.019298793081984105,0.04063347587423777,2000,2000,20260724
+generator:zimage,L1-L3,LPIPS-Q,higher_is_better,361,50,pair_micro_mean,0.03026416619738041,0.019145020335646093,0.0408559835371705,2000,2000,20260724
+generator:zimage,L2,CLIP,higher_is_better,162,50,cluster_macro_mean,0.052482450133608874,0.038220554319988685,0.06705649099242422,2000,2000,20260724
+generator:zimage,L2,CLIP,higher_is_better,162,50,pair_micro_mean,0.05117193634698847,0.03628032012447767,0.06634688572093786,2000,2000,20260724
+generator:zimage,L2,DINOv2,higher_is_better,162,50,cluster_macro_mean,0.09308979722125603,0.06056770282895532,0.1250733799749985,2000,2000,20260724
+generator:zimage,L2,DINOv2,higher_is_better,162,50,pair_micro_mean,0.09123175752472586,0.05625154869159302,0.12460556227056585,2000,2000,20260724
+generator:zimage,L2,LPIPS-Q,higher_is_better,162,50,cluster_macro_mean,0.022262523606582915,0.00721158113183355,0.0362058365290967,2000,2000,20260724
+generator:zimage,L2,LPIPS-Q,higher_is_better,162,50,pair_micro_mean,0.02268062593647993,0.006900575915781346,0.03700555021327546,2000,2000,20260724
+generator:zimage,L3,CLIP,higher_is_better,199,50,cluster_macro_mean,0.02626484185508132,0.017446207199193153,0.03497308803185341,2000,2000,20260724
+generator:zimage,L3,CLIP,higher_is_better,199,50,pair_micro_mean,0.02640509104236916,0.017520894206153784,0.03514907242693505,2000,2000,20260724
+generator:zimage,L3,DINOv2,higher_is_better,199,50,cluster_macro_mean,0.048886064547243355,0.029321020091372513,0.07187897853701472,2000,2000,20260724
+generator:zimage,L3,DINOv2,higher_is_better,199,50,pair_micro_mean,0.04874121615560427,0.02914906149026882,0.07183224002217628,2000,2000,20260724
+generator:zimage,L3,LPIPS-Q,higher_is_better,199,50,cluster_macro_mean,0.03646830683647431,0.024480819460178903,0.04826672382805324,2000,2000,20260724
+generator:zimage,L3,LPIPS-Q,higher_is_better,199,50,pair_micro_mean,0.03643770148514864,0.02438997547882159,0.048311567799358024,2000,2000,20260724
+generator:zimage,L4,CLIP,higher_is_better,200,50,cluster_macro_mean,0.0,0.0,0.0,2000,2000,20260724
+generator:zimage,L4,CLIP,higher_is_better,200,50,pair_micro_mean,0.0,0.0,0.0,2000,2000,20260724
+generator:zimage,L4,DINOv2,higher_is_better,200,50,cluster_macro_mean,0.0,0.0,0.0,2000,2000,20260724
+generator:zimage,L4,DINOv2,higher_is_better,200,50,pair_micro_mean,0.0,0.0,0.0,2000,2000,20260724
+generator:zimage,L4,LPIPS-Q,higher_is_better,200,50,cluster_macro_mean,0.0,0.0,0.0,2000,2000,20260724
+generator:zimage,L4,LPIPS-Q,higher_is_better,200,50,pair_micro_mean,0.0,0.0,0.0,2000,2000,20260724
+overall,L1,CLIP,higher_is_better,0,0,cluster_macro_mean,NA,NA (insufficient_clusters),NA (insufficient_clusters),2000,0,20260724
+overall,L1,CLIP,higher_is_better,0,0,pair_micro_mean,NA,NA (insufficient_clusters),NA (insufficient_clusters),2000,0,20260724
+overall,L1,DINOv2,higher_is_better,0,0,cluster_macro_mean,NA,NA (insufficient_clusters),NA (insufficient_clusters),2000,0,20260724
+overall,L1,DINOv2,higher_is_better,0,0,pair_micro_mean,NA,NA (insufficient_clusters),NA (insufficient_clusters),2000,0,20260724
+overall,L1,LPIPS-Q,higher_is_better,0,0,cluster_macro_mean,NA,NA (insufficient_clusters),NA (insufficient_clusters),2000,0,20260724
+overall,L1,LPIPS-Q,higher_is_better,0,0,pair_micro_mean,NA,NA (insufficient_clusters),NA (insufficient_clusters),2000,0,20260724
+overall,L1-L3,CLIP,higher_is_better,1444,50,cluster_macro_mean,0.036306868805153075,0.027819413835112584,0.04501214874257521,2000,2000,20260724
+overall,L1-L3,CLIP,higher_is_better,1444,50,pair_micro_mean,0.036028718169251586,0.02732980936018145,0.04487674141194406,2000,2000,20260724
+overall,L1-L3,DINOv2,higher_is_better,1444,50,cluster_macro_mean,0.06429683581201796,0.045892723958281166,0.08283843520340341,2000,2000,20260724
+overall,L1-L3,DINOv2,higher_is_better,1444,50,pair_micro_mean,0.06486433684889015,0.0452377830468973,0.08398673402411774,2000,2000,20260724
+overall,L1-L3,LPIPS-Q,higher_is_better,1444,50,cluster_macro_mean,0.030496538474533978,0.020811002063802615,0.03927122129894501,2000,2000,20260724
+overall,L1-L3,LPIPS-Q,higher_is_better,1444,50,pair_micro_mean,0.03070492657127118,0.020891831765236648,0.03973822361966838,2000,2000,20260724
+overall,L2,CLIP,higher_is_better,648,50,cluster_macro_mean,0.05246232337354886,0.04045775554840246,0.0651759865492889,2000,2000,20260724
+overall,L2,CLIP,higher_is_better,648,50,pair_micro_mean,0.050699858677079754,0.0382417693558286,0.06403908637554641,2000,2000,20260724
+overall,L2,DINOv2,higher_is_better,648,50,cluster_macro_mean,0.09421798919344164,0.0655375451198369,0.12253114225056343,2000,2000,20260724
+overall,L2,DINOv2,higher_is_better,648,50,pair_micro_mean,0.09247376451393345,0.06145642415275455,0.12263446518286512,2000,2000,20260724
+overall,L2,LPIPS-Q,higher_is_better,648,50,cluster_macro_mean,0.02577095810492212,0.012144208383341787,0.03917947977326171,2000,2000,20260724
+overall,L2,LPIPS-Q,higher_is_better,648,50,pair_micro_mean,0.026415149622898742,0.013194572861851089,0.039309085849802694,2000,2000,20260724
+overall,L3,CLIP,higher_is_better,796,50,cluster_macro_mean,0.024077821315517157,0.01690862136349872,0.031219921495976747,2000,2000,20260724
+overall,L3,CLIP,higher_is_better,796,50,pair_micro_mean,0.024085377655341217,0.0169045018955213,0.03125016954532986,2000,2000,20260724
+overall,L3,DINOv2,higher_is_better,796,50,cluster_macro_mean,0.04254201439902332,0.025488970005617832,0.061587092473210786,2000,2000,20260724
+overall,L3,DINOv2,higher_is_better,796,50,pair_micro_mean,0.04238832035774933,0.0253203516901101,0.06152910234185734,2000,2000,20260724
+overall,L3,LPIPS-Q,higher_is_better,796,50,cluster_macro_mean,0.03420740663626472,0.02458447179866421,0.04392295683716011,2000,2000,20260724
+overall,L3,LPIPS-Q,higher_is_better,796,50,pair_micro_mean,0.0341971068005995,0.02458212890683,0.0439583436518852,2000,2000,20260724
+overall,L4,CLIP,higher_is_better,800,50,cluster_macro_mean,0.0,0.0,0.0,2000,2000,20260724
+overall,L4,CLIP,higher_is_better,800,50,pair_micro_mean,0.0,0.0,0.0,2000,2000,20260724
+overall,L4,DINOv2,higher_is_better,800,50,cluster_macro_mean,0.0,0.0,0.0,2000,2000,20260724
+overall,L4,DINOv2,higher_is_better,800,50,pair_micro_mean,0.0,0.0,0.0,2000,2000,20260724
+overall,L4,LPIPS-Q,higher_is_better,800,50,cluster_macro_mean,0.0,0.0,0.0,2000,2000,20260724
+overall,L4,LPIPS-Q,higher_is_better,800,50,pair_micro_mean,0.0,0.0,0.0,2000,2000,20260724

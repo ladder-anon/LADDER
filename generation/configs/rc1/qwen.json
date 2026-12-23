@@ -1,0 +1,26 @@
+{
+  "size": [
+    1328,
+    1328
+  ],
+  "prompt_node": "108",
+  "historical_example": "external_images/3e9594e8fc694a5cb092e932.png",
+  "name": "Qwen-Image-2512 (FP8, 2-step LoRA)",
+  "workflow": "generation/workflows/qwen.json",
+  "source_workflow": "generation/configs/qwen.json",
+  "weights": {
+    "qwen_image_vae.safetensors": "external_refs/12c2ca3d0561c362d64f6b45.safetensors",
+    "qwen_2.5_vl_7b_fp8_scaled.safetensors": "external_refs/7a7f8c6948d3611eb235a164.safetensors",
+    "qwen_image_2512_fp8_e4m3fn.safetensors": "external_refs/c32be7b382ad5aa44326916e.safetensors",
+    "Wuli-Qwen-Image-2512-Turbo-LoRA-2steps-V1.0-bf16.safetensors": "external_refs/e29fbd92368269c7957f8fbf.safetensors"
+  },
+  "sampling": {
+    "steps": 2,
+    "cfg": 1.0,
+    "sampler_name": "euler",
+    "scheduler": "simple"
+  },
+  "seed": 2026,
+  "output_format": "PNG",
+  "historic_seconds_per_image": 9.252781515328435
+}

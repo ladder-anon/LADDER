@@ -1,0 +1,236 @@
+{
+  "model_name": "l4_regularized_pairwise_scorer",
+  "model_type": "nonnegative_regularized_linear_pairwise_scorer",
+  "direct_calibration_scope": "L4 high-semantic-bandwidth human four-way rankings",
+  "extrapolation_warning": "Scores on L1-L3 are diagnostic extrapolations, not directly human-calibrated labels.",
+  "feature_set": "all",
+  "feature_names": [
+    "clip_I_G_global",
+    "clip_T_G_global",
+    "clip_T_I_global",
+    "dino_I_G_global",
+    "lpips_I_G_global_quality",
+    "clip_I_G_inst",
+    "clip_T_G_inst",
+    "clip_T_I_inst",
+    "dino_I_G_inst",
+    "lpips_I_G_inst_quality",
+    "clip_I_G_bg",
+    "clip_T_G_bg",
+    "clip_T_I_bg",
+    "dino_I_G_bg",
+    "lpips_I_G_bg_quality"
+  ],
+  "feature_specs": [
+    {
+      "name": "clip_I_G_global",
+      "raw_metric": "clip_I_G_global",
+      "transform": "identity",
+      "region": "global",
+      "family": "clip",
+      "role": "reconstruction"
+    },
+    {
+      "name": "clip_T_G_global",
+      "raw_metric": "clip_T_G_global",
+      "transform": "identity",
+      "region": "global",
+      "family": "clip",
+      "role": "reconstruction"
+    },
+    {
+      "name": "clip_T_I_global",
+      "raw_metric": "clip_T_I_global",
+      "transform": "identity",
+      "region": "global",
+      "family": "clip",
+      "role": "semantic_code"
+    },
+    {
+      "name": "dino_I_G_global",
+      "raw_metric": "dino_I_G_global",
+      "transform": "identity",
+      "region": "global",
+      "family": "dino",
+      "role": "reconstruction"
+    },
+    {
+      "name": "lpips_I_G_global_quality",
+      "raw_metric": "lpips_I_G_global",
+      "transform": "one_minus",
+      "region": "global",
+      "family": "lpips_quality",
+      "role": "reconstruction"
+    },
+    {
+      "name": "clip_I_G_inst",
+      "raw_metric": "clip_I_G_inst",
+      "transform": "identity",
+      "region": "instance",
+      "family": "clip",
+      "role": "reconstruction"
+    },
+    {
+      "name": "clip_T_G_inst",
+      "raw_metric": "clip_T_G_inst",
+      "transform": "identity",
+      "region": "instance",
+      "family": "clip",
+      "role": "reconstruction"
+    },
+    {
+      "name": "clip_T_I_inst",
+      "raw_metric": "clip_T_I_inst",
+      "transform": "identity",
+      "region": "instance",
+      "family": "clip",
+      "role": "semantic_code"
+    },
+    {
+      "name": "dino_I_G_inst",
+      "raw_metric": "dino_I_G_inst",
+      "transform": "identity",
+      "region": "instance",
+      "family": "dino",
+      "role": "reconstruction"
+    },
+    {
+      "name": "lpips_I_G_inst_quality",
+      "raw_metric": "lpips_I_G_inst",
+      "transform": "one_minus",
+      "region": "instance",
+      "family": "lpips_quality",
+      "role": "reconstruction"
+    },
+    {
+      "name": "clip_I_G_bg",
+      "raw_metric": "clip_I_G_bg",
+      "transform": "identity",
+      "region": "background",
+      "family": "clip",
+      "role": "reconstruction"
+    },
+    {
+      "name": "clip_T_G_bg",
+      "raw_metric": "clip_T_G_bg",
+      "transform": "identity",
+      "region": "background",
+      "family": "clip",
+      "role": "reconstruction"
+    },
+    {
+      "name": "clip_T_I_bg",
+      "raw_metric": "clip_T_I_bg",
+      "transform": "identity",
+      "region": "background",
+      "family": "clip",
+      "role": "semantic_code"
+    },
+    {
+      "name": "dino_I_G_bg",
+      "raw_metric": "dino_I_G_bg",
+      "transform": "identity",
+      "region": "background",
+      "family": "dino",
+      "role": "reconstruction"
+    },
+    {
+      "name": "lpips_I_G_bg_quality",
+      "raw_metric": "lpips_I_G_bg",
+      "transform": "one_minus",
+      "region": "background",
+      "family": "lpips_quality",
+      "role": "reconstruction"
+    }
+  ],
+  "feature_means": {
+    "clip_I_G_global": 0.7824960461437482,
+    "clip_T_G_global": 0.2871820136999999,
+    "clip_T_I_global": 0.27208989331249966,
+    "dino_I_G_global": 0.6119660489937524,
+    "lpips_I_G_global_quality": 0.4065805889062509,
+    "clip_I_G_inst": 0.7682685464437491,
+    "clip_T_G_inst": 0.2687632260187507,
+    "clip_T_I_inst": 0.23885385704999967,
+    "dino_I_G_inst": 0.4549869384312501,
+    "lpips_I_G_inst_quality": 0.3794457542687495,
+    "clip_I_G_bg": 0.7507582622750006,
+    "clip_T_G_bg": 0.1830212546749995,
+    "clip_T_I_bg": 0.17166676924999943,
+    "dino_I_G_bg": 0.44862018971875045,
+    "lpips_I_G_bg_quality": 0.37866075686250067
+  },
+  "feature_stds": {
+    "clip_I_G_global": 0.06785859674146531,
+    "clip_T_G_global": 0.04145124352216284,
+    "clip_T_I_global": 0.04076917277428884,
+    "dino_I_G_global": 0.1629978084087492,
+    "lpips_I_G_global_quality": 0.08304715930381289,
+    "clip_I_G_inst": 0.09886804850582807,
+    "clip_T_G_inst": 0.042005450701542796,
+    "clip_T_I_inst": 0.05090062817741151,
+    "dino_I_G_inst": 0.24251799195163437,
+    "lpips_I_G_inst_quality": 0.15492853160659517,
+    "clip_I_G_bg": 0.08458984981189047,
+    "clip_T_G_bg": 0.04448657811412294,
+    "clip_T_I_bg": 0.04149207629505685,
+    "dino_I_G_bg": 0.17363081376639075,
+    "lpips_I_G_bg_quality": 0.10787073353242775
+  },
+  "weights": [
+    0.08980884086796458,
+    0.0,
+    0.0,
+    0.4569414796196482,
+    0.4532496795123873,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "hyperparameters": {
+    "folds": 5,
+    "seed": 42,
+    "epochs": 900,
+    "learning_rate": 0.35,
+    "l2_to_equal": 0.002,
+    "min_weight": 0.0,
+    "entropy_weight": 0.0
+  },
+  "training_data": {
+    "human_rankings": "external_refs/66fb42d5cad2d98702559839.csv",
+    "user_id": "Annotator_A",
+    "prompt_level": "L4",
+    "task_count": 1200,
+    "image_count": 100,
+    "pairwise_preference_count": 7200
+  },
+  "training_metrics": {
+    "task_count": 1200.0,
+    "pair_count": 7200.0,
+    "pairwise_accuracy": 0.6955555555555556,
+    "mean_margin": 0.30034930033602364,
+    "mean_srcc": 0.46050000000000013,
+    "median_srcc": 0.6,
+    "mean_kendall_tau": 0.391111111111112,
+    "median_kendall_tau": 0.3333333333333333,
+    "top1_agreement": 0.4666666666666667
+  },
+  "equal_weight_metrics_on_training_set": {
+    "task_count": 1200.0,
+    "pair_count": 7200.0,
+    "pairwise_accuracy": 0.6548611111111111,
+    "mean_margin": 0.13510313268369958,
+    "mean_srcc": 0.365000000000001,
+    "median_srcc": 0.4,
+    "mean_kendall_tau": 0.30972222222222207,
+    "median_kendall_tau": 0.3333333333333333,
+    "top1_agreement": 0.4275
+  }
+}

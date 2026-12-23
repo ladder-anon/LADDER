@@ -1,0 +1,387 @@
+section,group,describer,measure,valid,total,sources,mean,low,high
+level,L1,all,facts,200,200,50,4.685,4.47,4.900125
+level,L1,all,supported,200,200,50,4.315,4.09,4.540125
+level,L1,all,errors,200,200,50,0.275,0.165,0.40012499999999934
+level,L1,all,uncertain,200,200,50,0.095,0.05,0.145
+level,L1,all,supported_rate,200,200,50,0.9239404761904761,0.8926830357142856,0.9519532738095239
+level,L1,all,visual_error_rate,200,200,50,0.05628571428571429,0.03319999999999999,0.08341845238095237
+level,L1,all,unverifiable_rate,200,200,50,0.019773809523809523,0.010166071428571427,0.030786904761904755
+level,L1,Doubao Seed 2.0 mini,facts,50,50,50,4.72,4.4195,5.04
+level,L1,Doubao Seed 2.0 mini,supported,50,50,50,4.58,4.24,4.9
+level,L1,Doubao Seed 2.0 mini,errors,50,50,50,0.12,0.0,0.3
+level,L1,Doubao Seed 2.0 mini,uncertain,50,50,50,0.02,0.0,0.06
+level,L1,Doubao Seed 2.0 mini,supported_rate,50,50,50,0.9726190476190476,0.9311845238095239,0.9966666666666667
+level,L1,Doubao Seed 2.0 mini,visual_error_rate,50,50,50,0.024047619047619047,0.0,0.06547619047619047
+level,L1,Doubao Seed 2.0 mini,unverifiable_rate,50,50,50,0.003333333333333333,0.0,0.01
+level,L1,GPT-5.4-mini,facts,50,50,50,5.2,4.86,5.54
+level,L1,GPT-5.4-mini,supported,50,50,50,4.72,4.28,5.16
+level,L1,GPT-5.4-mini,errors,50,50,50,0.36,0.16,0.62
+level,L1,GPT-5.4-mini,uncertain,50,50,50,0.12,0.02,0.24
+level,L1,GPT-5.4-mini,supported_rate,50,50,50,0.9008095238095238,0.8431428571428572,0.9456749999999999
+level,L1,GPT-5.4-mini,visual_error_rate,50,50,50,0.07485714285714286,0.0313797619047619,0.12921071428571418
+level,L1,GPT-5.4-mini,unverifiable_rate,50,50,50,0.024333333333333335,0.004,0.04733333333333333
+level,L1,InternVL2.5-38B,facts,50,50,50,3.94,3.6,4.3
+level,L1,InternVL2.5-38B,supported,50,50,50,3.58,3.2,3.96
+level,L1,InternVL2.5-38B,errors,50,50,50,0.28,0.06,0.56
+level,L1,InternVL2.5-38B,uncertain,50,50,50,0.08,0.02,0.16
+level,L1,InternVL2.5-38B,supported_rate,50,50,50,0.9193333333333333,0.8633333333333334,0.965
+level,L1,InternVL2.5-38B,visual_error_rate,50,50,50,0.05733333333333334,0.016666666666666666,0.1080083333333333
+level,L1,InternVL2.5-38B,unverifiable_rate,50,50,50,0.02333333333333333,0.005,0.04833333333333333
+level,L1,Qwen2.5-VL-72B,facts,50,50,50,4.88,4.52,5.22
+level,L1,Qwen2.5-VL-72B,supported,50,50,50,4.38,3.98,4.76
+level,L1,Qwen2.5-VL-72B,errors,50,50,50,0.34,0.16,0.56
+level,L1,Qwen2.5-VL-72B,uncertain,50,50,50,0.16,0.04,0.32
+level,L1,Qwen2.5-VL-72B,supported_rate,50,50,50,0.903,0.848375,0.9519583333333334
+level,L1,Qwen2.5-VL-72B,visual_error_rate,50,50,50,0.0689047619047619,0.03038095238095238,0.11462261904761903
+level,L1,Qwen2.5-VL-72B,unverifiable_rate,50,50,50,0.028095238095238093,0.006666666666666666,0.0540535714285714
+level,L2,all,facts,200,200,50,10.01,9.635,10.370124999999998
+level,L2,all,supported,200,200,50,9.355,8.955,9.755
+level,L2,all,errors,200,200,50,0.46,0.34,0.6001249999999992
+level,L2,all,uncertain,200,200,50,0.195,0.11487500000000002,0.29
+level,L2,all,supported_rate,200,200,50,0.9312763543645896,0.9127674838641749,0.9479492698886083
+level,L2,all,visual_error_rate,200,200,50,0.04956082724465077,0.036231471898199835,0.06466373936520996
+level,L2,all,unverifiable_rate,200,200,50,0.019162818390759565,0.01090742864161982,0.02870979865722513
+level,L2,Doubao Seed 2.0 mini,facts,50,50,50,10.34,9.78,10.92
+level,L2,Doubao Seed 2.0 mini,supported,50,50,50,10.12,9.58,10.68
+level,L2,Doubao Seed 2.0 mini,errors,50,50,50,0.2,0.08,0.34
+level,L2,Doubao Seed 2.0 mini,uncertain,50,50,50,0.02,0.0,0.06
+level,L2,Doubao Seed 2.0 mini,supported_rate,50,50,50,0.9805163725163725,0.968066697191697,0.9907519841269843
+level,L2,Doubao Seed 2.0 mini,visual_error_rate,50,50,50,0.017483627483627483,0.00787987012987013,0.029437631812631808
+level,L2,Doubao Seed 2.0 mini,unverifiable_rate,50,50,50,0.002,0.0,0.006000000000000001
+level,L2,GPT-5.4-mini,facts,50,50,50,11.36,10.66,12.04
+level,L2,GPT-5.4-mini,supported,50,50,50,10.68,9.94,11.420499999999997
+level,L2,GPT-5.4-mini,errors,50,50,50,0.4,0.2,0.62
+level,L2,GPT-5.4-mini,uncertain,50,50,50,0.28,0.06,0.58
+level,L2,GPT-5.4-mini,supported_rate,50,50,50,0.9393547237076649,0.9092981900452488,0.9666221765162941
+level,L2,GPT-5.4-mini,visual_error_rate,50,50,50,0.03808419031948444,0.01916572969514146,0.059558846382375775
+level,L2,GPT-5.4-mini,unverifiable_rate,50,50,50,0.02256108597285068,0.005059049773755657,0.04573755656108598
+level,L2,InternVL2.5-38B,facts,50,50,50,8.22,7.76,8.680499999999997
+level,L2,InternVL2.5-38B,supported,50,50,50,7.36,6.72,7.94
+level,L2,InternVL2.5-38B,errors,50,50,50,0.6,0.3,0.98
+level,L2,InternVL2.5-38B,uncertain,50,50,50,0.26,0.08,0.48
+level,L2,InternVL2.5-38B,supported_rate,50,50,50,0.8899047619047619,0.8352803571428571,0.9343998015873015
+level,L2,InternVL2.5-38B,visual_error_rate,50,50,50,0.07877777777777778,0.04048154761904762,0.12600912698412695
+level,L2,InternVL2.5-38B,unverifiable_rate,50,50,50,0.03131746031746031,0.009000000000000001,0.06163551587301586
+level,L2,Qwen2.5-VL-72B,facts,50,50,50,10.12,9.46,10.76
+level,L2,Qwen2.5-VL-72B,supported,50,50,50,9.26,8.619499999999999,9.92
+level,L2,Qwen2.5-VL-72B,errors,50,50,50,0.64,0.4,0.88
+level,L2,Qwen2.5-VL-72B,uncertain,50,50,50,0.22,0.1,0.36
+level,L2,Qwen2.5-VL-72B,supported_rate,50,50,50,0.9153295593295593,0.887589160839161,0.940518117993118
+level,L2,Qwen2.5-VL-72B,visual_error_rate,50,50,50,0.0638977133977134,0.03949817127317127,0.0899699037074037
+level,L2,Qwen2.5-VL-72B,unverifiable_rate,50,50,50,0.020772727272727273,0.008454545454545454,0.03469772727272727
+level,L3,all,facts,200,200,50,18.085,17.355,18.835125
+level,L3,all,supported,200,200,50,16.49,15.72,17.27
+level,L3,all,errors,200,200,50,1.205,0.9448749999999999,1.49
+level,L3,all,uncertain,200,200,50,0.39,0.29,0.495
+level,L3,all,supported_rate,200,200,50,0.9048685050134394,0.8878897302563997,0.921206864616348
+level,L3,all,visual_error_rate,200,200,50,0.0716511733464194,0.05612585483289291,0.08844730723142517
+level,L3,all,unverifiable_rate,200,200,50,0.023480321640141265,0.01701555667626938,0.030106052660996502
+level,L3,Doubao Seed 2.0 mini,facts,50,50,50,19.06,17.88,20.26
+level,L3,Doubao Seed 2.0 mini,supported,50,50,50,18.12,16.98,19.24
+level,L3,Doubao Seed 2.0 mini,errors,50,50,50,0.68,0.4,1.0
+level,L3,Doubao Seed 2.0 mini,uncertain,50,50,50,0.26,0.12,0.42
+level,L3,Doubao Seed 2.0 mini,supported_rate,50,50,50,0.9512806299771032,0.9343024998317966,0.9686070130815924
+level,L3,Doubao Seed 2.0 mini,visual_error_rate,50,50,50,0.03454837408967844,0.020376371237458193,0.05032371005805788
+level,L3,Doubao Seed 2.0 mini,unverifiable_rate,50,50,50,0.014170995933218305,0.005692868809579168,0.023585066650437997
+level,L3,GPT-5.4-mini,facts,50,50,50,22.58,21.2395,24.0
+level,L3,GPT-5.4-mini,supported,50,50,50,21.3,19.8,22.88
+level,L3,GPT-5.4-mini,errors,50,50,50,0.98,0.66,1.34
+level,L3,GPT-5.4-mini,uncertain,50,50,50,0.3,0.12,0.52
+level,L3,GPT-5.4-mini,supported_rate,50,50,50,0.9370736435595795,0.9138786242888152,0.9576094511615698
+level,L3,GPT-5.4-mini,visual_error_rate,50,50,50,0.04915818854593676,0.030619702288754432,0.07070445722659226
+level,L3,GPT-5.4-mini,unverifiable_rate,50,50,50,0.013768167894483685,0.005329292929292929,0.024102513986987668
+level,L3,InternVL2.5-38B,facts,50,50,50,13.52,12.66,14.44
+level,L3,InternVL2.5-38B,supported,50,50,50,12.02,11.04,12.98
+level,L3,InternVL2.5-38B,errors,50,50,50,1.02,0.58,1.58
+level,L3,InternVL2.5-38B,uncertain,50,50,50,0.48,0.24,0.7604999999999973
+level,L3,InternVL2.5-38B,supported_rate,50,50,50,0.8909256881226191,0.8457119081472663,0.9306736377220394
+level,L3,InternVL2.5-38B,visual_error_rate,50,50,50,0.0741754426306856,0.04156570530918357,0.11481922580829226
+level,L3,InternVL2.5-38B,unverifiable_rate,50,50,50,0.03489886924669534,0.016154089026915112,0.05585439958592131
+level,L3,Qwen2.5-VL-72B,facts,50,50,50,17.18,16.0,18.380499999999998
+level,L3,Qwen2.5-VL-72B,supported,50,50,50,14.52,13.3,15.84
+level,L3,Qwen2.5-VL-72B,errors,50,50,50,2.14,1.54,2.82
+level,L3,Qwen2.5-VL-72B,uncertain,50,50,50,0.52,0.34,0.72
+level,L3,Qwen2.5-VL-72B,supported_rate,50,50,50,0.8401940583944555,0.8018269100989572,0.8750159843158403
+level,L3,Qwen2.5-VL-72B,visual_error_rate,50,50,50,0.1287226881193768,0.09301695646731484,0.16722097919495366
+level,L3,Qwen2.5-VL-72B,unverifiable_rate,50,50,50,0.031083253486167743,0.020027305138102348,0.04229514225286536
+level,L4,all,facts,200,200,50,28.165,27.004749999999998,29.485125
+level,L4,all,supported,200,200,50,25.16,24.079874999999998,26.380125
+level,L4,all,errors,200,200,50,2.165,1.81,2.545124999999999
+level,L4,all,uncertain,200,200,50,0.84,0.675,1.0101249999999993
+level,L4,all,supported_rate,200,200,50,0.886884349098819,0.8719652634886581,0.9011255287166692
+level,L4,all,visual_error_rate,200,200,50,0.08200701063127683,0.06934497886742151,0.09481075974104532
+level,L4,all,unverifiable_rate,200,200,50,0.031108640269904116,0.024108624333801974,0.038302639869851884
+level,L4,Doubao Seed 2.0 mini,facts,50,50,50,35.44,33.14,38.1005
+level,L4,Doubao Seed 2.0 mini,supported,50,50,50,32.54,30.38,34.980999999999995
+level,L4,Doubao Seed 2.0 mini,errors,50,50,50,1.78,1.3595000000000002,2.3
+level,L4,Doubao Seed 2.0 mini,uncertain,50,50,50,1.12,0.8,1.42
+level,L4,Doubao Seed 2.0 mini,supported_rate,50,50,50,0.9180886786627022,0.9020393074254698,0.9342841924987715
+level,L4,Doubao Seed 2.0 mini,visual_error_rate,50,50,50,0.0488335366374,0.03849408391580038,0.06019856505763099
+level,L4,Doubao Seed 2.0 mini,unverifiable_rate,50,50,50,0.03307778469989771,0.02256533713219693,0.04346218322478166
+level,L4,GPT-5.4-mini,facts,50,50,50,32.08,29.86,34.32
+level,L4,GPT-5.4-mini,supported,50,50,50,30.3,28.12,32.58
+level,L4,GPT-5.4-mini,errors,50,50,50,1.22,0.76,1.86
+level,L4,GPT-5.4-mini,uncertain,50,50,50,0.56,0.38,0.76
+level,L4,GPT-5.4-mini,supported_rate,50,50,50,0.9441041309612447,0.9242676401691432,0.9601879622826953
+level,L4,GPT-5.4-mini,visual_error_rate,50,50,50,0.03753885060451731,0.023855314020445866,0.055774605394181796
+level,L4,GPT-5.4-mini,unverifiable_rate,50,50,50,0.01835701843423791,0.012044215940927314,0.024489779641667337
+level,L4,InternVL2.5-38B,facts,50,50,50,20.22,18.86,21.68
+level,L4,InternVL2.5-38B,supported,50,50,50,17.06,15.84,18.32
+level,L4,InternVL2.5-38B,errors,50,50,50,2.46,1.92,3.02
+level,L4,InternVL2.5-38B,uncertain,50,50,50,0.7,0.43950000000000006,1.0
+level,L4,InternVL2.5-38B,supported_rate,50,50,50,0.8481868525742224,0.8185820741533768,0.8761243908043289
+level,L4,InternVL2.5-38B,visual_error_rate,50,50,50,0.11996948561063864,0.09367810813422775,0.14663193358151816
+level,L4,InternVL2.5-38B,unverifiable_rate,50,50,50,0.03184366181513889,0.019640435873941816,0.04508693121693121
+level,L4,Qwen2.5-VL-72B,facts,50,50,50,24.92,23.459500000000002,26.380499999999998
+level,L4,Qwen2.5-VL-72B,supported,50,50,50,20.74,19.459500000000002,22.08
+level,L4,Qwen2.5-VL-72B,errors,50,50,50,3.2,2.3,4.180499999999997
+level,L4,Qwen2.5-VL-72B,uncertain,50,50,50,0.98,0.64,1.32
+level,L4,Qwen2.5-VL-72B,supported_rate,50,50,50,0.8371577341971066,0.8037661109821518,0.8686342564006022
+level,L4,Qwen2.5-VL-72B,visual_error_rate,50,50,50,0.12168616967255139,0.0921035723259433,0.15431357442180715
+level,L4,Qwen2.5-VL-72B,unverifiable_rate,50,50,50,0.04115609613034195,0.02532474635312007,0.058253711002601884
+transition,L1_L2,all,previous,200,200,50,4.685,4.47,4.900125
+transition,L1_L2,all,retention,200,200,50,0.7752261904761905,0.7303534226190477,0.8191022321428573
+transition,L1_L2,all,omission,200,200,50,0.21110714285714288,0.16759776785714287,0.2545141369047619
+transition,L1_L2,all,contradiction,200,200,50,0.001,0.0,0.0030000000000000005
+transition,L1_L2,all,ambiguous,200,200,50,0.012666666666666668,0.0051624999999999996,0.02075
+transition,L1_L2,all,added,200,200,50,7.355,6.964875,7.730125
+transition,L1_L2,all,new_grounded,200,200,50,6.875,6.5,7.255
+transition,L1_L2,all,new_errors,200,200,50,0.355,0.26,0.45512499999999934
+transition,L1_L2,all,new_unverifiable,200,200,50,0.125,0.07,0.185
+transition,L1_L2,all,replacements,200,200,50,0.005,0.0,0.015
+transition,L1_L2,all,reverse_unclear,200,200,50,0.025,0.0,0.06
+transition,L1_L2,Doubao Seed 2.0 mini,previous,50,50,50,4.72,4.4195,5.04
+transition,L1_L2,Doubao Seed 2.0 mini,retention,50,50,50,0.784952380952381,0.7195654761904762,0.8479583333333333
+transition,L1_L2,Doubao Seed 2.0 mini,omission,50,50,50,0.2083809523809524,0.14442857142857146,0.2763904761904762
+transition,L1_L2,Doubao Seed 2.0 mini,contradiction,50,50,50,0.0,0.0,0.0
+transition,L1_L2,Doubao Seed 2.0 mini,ambiguous,50,50,50,0.006666666666666666,0.0,0.02
+transition,L1_L2,Doubao Seed 2.0 mini,added,50,50,50,7.76,7.18,8.4
+transition,L1_L2,Doubao Seed 2.0 mini,new_grounded,50,50,50,7.54,7.0,8.1
+transition,L1_L2,Doubao Seed 2.0 mini,new_errors,50,50,50,0.2,0.08,0.34
+transition,L1_L2,Doubao Seed 2.0 mini,new_unverifiable,50,50,50,0.02,0.0,0.06
+transition,L1_L2,Doubao Seed 2.0 mini,replacements,50,50,50,0.0,0.0,0.0
+transition,L1_L2,Doubao Seed 2.0 mini,reverse_unclear,50,50,50,0.0,0.0,0.0
+transition,L1_L2,GPT-5.4-mini,previous,50,50,50,5.2,4.86,5.54
+transition,L1_L2,GPT-5.4-mini,retention,50,50,50,0.7086190476190477,0.6393678571428572,0.7789577380952379
+transition,L1_L2,GPT-5.4-mini,omission,50,50,50,0.27571428571428575,0.20590297619047618,0.3462672619047618
+transition,L1_L2,GPT-5.4-mini,contradiction,50,50,50,0.0,0.0,0.0
+transition,L1_L2,GPT-5.4-mini,ambiguous,50,50,50,0.015666666666666666,0.0,0.03500833333333329
+transition,L1_L2,GPT-5.4-mini,added,50,50,50,8.8,8.14,9.5
+transition,L1_L2,GPT-5.4-mini,new_grounded,50,50,50,8.34,7.66,9.04
+transition,L1_L2,GPT-5.4-mini,new_errors,50,50,50,0.26,0.1,0.44
+transition,L1_L2,GPT-5.4-mini,new_unverifiable,50,50,50,0.2,0.06,0.4
+transition,L1_L2,GPT-5.4-mini,replacements,50,50,50,0.0,0.0,0.0
+transition,L1_L2,GPT-5.4-mini,reverse_unclear,50,50,50,0.02,0.0,0.06
+transition,L1_L2,InternVL2.5-38B,previous,50,50,50,3.94,3.6,4.3
+transition,L1_L2,InternVL2.5-38B,retention,50,50,50,0.7939047619047619,0.7182380952380953,0.8625714285714285
+transition,L1_L2,InternVL2.5-38B,omission,50,50,50,0.1920952380952381,0.12232499999999999,0.26938214285714285
+transition,L1_L2,InternVL2.5-38B,contradiction,50,50,50,0.004,0.0,0.012000000000000002
+transition,L1_L2,InternVL2.5-38B,ambiguous,50,50,50,0.01,0.0,0.025
+transition,L1_L2,InternVL2.5-38B,added,50,50,50,5.86,5.3,6.44
+transition,L1_L2,InternVL2.5-38B,new_grounded,50,50,50,5.26,4.64,5.86
+transition,L1_L2,InternVL2.5-38B,new_errors,50,50,50,0.44,0.24,0.7
+transition,L1_L2,InternVL2.5-38B,new_unverifiable,50,50,50,0.16,0.04,0.3
+transition,L1_L2,InternVL2.5-38B,replacements,50,50,50,0.02,0.0,0.06
+transition,L1_L2,InternVL2.5-38B,reverse_unclear,50,50,50,0.08,0.0,0.18
+transition,L1_L2,Qwen2.5-VL-72B,previous,50,50,50,4.88,4.52,5.22
+transition,L1_L2,Qwen2.5-VL-72B,retention,50,50,50,0.8134285714285714,0.7464238095238095,0.8784761904761903
+transition,L1_L2,Qwen2.5-VL-72B,omission,50,50,50,0.16823809523809521,0.10604642857142857,0.23200476190476185
+transition,L1_L2,Qwen2.5-VL-72B,contradiction,50,50,50,0.0,0.0,0.0
+transition,L1_L2,Qwen2.5-VL-72B,ambiguous,50,50,50,0.018333333333333333,0.0,0.045
+transition,L1_L2,Qwen2.5-VL-72B,added,50,50,50,7.0,6.38,7.66
+transition,L1_L2,Qwen2.5-VL-72B,new_grounded,50,50,50,6.36,5.74,7.02
+transition,L1_L2,Qwen2.5-VL-72B,new_errors,50,50,50,0.52,0.3,0.76
+transition,L1_L2,Qwen2.5-VL-72B,new_unverifiable,50,50,50,0.12,0.02,0.24
+transition,L1_L2,Qwen2.5-VL-72B,replacements,50,50,50,0.0,0.0,0.0
+transition,L1_L2,Qwen2.5-VL-72B,reverse_unclear,50,50,50,0.0,0.0,0.0
+transition,L1_L4,all,previous,200,200,50,4.685,4.47,4.900125
+transition,L1_L4,all,retention,200,200,50,0.8701845238095237,0.8363476190476191,0.9021031249999999
+transition,L1_L4,all,omission,200,200,50,0.09810119047619047,0.07022366071428572,0.12765238095238093
+transition,L1_L4,all,contradiction,200,200,50,0.001,0.0,0.0030000000000000005
+transition,L1_L4,all,ambiguous,200,200,50,0.03071428571428571,0.01842589285714286,0.043869345238095235
+transition,L1_L4,all,added,200,200,50,26.165,24.914875,27.56
+transition,L1_L4,all,new_grounded,200,200,50,23.26,22.114625,24.515
+transition,L1_L4,all,new_errors,200,200,50,2.095,1.76,2.46
+transition,L1_L4,all,new_unverifiable,200,200,50,0.81,0.645,0.98
+transition,L1_L4,all,replacements,200,200,50,0.005,0.0,0.015
+transition,L1_L4,all,reverse_unclear,200,200,50,0.02,0.005,0.04
+transition,L1_L4,Doubao Seed 2.0 mini,previous,50,50,50,4.72,4.4195,5.04
+transition,L1_L4,Doubao Seed 2.0 mini,retention,50,50,50,0.8949523809523809,0.848952380952381,0.9373392857142857
+transition,L1_L4,Doubao Seed 2.0 mini,omission,50,50,50,0.0883809523809524,0.05232738095238095,0.12833571428571428
+transition,L1_L4,Doubao Seed 2.0 mini,contradiction,50,50,50,0.0,0.0,0.0
+transition,L1_L4,Doubao Seed 2.0 mini,ambiguous,50,50,50,0.016666666666666666,0.0,0.03666666666666667
+transition,L1_L4,Doubao Seed 2.0 mini,added,50,50,50,33.68,31.32,36.320499999999996
+transition,L1_L4,Doubao Seed 2.0 mini,new_grounded,50,50,50,30.78,28.599500000000003,33.2405
+transition,L1_L4,Doubao Seed 2.0 mini,new_errors,50,50,50,1.78,1.3595000000000002,2.3
+transition,L1_L4,Doubao Seed 2.0 mini,new_unverifiable,50,50,50,1.12,0.8,1.42
+transition,L1_L4,Doubao Seed 2.0 mini,replacements,50,50,50,0.0,0.0,0.0
+transition,L1_L4,Doubao Seed 2.0 mini,reverse_unclear,50,50,50,0.02,0.0,0.06
+transition,L1_L4,GPT-5.4-mini,previous,50,50,50,5.2,4.86,5.54
+transition,L1_L4,GPT-5.4-mini,retention,50,50,50,0.8316428571428571,0.7777994047619047,0.8878178571428571
+transition,L1_L4,GPT-5.4-mini,omission,50,50,50,0.08954761904761904,0.04988035714285714,0.13150119047619044
+transition,L1_L4,GPT-5.4-mini,contradiction,50,50,50,0.0,0.0,0.0
+transition,L1_L4,GPT-5.4-mini,ambiguous,50,50,50,0.07880952380952382,0.03889880952380952,0.12376309523809524
+transition,L1_L4,GPT-5.4-mini,added,50,50,50,30.02,27.919500000000003,32.260999999999996
+transition,L1_L4,GPT-5.4-mini,new_grounded,50,50,50,28.4,26.3,30.62
+transition,L1_L4,GPT-5.4-mini,new_errors,50,50,50,1.12,0.68,1.6804999999999972
+transition,L1_L4,GPT-5.4-mini,new_unverifiable,50,50,50,0.5,0.31950000000000006,0.7
+transition,L1_L4,GPT-5.4-mini,replacements,50,50,50,0.0,0.0,0.0
+transition,L1_L4,GPT-5.4-mini,reverse_unclear,50,50,50,0.04,0.0,0.1
+transition,L1_L4,InternVL2.5-38B,previous,50,50,50,3.94,3.6,4.3
+transition,L1_L4,InternVL2.5-38B,retention,50,50,50,0.8784285714285716,0.8080928571428571,0.9383357142857144
+transition,L1_L4,InternVL2.5-38B,omission,50,50,50,0.11257142857142859,0.05533333333333333,0.18124047619047617
+transition,L1_L4,InternVL2.5-38B,contradiction,50,50,50,0.004,0.0,0.012000000000000002
+transition,L1_L4,InternVL2.5-38B,ambiguous,50,50,50,0.005,0.0,0.015
+transition,L1_L4,InternVL2.5-38B,added,50,50,50,18.58,17.3,19.9205
+transition,L1_L4,InternVL2.5-38B,new_grounded,50,50,50,15.5,14.32,16.72
+transition,L1_L4,InternVL2.5-38B,new_errors,50,50,50,2.4,1.88,2.94
+transition,L1_L4,InternVL2.5-38B,new_unverifiable,50,50,50,0.68,0.42,0.98
+transition,L1_L4,InternVL2.5-38B,replacements,50,50,50,0.02,0.0,0.06
+transition,L1_L4,InternVL2.5-38B,reverse_unclear,50,50,50,0.0,0.0,0.0
+transition,L1_L4,Qwen2.5-VL-72B,previous,50,50,50,4.88,4.52,5.22
+transition,L1_L4,Qwen2.5-VL-72B,retention,50,50,50,0.8757142857142857,0.8216190476190477,0.9273035714285713
+transition,L1_L4,Qwen2.5-VL-72B,omission,50,50,50,0.1019047619047619,0.056664285714285716,0.15133452380952378
+transition,L1_L4,Qwen2.5-VL-72B,contradiction,50,50,50,0.0,0.0,0.0
+transition,L1_L4,Qwen2.5-VL-72B,ambiguous,50,50,50,0.02238095238095238,0.003333333333333333,0.04904761904761905
+transition,L1_L4,Qwen2.5-VL-72B,added,50,50,50,22.38,20.92,23.9
+transition,L1_L4,Qwen2.5-VL-72B,new_grounded,50,50,50,18.36,17.0395,19.74
+transition,L1_L4,Qwen2.5-VL-72B,new_errors,50,50,50,3.08,2.22,4.020499999999997
+transition,L1_L4,Qwen2.5-VL-72B,new_unverifiable,50,50,50,0.94,0.62,1.28
+transition,L1_L4,Qwen2.5-VL-72B,replacements,50,50,50,0.0,0.0,0.0
+transition,L1_L4,Qwen2.5-VL-72B,reverse_unclear,50,50,50,0.02,0.0,0.06
+transition,L2_L3,all,previous,200,200,50,10.01,9.635,10.370124999999998
+transition,L2_L3,all,retention,200,200,50,0.6837505190887544,0.6573002145934131,0.7110389909110498
+transition,L2_L3,all,omission,200,200,50,0.3012697661815309,0.2740988852446573,0.32810259846362777
+transition,L2_L3,all,contradiction,200,200,50,0.001525974025974026,0.0,0.003605519480519471
+transition,L2_L3,all,ambiguous,200,200,50,0.013453740703740703,0.008026250138750139,0.019365302752802748
+transition,L2_L3,all,added,200,200,50,12.95,12.22,13.645
+transition,L2_L3,all,new_grounded,200,200,50,11.715,11.049625,12.375
+transition,L2_L3,all,new_errors,200,200,50,0.935,0.725,1.17
+transition,L2_L3,all,new_unverifiable,200,200,50,0.3,0.214875,0.385
+transition,L2_L3,all,replacements,200,200,50,0.025,0.0,0.06
+transition,L2_L3,all,reverse_unclear,200,200,50,0.075,0.02,0.14
+transition,L2_L3,Doubao Seed 2.0 mini,previous,50,50,50,10.34,9.78,10.92
+transition,L2_L3,Doubao Seed 2.0 mini,retention,50,50,50,0.5959134754134754,0.523953445165945,0.6607221625596624
+transition,L2_L3,Doubao Seed 2.0 mini,omission,50,50,50,0.39307309357309356,0.3271399295149296,0.4639044094794094
+transition,L2_L3,Doubao Seed 2.0 mini,contradiction,50,50,50,0.0014285714285714286,0.0,0.004285714285714285
+transition,L2_L3,Doubao Seed 2.0 mini,ambiguous,50,50,50,0.009584859584859586,0.0022222222222222222,0.01836385836385836
+transition,L2_L3,Doubao Seed 2.0 mini,added,50,50,50,14.82,13.74,15.94
+transition,L2_L3,Doubao Seed 2.0 mini,new_grounded,50,50,50,13.9,12.92,14.96
+transition,L2_L3,Doubao Seed 2.0 mini,new_errors,50,50,50,0.66,0.4,0.96
+transition,L2_L3,Doubao Seed 2.0 mini,new_unverifiable,50,50,50,0.26,0.12,0.42
+transition,L2_L3,Doubao Seed 2.0 mini,replacements,50,50,50,0.02,0.0,0.06
+transition,L2_L3,Doubao Seed 2.0 mini,reverse_unclear,50,50,50,0.1,0.0,0.22
+transition,L2_L3,GPT-5.4-mini,previous,50,50,50,11.36,10.66,12.04
+transition,L2_L3,GPT-5.4-mini,retention,50,50,50,0.6645514387573211,0.615866058043264,0.7125657674841499
+transition,L2_L3,GPT-5.4-mini,omission,50,50,50,0.3106629024570201,0.2669989157900923,0.3581984150653268
+transition,L2_L3,GPT-5.4-mini,contradiction,50,50,50,0.002857142857142857,0.0,0.00857142857142857
+transition,L2_L3,GPT-5.4-mini,ambiguous,50,50,50,0.021928515928515926,0.009056721056721057,0.036809246309246306
+transition,L2_L3,GPT-5.4-mini,added,50,50,50,17.02,15.8795,18.16
+transition,L2_L3,GPT-5.4-mini,new_grounded,50,50,50,16.02,14.84,17.200499999999998
+transition,L2_L3,GPT-5.4-mini,new_errors,50,50,50,0.78,0.5,1.1
+transition,L2_L3,GPT-5.4-mini,new_unverifiable,50,50,50,0.22,0.06,0.42
+transition,L2_L3,GPT-5.4-mini,replacements,50,50,50,0.06,0.0,0.18
+transition,L2_L3,GPT-5.4-mini,reverse_unclear,50,50,50,0.12,0.02,0.24
+transition,L2_L3,InternVL2.5-38B,previous,50,50,50,8.22,7.76,8.680499999999997
+transition,L2_L3,InternVL2.5-38B,retention,50,50,50,0.7668867243867244,0.7052498015873016,0.8244245129870128
+transition,L2_L3,InternVL2.5-38B,omission,50,50,50,0.22561327561327565,0.16760277777777777,0.28757267316017315
+transition,L2_L3,InternVL2.5-38B,contradiction,50,50,50,0.0,0.0,0.0
+transition,L2_L3,InternVL2.5-38B,ambiguous,50,50,50,0.0075,0.0,0.02
+transition,L2_L3,InternVL2.5-38B,added,50,50,50,8.38,7.52,9.26
+transition,L2_L3,InternVL2.5-38B,new_grounded,50,50,50,7.36,6.4995,8.18
+transition,L2_L3,InternVL2.5-38B,new_errors,50,50,50,0.72,0.42,1.1
+transition,L2_L3,InternVL2.5-38B,new_unverifiable,50,50,50,0.3,0.16,0.46
+transition,L2_L3,InternVL2.5-38B,replacements,50,50,50,0.0,0.0,0.0
+transition,L2_L3,InternVL2.5-38B,reverse_unclear,50,50,50,0.02,0.0,0.06
+transition,L2_L3,Qwen2.5-VL-72B,previous,50,50,50,10.12,9.46,10.76
+transition,L2_L3,Qwen2.5-VL-72B,retention,50,50,50,0.7076504377974967,0.6563733914778032,0.7544349547511311
+transition,L2_L3,Qwen2.5-VL-72B,omission,50,50,50,0.27572979308273426,0.2287089702780879,0.32443228813669983
+transition,L2_L3,Qwen2.5-VL-72B,contradiction,50,50,50,0.0018181818181818182,0.0,0.005454545454545454
+transition,L2_L3,Qwen2.5-VL-72B,ambiguous,50,50,50,0.014801587301587302,0.004404761904761907,0.02916666666666667
+transition,L2_L3,Qwen2.5-VL-72B,added,50,50,50,11.58,10.56,12.660499999999997
+transition,L2_L3,Qwen2.5-VL-72B,new_grounded,50,50,50,9.58,8.599499999999999,10.66
+transition,L2_L3,Qwen2.5-VL-72B,new_errors,50,50,50,1.58,1.08,2.14
+transition,L2_L3,Qwen2.5-VL-72B,new_unverifiable,50,50,50,0.42,0.26,0.58
+transition,L2_L3,Qwen2.5-VL-72B,replacements,50,50,50,0.02,0.0,0.06
+transition,L2_L3,Qwen2.5-VL-72B,reverse_unclear,50,50,50,0.06,0.0,0.14
+transition,L3_L4,all,previous,200,200,50,18.085,17.355,18.835125
+transition,L3_L4,all,retention,200,200,50,0.690357674171669,0.6664864865044825,0.7157268946026527
+transition,L3_L4,all,omission,200,200,50,0.29006462716840675,0.2653892109149177,0.3150436611040872
+transition,L3_L4,all,contradiction,200,200,50,0.0010260255417956657,0.00015625,0.00215329914860681
+transition,L3_L4,all,ambiguous,200,200,50,0.01855167311812849,0.011742524213915329,0.026193341888037618
+transition,L3_L4,all,added,200,200,50,18.875,17.969625,19.840374999999998
+transition,L3_L4,all,new_grounded,200,200,50,16.535,15.679875,17.435125
+transition,L3_L4,all,new_errors,200,200,50,1.67,1.395,1.95
+transition,L3_L4,all,new_unverifiable,200,200,50,0.67,0.504875,0.84
+transition,L3_L4,all,replacements,200,200,50,0.02,0.005,0.04
+transition,L3_L4,all,reverse_unclear,200,200,50,0.195,0.105,0.295
+transition,L3_L4,Doubao Seed 2.0 mini,previous,50,50,50,19.06,17.88,20.26
+transition,L3_L4,Doubao Seed 2.0 mini,retention,50,50,50,0.7379391382700845,0.6983575311243699,0.7781532140795594
+transition,L3_L4,Doubao Seed 2.0 mini,omission,50,50,50,0.2525362866355463,0.21234856815867015,0.2934367203043811
+transition,L3_L4,Doubao Seed 2.0 mini,contradiction,50,50,50,0.0010526315789473684,0.0,0.003157894736842105
+transition,L3_L4,Doubao Seed 2.0 mini,ambiguous,50,50,50,0.008471943515421776,0.0015384615384615385,0.016886677814938682
+transition,L3_L4,Doubao Seed 2.0 mini,added,50,50,50,26.32,24.66,28.1805
+transition,L3_L4,Doubao Seed 2.0 mini,new_grounded,50,50,50,23.84,22.28,25.62
+transition,L3_L4,Doubao Seed 2.0 mini,new_errors,50,50,50,1.5,1.16,1.9
+transition,L3_L4,Doubao Seed 2.0 mini,new_unverifiable,50,50,50,0.98,0.68,1.28
+transition,L3_L4,Doubao Seed 2.0 mini,replacements,50,50,50,0.02,0.0,0.06
+transition,L3_L4,Doubao Seed 2.0 mini,reverse_unclear,50,50,50,0.08,0.0,0.22
+transition,L3_L4,GPT-5.4-mini,previous,50,50,50,22.58,21.2395,24.0
+transition,L3_L4,GPT-5.4-mini,retention,50,50,50,0.6218391595486524,0.5784621909703521,0.6634950838535324
+transition,L3_L4,GPT-5.4-mini,omission,50,50,50,0.34613029198969625,0.30286320894676144,0.3912462730892678
+transition,L3_L4,GPT-5.4-mini,contradiction,50,50,50,0.000625,0.0,0.001875
+transition,L3_L4,GPT-5.4-mini,ambiguous,50,50,50,0.031405548461651285,0.018177154472681343,0.04638172351455066
+transition,L3_L4,GPT-5.4-mini,added,50,50,50,21.72,20.3,23.240499999999997
+transition,L3_L4,GPT-5.4-mini,new_grounded,50,50,50,20.36,18.88,21.900999999999993
+transition,L3_L4,GPT-5.4-mini,new_errors,50,50,50,0.92,0.58,1.3
+transition,L3_L4,GPT-5.4-mini,new_unverifiable,50,50,50,0.44,0.28,0.62
+transition,L3_L4,GPT-5.4-mini,replacements,50,50,50,0.02,0.0,0.06
+transition,L3_L4,GPT-5.4-mini,reverse_unclear,50,50,50,0.54,0.22,0.92
+transition,L3_L4,InternVL2.5-38B,previous,50,50,50,13.52,12.66,14.44
+transition,L3_L4,InternVL2.5-38B,retention,50,50,50,0.7101256120974792,0.6640897339588516,0.7589995640655167
+transition,L3_L4,InternVL2.5-38B,omission,50,50,50,0.2652761479072221,0.22038887831939302,0.31068805562155943
+transition,L3_L4,InternVL2.5-38B,contradiction,50,50,50,0.00125,0.0,0.00375
+transition,L3_L4,InternVL2.5-38B,ambiguous,50,50,50,0.023348239995298815,0.006666666666666667,0.04511832187420423
+transition,L3_L4,InternVL2.5-38B,added,50,50,50,12.88,11.72,14.1
+transition,L3_L4,InternVL2.5-38B,new_grounded,50,50,50,10.36,9.34,11.320499999999997
+transition,L3_L4,InternVL2.5-38B,new_errors,50,50,50,1.96,1.5,2.44
+transition,L3_L4,InternVL2.5-38B,new_unverifiable,50,50,50,0.56,0.32,0.82
+transition,L3_L4,InternVL2.5-38B,replacements,50,50,50,0.02,0.0,0.06
+transition,L3_L4,InternVL2.5-38B,reverse_unclear,50,50,50,0.12,0.02,0.24
+transition,L3_L4,Qwen2.5-VL-72B,previous,50,50,50,17.18,16.0,18.380499999999998
+transition,L3_L4,Qwen2.5-VL-72B,retention,50,50,50,0.6915267867704603,0.6507654713175991,0.7328220853604973
+transition,L3_L4,Qwen2.5-VL-72B,omission,50,50,50,0.2963157821411624,0.25482538265351484,0.33662405240967214
+transition,L3_L4,Qwen2.5-VL-72B,contradiction,50,50,50,0.001176470588235294,0.0,0.003529411764705882
+transition,L3_L4,Qwen2.5-VL-72B,ambiguous,50,50,50,0.010980960500142085,0.002352941176470588,0.021648195510088092
+transition,L3_L4,Qwen2.5-VL-72B,added,50,50,50,14.58,13.44,15.76
+transition,L3_L4,Qwen2.5-VL-72B,new_grounded,50,50,50,11.58,10.54,12.680499999999997
+transition,L3_L4,Qwen2.5-VL-72B,new_errors,50,50,50,2.3,1.62,3.06
+transition,L3_L4,Qwen2.5-VL-72B,new_unverifiable,50,50,50,0.7,0.42,1.02
+transition,L3_L4,Qwen2.5-VL-72B,replacements,50,50,50,0.02,0.0,0.06
+transition,L3_L4,Qwen2.5-VL-72B,reverse_unclear,50,50,50,0.04,0.0,0.1
+nesting,L1_L4_chain,all,strict_nesting,200,200,50,0.0,0.0,0.0
+nesting,L1_L4_chain,Doubao Seed 2.0 mini,strict_nesting,50,50,50,0.0,0.0,0.0
+nesting,L1_L4_chain,GPT-5.4-mini,strict_nesting,50,50,50,0.0,0.0,0.0
+nesting,L1_L4_chain,InternVL2.5-38B,strict_nesting,50,50,50,0.0,0.0,0.0
+nesting,L1_L4_chain,Qwen2.5-VL-72B,strict_nesting,50,50,50,0.0,0.0,0.0
+prefix,P1_L4,all,eligible,40,40,10,6.175,5.525,6.85
+prefix,P1_L4,all,retained,40,40,10,5.975,5.2,6.75
+prefix,P1_L4,all,rate,40,40,10,0.9617757936507936,0.929718998015873,0.9869543650793651
+prefix,P1_L4,Doubao Seed 2.0 mini,eligible,10,10,10,5.4,4.1,7.0
+prefix,P1_L4,Doubao Seed 2.0 mini,retained,10,10,10,5.2,3.9,6.9
+prefix,P1_L4,Doubao Seed 2.0 mini,rate,10,10,10,0.9550000000000001,0.89,1.0
+prefix,P1_L4,GPT-5.4-mini,eligible,10,10,10,6.3,5.6,7.1
+prefix,P1_L4,GPT-5.4-mini,retained,10,10,10,6.2,5.4,7.1
+prefix,P1_L4,GPT-5.4-mini,rate,10,10,10,0.9800000000000001,0.9400000000000001,1.0
+prefix,P1_L4,InternVL2.5-38B,eligible,10,10,10,6.4,5.1,7.8
+prefix,P1_L4,InternVL2.5-38B,retained,10,10,10,6.4,5.1,7.8
+prefix,P1_L4,InternVL2.5-38B,rate,10,10,10,1.0,1.0,1.0
+prefix,P1_L4,Qwen2.5-VL-72B,eligible,10,10,10,6.6,5.0975,8.0
+prefix,P1_L4,Qwen2.5-VL-72B,retained,10,10,10,6.1,4.6,7.6
+prefix,P1_L4,Qwen2.5-VL-72B,rate,10,10,10,0.9121031746031747,0.8412698412698413,0.9708333333333334
+synthetic,all,all,both_correct,25,25,,1.0,,
+synthetic,color,all,both_correct,5,5,,1.0,,
+synthetic,count,all,both_correct,5,5,,1.0,,
+synthetic,direction,all,both_correct,5,5,,1.0,,
+synthetic,omission,all,both_correct,5,5,,1.0,,
+synthetic,paraphrase,all,both_correct,5,5,,1.0,,

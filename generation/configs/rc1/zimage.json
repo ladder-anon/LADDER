@@ -1,0 +1,25 @@
+{
+  "size": [
+    1024,
+    1024
+  ],
+  "prompt_node": "104:90",
+  "historical_example": "external_images/89004c358919157337bcff3c.png",
+  "name": "Z-Image-Turbo",
+  "workflow": "generation/workflows/zimage.json",
+  "source_workflow": "external_refs/49c869e9ec2271f70943a77f.json",
+  "weights": {
+    "qwen_3_4b.safetensors": "external_refs/188898bc135b11b3d8351360.safetensors",
+    "ae.safetensors": "external_refs/c86ea647d7f76452a1bf25eb.safetensors",
+    "z_image_turbo_bf16.safetensors": "external_refs/7cbe60fe7fb80271667f77a5.safetensors"
+  },
+  "sampling": {
+    "steps": 4,
+    "cfg": 1.0,
+    "sampler_name": "res_multistep",
+    "scheduler": "simple"
+  },
+  "seed": 2026,
+  "output_format": "PNG",
+  "historic_seconds_per_image": 5.0376703361039965
+}

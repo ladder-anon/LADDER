@@ -1,0 +1,12 @@
+{
+  "package": "0.2.1",
+  "model": "ensemble",
+  "preprocess": "official supplied preprocessing function",
+  "weights_dir": "external_refs/574eacbac758d65e7251da88",
+  "torch": "2.6.0+cu124",
+  "torchvision": "0.21.0",
+  "device": "NVIDIA GeForce RTX 3090",
+  "cuda": "12.4",
+  "batch": 24,
+  "directions": "similarity = 1 - official distance"
+}

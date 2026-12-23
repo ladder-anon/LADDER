@@ -1,0 +1,2 @@
+name, memory.total [MiB], memory.free [MiB], driver_version
+NVIDIA GeForce RTX 3090, 24576 MiB, 24126 MiB, 595.84

@@ -1,0 +1,39 @@
+{
+  "comfy_base_url": "http://local-runtime.invalid",
+  "output_root": "outputs",
+  "workflow_paths": {
+    "zimage": "../../../text2Image/t2i.json",
+    "flux": "../../../text2Image/t2I_flux.json"
+  },
+  "caption_sources": [
+    {
+      "name": "internvl__chat__internvl",
+      "path": "../step2-getPrompt/outputs/internvl__chat__internvl/captions.jsonl"
+    },
+    {
+      "name": "openai__responses__gpt-5.4-mini",
+      "path": "../step2-getPrompt/outputs/openai__responses__gpt-5.4-mini/captions.jsonl"
+    },
+    {
+      "name": "doubao__chat__doubao-seed-2-0-mini-260428",
+      "path": "../step2-getPrompt/outputs/doubao__chat__doubao-seed-2-0-mini-260428/captions.jsonl"
+    },
+    {
+      "name": "qwen-vl__chat__qwen-vl",
+      "path": "../step2-getPrompt/outputs/qwen-vl__chat__qwen-vl/captions.jsonl"
+    }
+  ],
+  "prompt_levels": [
+    "L1",
+    "L2",
+    "L3",
+    "L4"
+  ],
+  "run_mode": "all",
+  "num_images": null,
+  "max_retries": 2,
+  "request_timeout": 120,
+  "wait_timeout": 600,
+  "poll_seconds": 1.0,
+  "seed_mode": "keep"
+}

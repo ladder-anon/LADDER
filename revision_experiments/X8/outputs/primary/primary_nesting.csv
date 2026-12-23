@@ -1,0 +1,201 @@
+source,describer,group,strict_nesting
+qual_dev_00040,Doubao Seed 2.0 mini,L1_L4_chain,0
+qual_dev_00040,InternVL2.5-38B,L1_L4_chain,0
+qual_dev_00040,GPT-5.4-mini,L1_L4_chain,0
+qual_dev_00040,Qwen2.5-VL-72B,L1_L4_chain,0
+qual_dev_00099,Doubao Seed 2.0 mini,L1_L4_chain,0
+qual_dev_00099,InternVL2.5-38B,L1_L4_chain,0
+qual_dev_00099,GPT-5.4-mini,L1_L4_chain,0
+qual_dev_00099,Qwen2.5-VL-72B,L1_L4_chain,0
+test_00475,Doubao Seed 2.0 mini,L1_L4_chain,0
+test_00475,InternVL2.5-38B,L1_L4_chain,0
+test_00475,GPT-5.4-mini,L1_L4_chain,0
+test_00475,Qwen2.5-VL-72B,L1_L4_chain,0
+test_00488,Doubao Seed 2.0 mini,L1_L4_chain,0
+test_00488,InternVL2.5-38B,L1_L4_chain,0
+test_00488,GPT-5.4-mini,L1_L4_chain,0
+test_00488,Qwen2.5-VL-72B,L1_L4_chain,0
+test_00573,Doubao Seed 2.0 mini,L1_L4_chain,0
+test_00573,InternVL2.5-38B,L1_L4_chain,0
+test_00573,GPT-5.4-mini,L1_L4_chain,0
+test_00573,Qwen2.5-VL-72B,L1_L4_chain,0
+test_01326,Doubao Seed 2.0 mini,L1_L4_chain,0
+test_01326,InternVL2.5-38B,L1_L4_chain,0
+test_01326,GPT-5.4-mini,L1_L4_chain,0
+test_01326,Qwen2.5-VL-72B,L1_L4_chain,0
+test_01448,Doubao Seed 2.0 mini,L1_L4_chain,0
+test_01448,InternVL2.5-38B,L1_L4_chain,0
+test_01448,GPT-5.4-mini,L1_L4_chain,0
+test_01448,Qwen2.5-VL-72B,L1_L4_chain,0
+test_02078,Doubao Seed 2.0 mini,L1_L4_chain,0
+test_02078,InternVL2.5-38B,L1_L4_chain,0
+test_02078,GPT-5.4-mini,L1_L4_chain,0
+test_02078,Qwen2.5-VL-72B,L1_L4_chain,0
+test_02714,Doubao Seed 2.0 mini,L1_L4_chain,0
+test_02714,InternVL2.5-38B,L1_L4_chain,0
+test_02714,GPT-5.4-mini,L1_L4_chain,0
+test_02714,Qwen2.5-VL-72B,L1_L4_chain,0
+test_03110,Doubao Seed 2.0 mini,L1_L4_chain,0
+test_03110,InternVL2.5-38B,L1_L4_chain,0
+test_03110,GPT-5.4-mini,L1_L4_chain,0
+test_03110,Qwen2.5-VL-72B,L1_L4_chain,0
+test_03616,Doubao Seed 2.0 mini,L1_L4_chain,0
+test_03616,InternVL2.5-38B,L1_L4_chain,0
+test_03616,GPT-5.4-mini,L1_L4_chain,0
+test_03616,Qwen2.5-VL-72B,L1_L4_chain,0
+test_03733,Doubao Seed 2.0 mini,L1_L4_chain,0
+test_03733,InternVL2.5-38B,L1_L4_chain,0
+test_03733,GPT-5.4-mini,L1_L4_chain,0
+test_03733,Qwen2.5-VL-72B,L1_L4_chain,0
+test_03788,Doubao Seed 2.0 mini,L1_L4_chain,0
+test_03788,InternVL2.5-38B,L1_L4_chain,0
+test_03788,GPT-5.4-mini,L1_L4_chain,0
+test_03788,Qwen2.5-VL-72B,L1_L4_chain,0
+test_03849,Doubao Seed 2.0 mini,L1_L4_chain,0
+test_03849,InternVL2.5-38B,L1_L4_chain,0
+test_03849,GPT-5.4-mini,L1_L4_chain,0
+test_03849,Qwen2.5-VL-72B,L1_L4_chain,0
+test_04043,Doubao Seed 2.0 mini,L1_L4_chain,0
+test_04043,InternVL2.5-38B,L1_L4_chain,0
+test_04043,GPT-5.4-mini,L1_L4_chain,0
+test_04043,Qwen2.5-VL-72B,L1_L4_chain,0
+test_04299,Doubao Seed 2.0 mini,L1_L4_chain,0
+test_04299,InternVL2.5-38B,L1_L4_chain,0
+test_04299,GPT-5.4-mini,L1_L4_chain,0
+test_04299,Qwen2.5-VL-72B,L1_L4_chain,0
+test_04519,Doubao Seed 2.0 mini,L1_L4_chain,0
+test_04519,InternVL2.5-38B,L1_L4_chain,0
+test_04519,GPT-5.4-mini,L1_L4_chain,0
+test_04519,Qwen2.5-VL-72B,L1_L4_chain,0
+test_04616,Doubao Seed 2.0 mini,L1_L4_chain,0
+test_04616,InternVL2.5-38B,L1_L4_chain,0
+test_04616,GPT-5.4-mini,L1_L4_chain,0
+test_04616,Qwen2.5-VL-72B,L1_L4_chain,0
+train_00535,Doubao Seed 2.0 mini,L1_L4_chain,0
+train_00535,InternVL2.5-38B,L1_L4_chain,0
+train_00535,GPT-5.4-mini,L1_L4_chain,0
+train_00535,Qwen2.5-VL-72B,L1_L4_chain,0
+train_01161,Doubao Seed 2.0 mini,L1_L4_chain,0
+train_01161,InternVL2.5-38B,L1_L4_chain,0
+train_01161,GPT-5.4-mini,L1_L4_chain,0
+train_01161,Qwen2.5-VL-72B,L1_L4_chain,0
+train_01255,Doubao Seed 2.0 mini,L1_L4_chain,0
+train_01255,InternVL2.5-38B,L1_L4_chain,0
+train_01255,GPT-5.4-mini,L1_L4_chain,0
+train_01255,Qwen2.5-VL-72B,L1_L4_chain,0
+train_01712,Doubao Seed 2.0 mini,L1_L4_chain,0
+train_01712,InternVL2.5-38B,L1_L4_chain,0
+train_01712,GPT-5.4-mini,L1_L4_chain,0
+train_01712,Qwen2.5-VL-72B,L1_L4_chain,0
+train_01779,Doubao Seed 2.0 mini,L1_L4_chain,0
+train_01779,InternVL2.5-38B,L1_L4_chain,0
+train_01779,GPT-5.4-mini,L1_L4_chain,0
+train_01779,Qwen2.5-VL-72B,L1_L4_chain,0
+train_02705,Doubao Seed 2.0 mini,L1_L4_chain,0
+train_02705,InternVL2.5-38B,L1_L4_chain,0
+train_02705,GPT-5.4-mini,L1_L4_chain,0
+train_02705,Qwen2.5-VL-72B,L1_L4_chain,0
+train_02870,Doubao Seed 2.0 mini,L1_L4_chain,0
+train_02870,InternVL2.5-38B,L1_L4_chain,0
+train_02870,GPT-5.4-mini,L1_L4_chain,0
+train_02870,Qwen2.5-VL-72B,L1_L4_chain,0
+train_02972,Doubao Seed 2.0 mini,L1_L4_chain,0
+train_02972,InternVL2.5-38B,L1_L4_chain,0
+train_02972,GPT-5.4-mini,L1_L4_chain,0
+train_02972,Qwen2.5-VL-72B,L1_L4_chain,0
+train_03449,Doubao Seed 2.0 mini,L1_L4_chain,0
+train_03449,InternVL2.5-38B,L1_L4_chain,0
+train_03449,GPT-5.4-mini,L1_L4_chain,0
+train_03449,Qwen2.5-VL-72B,L1_L4_chain,0
+train_04098,Doubao Seed 2.0 mini,L1_L4_chain,0
+train_04098,InternVL2.5-38B,L1_L4_chain,0
+train_04098,GPT-5.4-mini,L1_L4_chain,0
+train_04098,Qwen2.5-VL-72B,L1_L4_chain,0
+train_04137,Doubao Seed 2.0 mini,L1_L4_chain,0
+train_04137,InternVL2.5-38B,L1_L4_chain,0
+train_04137,GPT-5.4-mini,L1_L4_chain,0
+train_04137,Qwen2.5-VL-72B,L1_L4_chain,0
+train_04225,Doubao Seed 2.0 mini,L1_L4_chain,0
+train_04225,InternVL2.5-38B,L1_L4_chain,0
+train_04225,GPT-5.4-mini,L1_L4_chain,0
+train_04225,Qwen2.5-VL-72B,L1_L4_chain,0
+train_04614,Doubao Seed 2.0 mini,L1_L4_chain,0
+train_04614,InternVL2.5-38B,L1_L4_chain,0
+train_04614,GPT-5.4-mini,L1_L4_chain,0
+train_04614,Qwen2.5-VL-72B,L1_L4_chain,0
+train_04967,Doubao Seed 2.0 mini,L1_L4_chain,0
+train_04967,InternVL2.5-38B,L1_L4_chain,0
+train_04967,GPT-5.4-mini,L1_L4_chain,0
+train_04967,Qwen2.5-VL-72B,L1_L4_chain,0
+train_05307,Doubao Seed 2.0 mini,L1_L4_chain,0
+train_05307,InternVL2.5-38B,L1_L4_chain,0
+train_05307,GPT-5.4-mini,L1_L4_chain,0
+train_05307,Qwen2.5-VL-72B,L1_L4_chain,0
+train_05826,Doubao Seed 2.0 mini,L1_L4_chain,0
+train_05826,InternVL2.5-38B,L1_L4_chain,0
+train_05826,GPT-5.4-mini,L1_L4_chain,0
+train_05826,Qwen2.5-VL-72B,L1_L4_chain,0
+train_06028,Doubao Seed 2.0 mini,L1_L4_chain,0
+train_06028,InternVL2.5-38B,L1_L4_chain,0
+train_06028,GPT-5.4-mini,L1_L4_chain,0
+train_06028,Qwen2.5-VL-72B,L1_L4_chain,0
+train_06284,Doubao Seed 2.0 mini,L1_L4_chain,0
+train_06284,InternVL2.5-38B,L1_L4_chain,0
+train_06284,GPT-5.4-mini,L1_L4_chain,0
+train_06284,Qwen2.5-VL-72B,L1_L4_chain,0
+train_06817,Doubao Seed 2.0 mini,L1_L4_chain,0
+train_06817,InternVL2.5-38B,L1_L4_chain,0
+train_06817,GPT-5.4-mini,L1_L4_chain,0
+train_06817,Qwen2.5-VL-72B,L1_L4_chain,0
+train_07467,Doubao Seed 2.0 mini,L1_L4_chain,0
+train_07467,InternVL2.5-38B,L1_L4_chain,0
+train_07467,GPT-5.4-mini,L1_L4_chain,0
+train_07467,Qwen2.5-VL-72B,L1_L4_chain,0
+train_07600,Doubao Seed 2.0 mini,L1_L4_chain,0
+train_07600,InternVL2.5-38B,L1_L4_chain,0
+train_07600,GPT-5.4-mini,L1_L4_chain,0
+train_07600,Qwen2.5-VL-72B,L1_L4_chain,0
+train_07632,Doubao Seed 2.0 mini,L1_L4_chain,0
+train_07632,InternVL2.5-38B,L1_L4_chain,0
+train_07632,GPT-5.4-mini,L1_L4_chain,0
+train_07632,Qwen2.5-VL-72B,L1_L4_chain,0
+train_07859,Doubao Seed 2.0 mini,L1_L4_chain,0
+train_07859,InternVL2.5-38B,L1_L4_chain,0
+train_07859,GPT-5.4-mini,L1_L4_chain,0
+train_07859,Qwen2.5-VL-72B,L1_L4_chain,0
+train_08036,Doubao Seed 2.0 mini,L1_L4_chain,0
+train_08036,InternVL2.5-38B,L1_L4_chain,0
+train_08036,GPT-5.4-mini,L1_L4_chain,0
+train_08036,Qwen2.5-VL-72B,L1_L4_chain,0
+train_08423,Doubao Seed 2.0 mini,L1_L4_chain,0
+train_08423,InternVL2.5-38B,L1_L4_chain,0
+train_08423,GPT-5.4-mini,L1_L4_chain,0
+train_08423,Qwen2.5-VL-72B,L1_L4_chain,0
+train_08580,Doubao Seed 2.0 mini,L1_L4_chain,0
+train_08580,InternVL2.5-38B,L1_L4_chain,0
+train_08580,GPT-5.4-mini,L1_L4_chain,0
+train_08580,Qwen2.5-VL-72B,L1_L4_chain,0
+train_08910,Doubao Seed 2.0 mini,L1_L4_chain,0
+train_08910,InternVL2.5-38B,L1_L4_chain,0
+train_08910,GPT-5.4-mini,L1_L4_chain,0
+train_08910,Qwen2.5-VL-72B,L1_L4_chain,0
+train_08936,Doubao Seed 2.0 mini,L1_L4_chain,0
+train_08936,InternVL2.5-38B,L1_L4_chain,0
+train_08936,GPT-5.4-mini,L1_L4_chain,0
+train_08936,Qwen2.5-VL-72B,L1_L4_chain,0
+train_09019,Doubao Seed 2.0 mini,L1_L4_chain,0
+train_09019,InternVL2.5-38B,L1_L4_chain,0
+train_09019,GPT-5.4-mini,L1_L4_chain,0
+train_09019,Qwen2.5-VL-72B,L1_L4_chain,0
+train_09247,Doubao Seed 2.0 mini,L1_L4_chain,0
+train_09247,InternVL2.5-38B,L1_L4_chain,0
+train_09247,GPT-5.4-mini,L1_L4_chain,0
+train_09247,Qwen2.5-VL-72B,L1_L4_chain,0
+train_09547,Doubao Seed 2.0 mini,L1_L4_chain,0
+train_09547,InternVL2.5-38B,L1_L4_chain,0
+train_09547,GPT-5.4-mini,L1_L4_chain,0
+train_09547,Qwen2.5-VL-72B,L1_L4_chain,0
+train_09646,Doubao Seed 2.0 mini,L1_L4_chain,0
+train_09646,InternVL2.5-38B,L1_L4_chain,0
+train_09646,GPT-5.4-mini,L1_L4_chain,0
+train_09646,Qwen2.5-VL-72B,L1_L4_chain,0

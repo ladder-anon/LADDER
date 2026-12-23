@@ -1,0 +1,7 @@
+{
+ "backbone": "InternVL2_5-38B",
+ "decoding": "server defaults",
+ "image_detail": "auto",
+ "model": "internvl",
+ "prompt_sha256": "c99af5e336277f683d0f72d5f78db664986577d16ce346f2b2ccd71538514faf"
+}

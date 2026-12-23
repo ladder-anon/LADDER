@@ -1,0 +1,7 @@
+{
+  "model": "minimax-m3",
+  "provider": "minimax_openai_compatible_chat",
+  "temperature": 0.0,
+  "max_tokens": 1800,
+  "max_retries": 3
+}

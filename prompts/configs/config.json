@@ -1,0 +1,6 @@
+{
+  "provider": "internvl",
+  "api_type": "chat",
+  "model": "internvl",
+  "max_retries": 3
+}

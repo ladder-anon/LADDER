@@ -1,0 +1,5 @@
+Root: external_refs/f71ddc197a4286b5b9b8c19e
+Python: external_refs/25f0143fddcb009097856100
+ComfyUI version: 0.37.0 (both local version files agree)
+Git: 88ab4a06566454ad89db8f0bedb970d6c08cd1b7
+Startup entry point: external_refs/34a1c3ec2c6ce54a034bf29a.py

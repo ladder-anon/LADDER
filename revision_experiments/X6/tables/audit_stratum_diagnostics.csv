@@ -1,0 +1,17 @@
+generator,describer,cells,unique_images,empty_replicates
+ernie,doubao_chat_doubao-seed-2-0-mini-260428,3,3,116
+ernie,internvl_chat_internvl,3,3,93
+ernie,openai_responses_gpt-5.4-mini,3,3,103
+ernie,qwen-vl_chat_qwen-vl,3,3,88
+flux,doubao_chat_doubao-seed-2-0-mini-260428,3,3,104
+flux,internvl_chat_internvl,3,3,112
+flux,openai_responses_gpt-5.4-mini,3,3,99
+flux,qwen-vl_chat_qwen-vl,3,3,98
+qwen,doubao_chat_doubao-seed-2-0-mini-260428,3,3,103
+qwen,internvl_chat_internvl,3,3,106
+qwen,openai_responses_gpt-5.4-mini,3,3,93
+qwen,qwen-vl_chat_qwen-vl,3,3,98
+zimage,doubao_chat_doubao-seed-2-0-mini-260428,3,3,90
+zimage,internvl_chat_internvl,3,3,97
+zimage,openai_responses_gpt-5.4-mini,3,3,88
+zimage,qwen-vl_chat_qwen-vl,3,3,91

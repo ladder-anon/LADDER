@@ -1,0 +1,6 @@
+{
+  "provider": "mimo",
+  "api_type": "chat",
+  "model": "mimo-v2.5",
+  "max_retries": 3
+}

@@ -1,0 +1,17 @@
+{
+  "source_images": 500,
+  "no_consensus_list": 44,
+  "nonempty_consensus_no_detection": 1,
+  "consensus_objects": 1244,
+  "consensus_objects_in_detector_prompt": 1244,
+  "consensus_no_box_label_match": 102,
+  "images_with_no_box_label_match": 76,
+  "candidate_synonym_clusters": 720,
+  "images_with_candidate_synonym_clusters": 374,
+  "complement_images": 50,
+  "complement_valid_fraction": 50,
+  "complement_with_residual_objects": 48,
+  "complement_residual_objects": 349,
+  "complement_median_fraction_frame": 0.5778341293334961,
+  "complement_median_fraction_complement": 0.81323140684711
+}

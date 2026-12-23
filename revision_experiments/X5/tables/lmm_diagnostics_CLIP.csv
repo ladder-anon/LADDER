@@ -1,0 +1,5 @@
+model,formula,status,converged,singular,residual_variance,warning
+M0,Score ~ Level * Describer * Generator + (1 | Image),fit,TRUE,FALSE,0.00279859272584352,
+M1,Score ~ Level * Describer * Generator + (1 | Image) + (1 | Request),fit,TRUE,FALSE,0.00236220548600749,
+M2,Score ~ Level * Describer * Generator + (1 | Image) + (1 | Request) +      (1 | Text),fit,TRUE,FALSE,0.00162334900503886,
+M3,Score ~ Level * Describer * Generator + (1 | Image) + (1 | Request) +      (1 | Text) + (1 | Trajectory),fit,TRUE,FALSE,0.00126771894747681,

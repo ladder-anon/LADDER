@@ -1,0 +1,3 @@
+image_id,source_image,prompts,raw_instances,unique_instances,residual_instances,frame_fraction,complement_fraction,distance
+train_04137,external_images/08039f8097213112e9ec9380.jpg,4,113,41,12,0.5923881530761719,0.8873564378735924,0.014554023742675781
+train_04225,external_images/b835e80d2d30c36a00d61c3f.jpg,4,25,7,4,0.5632801055908203,0.9032125533437592,0.014554023742675781

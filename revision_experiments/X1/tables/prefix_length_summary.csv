@@ -1,0 +1,4 @@
+level,count,min_words,mean_words,median_words,max_words
+L1,200,3,8.095,8.0,13
+P1,200,9,18.19,18.0,31
+L4,200,37,123.225,123.0,216

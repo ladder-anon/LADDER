@@ -1,0 +1,2 @@
+evidence_source,task_count,pair_count,pairwise_accuracy,mean_srcc,median_srcc,mean_kendall_tau,median_kendall_tau,top1_agreement
+mllm_l4_validation,1200,7200,0.69847222,0.46333333,0.60000000,0.39694444,0.33333333,0.44833333

@@ -1,0 +1,92 @@
+{
+ "comfyui": "0.37.0",
+ "generators": {
+  "zimage": {
+   "name": "Z-Image-Turbo",
+   "workflow": "zimage.json",
+   "workflow_sha256": "0bc7eaf8c133f40f6fe7eb94f493c3312e67c65c13a5523b6afa119125aaaa2a",
+   "live_template_equal": false,
+   "weight_bytes": {
+    "text_encoders/qwen_3_4b.safetensors": 8044982048,
+    "vae/ae.safetensors": 335304388,
+    "diffusion_models/z_image_turbo_bf16.safetensors": 12309866400
+   },
+   "sampling": {
+    "steps": 4,
+    "cfg": 1.0,
+    "sampler_name": "res_multistep",
+    "scheduler": "simple"
+   },
+   "size": [
+    1024,
+    1024
+   ]
+  },
+  "qwen": {
+   "name": "Qwen-Image-2512 (FP8, 2-step LoRA)",
+   "workflow": "qwen.json",
+   "workflow_sha256": "b0aa1aa0af29cfbffc15bca60950d31f05cc33a0ae2c5f10ec27d949c3ec85e6",
+   "live_template_equal": false,
+   "weight_bytes": {
+    "vae/qwen_image_vae.safetensors": 253806246,
+    "text_encoders/qwen_2.5_vl_7b_fp8_scaled.safetensors": 9384670680,
+    "diffusion_models/qwen_image_2512_fp8_e4m3fn.safetensors": 20430679144,
+    "loras/Wuli-Qwen-Image-2512-Turbo-LoRA-2steps-V1.0-bf16.safetensors": 2359534464
+   },
+   "sampling": {
+    "steps": 2,
+    "cfg": 1.0,
+    "sampler_name": "euler",
+    "scheduler": "simple"
+   },
+   "size": [
+    1328,
+    1328
+   ]
+  },
+  "flux": {
+   "name": "FLUX.1-schnell",
+   "workflow": "flux.json",
+   "workflow_sha256": "1908fc37416ad22e1d03bd38c5743d5acf5929861a3692d458f0e4a4765d6e8c",
+   "live_template_equal": false,
+   "weight_bytes": {
+    "diffusion_models/flux1-schnell.safetensors": 23782506688,
+    "clip/clip_l.safetensors": 246144152,
+    "clip/t5xxl_fp16.safetensors": 9787841024,
+    "vae/ae.safetensors": 335304388
+   },
+   "sampling": {
+    "guidance": 1.0,
+    "sampler_name": "euler",
+    "scheduler": "simple",
+    "steps": 4
+   },
+   "size": [
+    1024,
+    1024
+   ]
+  },
+  "ernie": {
+   "name": "ERNIE-Image-Turbo",
+   "workflow": "ernie.json",
+   "workflow_sha256": "0328aafa6ebd07bcb63317c4486c52fa66aae0bf48284c4ff0bfec0d402a3207",
+   "live_template_equal": false,
+   "weight_bytes": {
+    "diffusion_models/ernie-image-turbo.safetensors": 16067025480,
+    "text_encoders/ministral-3-3b.safetensors": 7717637511,
+    "vae/flux2-vae.safetensors": 336213556,
+    "text_encoders/ernie-image-prompt-enhancer.safetensors": 6877439999
+   },
+   "sampling": {
+    "steps": 8,
+    "cfg": 1.0,
+    "sampler_name": "euler",
+    "scheduler": "simple"
+   },
+   "size": [
+    1024,
+    1024
+   ]
+  }
+ }
+}

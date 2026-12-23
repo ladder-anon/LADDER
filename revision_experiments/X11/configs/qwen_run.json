@@ -1,0 +1,7 @@
+{
+ "backbone": "Qwen2.5-VL-72B-Instruct-AWQ",
+ "decoding": "server defaults",
+ "image_detail": "auto",
+ "model": "qwen-vl",
+ "prompt_sha256": "c99af5e336277f683d0f72d5f78db664986577d16ce346f2b2ccd71538514faf"
+}

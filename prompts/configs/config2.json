@@ -1,0 +1,6 @@
+{
+  "provider": "openai",
+  "api_type": "responses",
+  "model": "gpt-5.4-mini",
+  "max_retries": 3
+}

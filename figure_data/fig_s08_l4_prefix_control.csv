@@ -1,0 +1,79 @@
+scope,group,level,metric_name,actual_mean_words,mean_metric,n,metric_direction,word_bin_lower,word_bin_upper,panel,label
+overall,ladder,L1,CLIP,8.095,0.7202980487793684,800,,,,a,Level text
+overall,ladder,L1,DINOv2,8.095,0.4528135118819773,800,,,,b,Level text
+overall,ladder,L1,LPIPS-Q,8.095,0.3285323790833354,800,,,,c,Level text
+overall,ladder,L2,CLIP,23.89,0.7535745989531278,800,,,,a,Level text
+overall,ladder,L2,DINOv2,23.89,0.5138791545946151,800,,,,b,Level text
+overall,ladder,L2,LPIPS-Q,23.89,0.354778659902513,800,,,,c,Level text
+overall,ladder,L3,CLIP,58.205,0.7773598095029592,800,,,,a,Level text
+overall,ladder,L3,DINOv2,58.205,0.5676492096483707,800,,,,b,Level text
+overall,ladder,L3,LPIPS-Q,58.205,0.3905751411989331,800,,,,c,Level text
+overall,ladder,L4,CLIP,123.225,0.7912388348579407,800,,,,a,Level text
+overall,ladder,L4,DINOv2,123.225,0.6043103934824466,800,,,,b,Level text
+overall,ladder,L4,LPIPS-Q,123.225,0.40405232429504395,800,,,,c,Level text
+overall,progressive_prefix,,CLIP,9.0,0.6860138177871704,4,higher_is_better,0.0,9.0,a,Cumulative prefix of L4
+overall,progressive_prefix,,CLIP,15.738461538461538,0.6906654872573339,520,higher_is_better,10.0,19.0,a,Cumulative prefix of L4
+overall,progressive_prefix,,CLIP,23.833333333333332,0.706754682197546,384,higher_is_better,20.0,29.0,a,Cumulative prefix of L4
+overall,progressive_prefix,,CLIP,34.59842519685039,0.7222744336161088,508,higher_is_better,30.0,39.0,a,Cumulative prefix of L4
+overall,progressive_prefix,,CLIP,44.42342342342342,0.7422544431310516,444,higher_is_better,40.0,49.0,a,Cumulative prefix of L4
+overall,progressive_prefix,,CLIP,54.44859813084112,0.7466641735529231,428,higher_is_better,50.0,59.0,a,Cumulative prefix of L4
+overall,progressive_prefix,,CLIP,64.48571428571428,0.7661934357313883,420,higher_is_better,60.0,69.0,a,Cumulative prefix of L4
+overall,progressive_prefix,,CLIP,74.38679245283019,0.7672923679621715,424,higher_is_better,70.0,79.0,a,Cumulative prefix of L4
+overall,progressive_prefix,,CLIP,83.91176470588235,0.7794720733574793,408,higher_is_better,80.0,89.0,a,Cumulative prefix of L4
+overall,progressive_prefix,,CLIP,94.3010752688172,0.7791326746184338,372,higher_is_better,90.0,99.0,a,Cumulative prefix of L4
+overall,progressive_prefix,,CLIP,104.78082191780823,0.7874836821670401,292,higher_is_better,100.0,109.0,a,Cumulative prefix of L4
+overall,progressive_prefix,,CLIP,114.29230769230769,0.7922995773645548,260,higher_is_better,110.0,119.0,a,Cumulative prefix of L4
+overall,progressive_prefix,,CLIP,124.28125,0.7897421449888498,256,higher_is_better,120.0,129.0,a,Cumulative prefix of L4
+overall,progressive_prefix,,CLIP,135.10526315789474,0.8085684399855765,228,higher_is_better,130.0,139.0,a,Cumulative prefix of L4
+overall,progressive_prefix,,CLIP,144.2325581395349,0.796185823720555,172,higher_is_better,140.0,149.0,a,Cumulative prefix of L4
+overall,progressive_prefix,,CLIP,154.32692307692307,0.7994949104121098,208,higher_is_better,150.0,159.0,a,Cumulative prefix of L4
+overall,progressive_prefix,,CLIP,164.10526315789474,0.8100355353794599,76,higher_is_better,160.0,169.0,a,Cumulative prefix of L4
+overall,progressive_prefix,,CLIP,172.9090909090909,0.8083298429846764,88,higher_is_better,170.0,179.0,a,Cumulative prefix of L4
+overall,progressive_prefix,,CLIP,181.125,0.7988195680081844,32,higher_is_better,180.0,189.0,a,Cumulative prefix of L4
+overall,progressive_prefix,,CLIP,193.22222222222223,0.7722356799576018,36,higher_is_better,190.0,199.0,a,Cumulative prefix of L4
+overall,progressive_prefix,,CLIP,202.0,0.8490623235702515,8,higher_is_better,200.0,209.0,a,Cumulative prefix of L4
+overall,progressive_prefix,,CLIP,215.0,0.7937671393156052,8,higher_is_better,210.0,219.0,a,Cumulative prefix of L4
+overall,progressive_prefix,,DINOv2,9.0,0.47148434072732925,4,higher_is_better,0.0,9.0,b,Cumulative prefix of L4
+overall,progressive_prefix,,DINOv2,15.738461538461538,0.4010311529344808,520,higher_is_better,10.0,19.0,b,Cumulative prefix of L4
+overall,progressive_prefix,,DINOv2,23.833333333333332,0.4350933182965188,384,higher_is_better,20.0,29.0,b,Cumulative prefix of L4
+overall,progressive_prefix,,DINOv2,34.59842519685039,0.46011559207975045,508,higher_is_better,30.0,39.0,b,Cumulative prefix of L4
+overall,progressive_prefix,,DINOv2,44.42342342342342,0.5013023985692443,444,higher_is_better,40.0,49.0,b,Cumulative prefix of L4
+overall,progressive_prefix,,DINOv2,54.44859813084112,0.5123247026387497,428,higher_is_better,50.0,59.0,b,Cumulative prefix of L4
+overall,progressive_prefix,,DINOv2,64.48571428571428,0.5439265091504369,420,higher_is_better,60.0,69.0,b,Cumulative prefix of L4
+overall,progressive_prefix,,DINOv2,74.38679245283019,0.548901738634087,424,higher_is_better,70.0,79.0,b,Cumulative prefix of L4
+overall,progressive_prefix,,DINOv2,83.91176470588235,0.5805505848325351,408,higher_is_better,80.0,89.0,b,Cumulative prefix of L4
+overall,progressive_prefix,,DINOv2,94.3010752688172,0.565710339955585,372,higher_is_better,90.0,99.0,b,Cumulative prefix of L4
+overall,progressive_prefix,,DINOv2,104.78082191780823,0.5760711285043253,292,higher_is_better,100.0,109.0,b,Cumulative prefix of L4
+overall,progressive_prefix,,DINOv2,114.29230769230769,0.6201656696888117,260,higher_is_better,110.0,119.0,b,Cumulative prefix of L4
+overall,progressive_prefix,,DINOv2,124.28125,0.6079609084990807,256,higher_is_better,120.0,129.0,b,Cumulative prefix of L4
+overall,progressive_prefix,,DINOv2,135.10526315789474,0.633398996175904,228,higher_is_better,130.0,139.0,b,Cumulative prefix of L4
+overall,progressive_prefix,,DINOv2,144.2325581395349,0.6286054374866707,172,higher_is_better,140.0,149.0,b,Cumulative prefix of L4
+overall,progressive_prefix,,DINOv2,154.32692307692307,0.6403042853165132,208,higher_is_better,150.0,159.0,b,Cumulative prefix of L4
+overall,progressive_prefix,,DINOv2,164.10526315789474,0.6635351392783617,76,higher_is_better,160.0,169.0,b,Cumulative prefix of L4
+overall,progressive_prefix,,DINOv2,172.9090909090909,0.6603551676327531,88,higher_is_better,170.0,179.0,b,Cumulative prefix of L4
+overall,progressive_prefix,,DINOv2,181.125,0.580859549343586,32,higher_is_better,180.0,189.0,b,Cumulative prefix of L4
+overall,progressive_prefix,,DINOv2,193.22222222222223,0.6461626721753014,36,higher_is_better,190.0,199.0,b,Cumulative prefix of L4
+overall,progressive_prefix,,DINOv2,202.0,0.6973503530025482,8,higher_is_better,200.0,209.0,b,Cumulative prefix of L4
+overall,progressive_prefix,,DINOv2,215.0,0.6205005496740341,8,higher_is_better,210.0,219.0,b,Cumulative prefix of L4
+overall,progressive_prefix,,LPIPS-Q,9.0,0.36319155991077423,4,higher_is_better,0.0,9.0,c,Cumulative prefix of L4
+overall,progressive_prefix,,LPIPS-Q,15.738461538461538,0.3199379976552266,520,higher_is_better,10.0,19.0,c,Cumulative prefix of L4
+overall,progressive_prefix,,LPIPS-Q,23.833333333333332,0.3290398851968348,384,higher_is_better,20.0,29.0,c,Cumulative prefix of L4
+overall,progressive_prefix,,LPIPS-Q,34.59842519685039,0.3399880631115493,508,higher_is_better,30.0,39.0,c,Cumulative prefix of L4
+overall,progressive_prefix,,LPIPS-Q,44.42342342342342,0.3456551482280095,444,higher_is_better,40.0,49.0,c,Cumulative prefix of L4
+overall,progressive_prefix,,LPIPS-Q,54.44859813084112,0.36679775978081697,428,higher_is_better,50.0,59.0,c,Cumulative prefix of L4
+overall,progressive_prefix,,LPIPS-Q,64.48571428571428,0.36071179189852304,420,higher_is_better,60.0,69.0,c,Cumulative prefix of L4
+overall,progressive_prefix,,LPIPS-Q,74.38679245283019,0.37798617105439025,424,higher_is_better,70.0,79.0,c,Cumulative prefix of L4
+overall,progressive_prefix,,LPIPS-Q,83.91176470588235,0.37725548161303296,408,higher_is_better,80.0,89.0,c,Cumulative prefix of L4
+overall,progressive_prefix,,LPIPS-Q,94.3010752688172,0.39089582379787197,372,higher_is_better,90.0,99.0,c,Cumulative prefix of L4
+overall,progressive_prefix,,LPIPS-Q,104.78082191780823,0.3949182002919994,292,higher_is_better,100.0,109.0,c,Cumulative prefix of L4
+overall,progressive_prefix,,LPIPS-Q,114.29230769230769,0.38928232284692615,260,higher_is_better,110.0,119.0,c,Cumulative prefix of L4
+overall,progressive_prefix,,LPIPS-Q,124.28125,0.41132581257261336,256,higher_is_better,120.0,129.0,c,Cumulative prefix of L4
+overall,progressive_prefix,,LPIPS-Q,135.10526315789474,0.39898014591451275,228,higher_is_better,130.0,139.0,c,Cumulative prefix of L4
+overall,progressive_prefix,,LPIPS-Q,144.2325581395349,0.410716482892979,172,higher_is_better,140.0,149.0,c,Cumulative prefix of L4
+overall,progressive_prefix,,LPIPS-Q,154.32692307692307,0.42576425336301327,208,higher_is_better,150.0,159.0,c,Cumulative prefix of L4
+overall,progressive_prefix,,LPIPS-Q,164.10526315789474,0.41947471585712937,76,higher_is_better,160.0,169.0,c,Cumulative prefix of L4
+overall,progressive_prefix,,LPIPS-Q,172.9090909090909,0.4196099598299373,88,higher_is_better,170.0,179.0,c,Cumulative prefix of L4
+overall,progressive_prefix,,LPIPS-Q,181.125,0.4504020242020488,32,higher_is_better,180.0,189.0,c,Cumulative prefix of L4
+overall,progressive_prefix,,LPIPS-Q,193.22222222222223,0.4313517030742433,36,higher_is_better,190.0,199.0,c,Cumulative prefix of L4
+overall,progressive_prefix,,LPIPS-Q,202.0,0.48603639751672745,8,higher_is_better,200.0,209.0,c,Cumulative prefix of L4
+overall,progressive_prefix,,LPIPS-Q,215.0,0.4399188198149204,8,higher_is_better,210.0,219.0,c,Cumulative prefix of L4

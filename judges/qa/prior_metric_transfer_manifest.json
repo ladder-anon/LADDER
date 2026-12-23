@@ -1,0 +1,46 @@
+{
+  "tasks": "external_refs/5bca921f0d9e9f0f3fa28833.csv",
+  "annotations": "external_refs/c5f8725edd72b5029a9eae31.csv",
+  "scores": "external_refs/8f71f59acae12b413535a63b.csv",
+  "tifa": "judges/qa/tifa_transfer_balanced_results.csv",
+  "joined_candidate_count": 480,
+  "human_task_count": 120,
+  "tifa_candidate_count": 480,
+  "tifa_protocol": {
+    "question_models": [
+      "lc/LongCat-2.0"
+    ],
+    "vqa_models": [
+      "combo/minimax-m3"
+    ],
+    "task_count": 120,
+    "questions_per_task": 10,
+    "valid_candidate_rows": 480,
+    "answer_position_counts": {
+      "0": 296,
+      "1": 299,
+      "2": 304,
+      "3": 301
+    }
+  },
+  "missing_score_paths": [],
+  "missing_annotations": [],
+  "inconsistent_object_set_task_count": 0,
+  "bootstrap_samples": 2000,
+  "bootstrap_seed": 20260724,
+  "pairwise_accuracy_tie_rule": "Metric ties against a strict human ordering receive 0.5 credit; tied maxima receive fractional top-one credit.",
+  "paired_difference_table": "external_refs/78079206faee1bc12ad25691.csv",
+  "direct_task_selection": "Thirty seed-42 references crossed with encoder-decoder pairs at the highest, one-third, two-thirds, and lowest positions of the descending mean-L4 calibrated-score ranking.",
+  "geneval_style_detector": {
+    "model": "IDEA-Research/grounding-dino-base",
+    "box_threshold": 0.3,
+    "text_threshold": 0.25,
+    "nms_threshold": 0.8,
+    "inventory": "De-duplicated Step-2 OBJECTS list for the task's source image and encoder."
+  },
+  "claim_boundaries": {
+    "tifa": "Task-specific description-fact recovery from DOCCI text without manual source-image answerability audit; not an official TIFA-v1.0 leaderboard score.",
+    "geneval": "Prompt-conditioned Grounding-DINO object-presence coverage only; excludes hallucination precision and official GenEval count, color, position, and attribution tasks.",
+    "image_regeneration": "Same-sample comparison of text-image and reference-image metrics on scorer-informed model pairs; absolute values are not compared across datasets or generators, and no general metric superiority is claimed."
+  }
+}

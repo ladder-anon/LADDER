@@ -1,0 +1,9 @@
+{
+  "model": "ollamacloud/minimax-m3",
+  "provider": "minimax_openai_compatible_chat",
+  "temperature": 0.0,
+  "max_tokens": 1000,
+  "system_prompt": "You are an impartial visual similarity judge. Compare generated candidate images against the reference image. Rank candidates only by overall visual similarity and information preservation relative to the reference. Do not reward generic aesthetic quality. The only legal candidate labels are A, B, C, and D.",
+  "user_prompt_template": "Reference image is provided first, followed by exactly four candidate images labeled A, B, C, and D. These labels are assigned by the surrounding prompt text, not by letters or text visible inside the images. You must rank only these four prompt labels. Never output E, F, G, H, image filenames, model names, or any other labels. Return strict JSON only: {\"ranking\": [\"A\", \"B\", \"C\", \"D\"], \"reason\": \"brief reason\"}. The ranking array must contain each of A, B, C, and D exactly once, ordered best to worst by visual similarity to the reference.",
+  "max_retries": 3
+}

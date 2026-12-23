@@ -1,0 +1,17 @@
+prompt_level,encoder_name,n,mean_words
+L1,doubao_chat_doubao-seed-2-0-mini-260428,500,7.606
+L2,doubao_chat_doubao-seed-2-0-mini-260428,500,23.12
+L3,doubao_chat_doubao-seed-2-0-mini-260428,500,54.634
+L4,doubao_chat_doubao-seed-2-0-mini-260428,500,145.05
+L1,internvl_chat_internvl,500,7.068
+L2,internvl_chat_internvl,500,18.596
+L3,internvl_chat_internvl,500,38.708
+L4,internvl_chat_internvl,500,81.878
+L1,openai_responses_gpt-5.4-mini,500,9.178
+L2,openai_responses_gpt-5.4-mini,500,29.406
+L3,openai_responses_gpt-5.4-mini,500,84.962
+L4,openai_responses_gpt-5.4-mini,500,163.734
+L1,qwen-vl_chat_qwen-vl,500,8.3
+L2,qwen-vl_chat_qwen-vl,500,24.54
+L3,qwen-vl_chat_qwen-vl,500,50.228
+L4,qwen-vl_chat_qwen-vl,500,93.144

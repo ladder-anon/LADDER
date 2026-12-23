@@ -1,0 +1,9 @@
+{
+  "docci_generation_span_min": 276.7,
+  "b_generation_span_min": 330.4,
+  "metric_scoring_elapsed_min": 12.2,
+  "generation_retry_attempts_docci": 0,
+  "generation_retry_attempts_b": 0,
+  "image_integrity_errors": 0,
+  "timing_note": "Generation spans are first-to-last new PNG modification times; scoring time and retry counts are from the completed run logs."
+}

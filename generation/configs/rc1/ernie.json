@@ -1,0 +1,26 @@
+{
+  "size": [
+    1024,
+    1024
+  ],
+  "prompt_node": "88:67",
+  "historical_example": "external_images/9bfaf14a72ce26b06a95074d.png",
+  "name": "ERNIE-Image-Turbo",
+  "workflow": "generation/workflows/ernie.json",
+  "source_workflow": "generation/configs/ernie.json",
+  "weights": {
+    "ernie-image-turbo.safetensors": "external_refs/0db72fb31a17cc619fcddfae.safetensors",
+    "ministral-3-3b.safetensors": "external_refs/a8d63c05e0df84d0049cfb65.safetensors",
+    "flux2-vae.safetensors": "external_refs/ec91846e66cb5deec5ae0b23.safetensors",
+    "ernie-image-prompt-enhancer.safetensors": "external_refs/7e6bb24445b52caed6369689.safetensors"
+  },
+  "sampling": {
+    "steps": 8,
+    "cfg": 1.0,
+    "sampler_name": "euler",
+    "scheduler": "simple"
+  },
+  "seed": 2026,
+  "output_format": "PNG",
+  "historic_seconds_per_image": 11.069497596043378
+}

@@ -1,0 +1,16 @@
+scope,ladder_level,metric_name,metric_direction,valid_pair_count,valid_source_image_count,total_possible_pairs,out_of_range_count,insufficient_prefix_count,non_unique_word_count,failed_metric_count,coverage_rate
+overall,L1,CLIP,higher_is_better,0,0,800,800,0,0,0,0.0
+overall,L1,DINOv2,higher_is_better,0,0,800,800,0,0,0,0.0
+overall,L1,LPIPS-Q,higher_is_better,0,0,800,800,0,0,0,0.0
+overall,L1-L3,CLIP,higher_is_better,1444,50,2400,956,0,0,0,0.6016666666666667
+overall,L1-L3,DINOv2,higher_is_better,1444,50,2400,956,0,0,0,0.6016666666666667
+overall,L1-L3,LPIPS-Q,higher_is_better,1444,50,2400,956,0,0,0,0.6016666666666667
+overall,L2,CLIP,higher_is_better,648,50,800,152,0,0,0,0.81
+overall,L2,DINOv2,higher_is_better,648,50,800,152,0,0,0,0.81
+overall,L2,LPIPS-Q,higher_is_better,648,50,800,152,0,0,0,0.81
+overall,L3,CLIP,higher_is_better,796,50,800,4,0,0,0,0.995
+overall,L3,DINOv2,higher_is_better,796,50,800,4,0,0,0,0.995
+overall,L3,LPIPS-Q,higher_is_better,796,50,800,4,0,0,0,0.995
+overall,L4,CLIP,higher_is_better,800,50,800,0,0,0,0,1.0
+overall,L4,DINOv2,higher_is_better,800,50,800,0,0,0,0,1.0
+overall,L4,LPIPS-Q,higher_is_better,800,50,800,0,0,0,0,1.0

@@ -1,0 +1,37 @@
+contrast,metric,point,low,high,images,bootstrap,evidentiary_scope
+DOCCI−RC1 L3,CLIP,-0.00761638842523098,-0.019651654949411748,0.0046004808787256475,50,2000,descriptive only; environment equivalence not verified
+DOCCI−RC1 L3,DINOv2,0.009999971538782113,-0.018048982055857785,0.03545290772337465,50,2000,descriptive only; environment equivalence not verified
+DOCCI−RC1 L3,LPIPS-Q,-0.011581199653446686,-0.02115009912010283,-0.0021577519187703877,50,2000,descriptive only; environment equivalence not verified
+"RC1 minus Table 4 same-batch L3, ernie",CLIP,0.0,0.0,0.0,50,2000,descriptive only; environment equivalence not verified
+"RC1 minus Table 4 same-batch L3, ernie",DINOv2,0.0,0.0,0.0,50,2000,descriptive only; environment equivalence not verified
+"RC1 minus Table 4 same-batch L3, ernie",LPIPS-Q,7.45058059484216e-10,-2.8312206277417847e-09,4.470348357340712e-09,50,2000,descriptive only; environment equivalence not verified
+"RC1 minus Table 4 same-batch L3, flux",CLIP,0.0,0.0,0.0,50,2000,descriptive only; environment equivalence not verified
+"RC1 minus Table 4 same-batch L3, flux",DINOv2,0.0,0.0,0.0,50,2000,descriptive only; environment equivalence not verified
+"RC1 minus Table 4 same-batch L3, flux",LPIPS-Q,-1.192092893842478e-09,-4.768371579810804e-09,2.3841857932499487e-09,50,2000,descriptive only; environment equivalence not verified
+"RC1 minus Table 4 same-batch L3, qwen",CLIP,0.0016682082414627081,-0.0004287409186363215,0.003817348890006543,50,2000,descriptive only; environment equivalence not verified
+"RC1 minus Table 4 same-batch L3, qwen",DINOv2,0.0007020091637969017,-0.0023783374596387154,0.003465513930656014,50,2000,descriptive only; environment equivalence not verified
+"RC1 minus Table 4 same-batch L3, qwen",LPIPS-Q,-0.0006696188449859626,-0.001431845761835577,0.00016605843231081702,50,2000,descriptive only; environment equivalence not verified
+"RC1 minus Table 4 same-batch L3, zimage",CLIP,0.0,0.0,0.0,50,2000,descriptive only; environment equivalence not verified
+"RC1 minus Table 4 same-batch L3, zimage",DINOv2,0.0,0.0,0.0,50,2000,descriptive only; environment equivalence not verified
+"RC1 minus Table 4 same-batch L3, zimage",LPIPS-Q,7.450580608026059e-10,-3.2782554618276947e-09,4.91738319507995e-09,50,2000,descriptive only; environment equivalence not verified
+"RC1 minus Table 4 same-batch L3, pooled",CLIP,0.00041705206036567703,-0.00010718522965908038,0.0009543372225016358,50,2000,descriptive only; environment equivalence not verified
+"RC1 minus Table 4 same-batch L3, pooled",DINOv2,0.00017550229094922542,-0.0005945843649096789,0.0008663784826640035,50,2000,descriptive only; environment equivalence not verified
+"RC1 minus Table 4 same-batch L3, pooled",LPIPS-Q,-0.00016740463674068404,-0.0003579608015716076,4.151446092873823e-05,50,2000,descriptive only; environment equivalence not verified
+DOCCI−RC1 L4,CLIP,-0.021495413780212403,-0.03319313203729689,-0.010211851108819269,50,2000,descriptive only; environment equivalence not verified
+DOCCI−RC1 L4,DINOv2,-0.026661212295293814,-0.05392941412189976,-0.003229752600193031,50,2000,descriptive only; environment equivalence not verified
+DOCCI−RC1 L4,LPIPS-Q,-0.025058382749557514,-0.03514070791099221,-0.01499760515987874,50,2000,descriptive only; environment equivalence not verified
+"RC1 minus Table 4 same-batch L4, ernie",CLIP,0.0,0.0,0.0,50,2000,descriptive only; environment equivalence not verified
+"RC1 minus Table 4 same-batch L4, ernie",DINOv2,0.0,0.0,0.0,50,2000,descriptive only; environment equivalence not verified
+"RC1 minus Table 4 same-batch L4, ernie",LPIPS-Q,-1.1920928950914789e-09,-4.768371581493486e-09,2.3841857924103426e-09,50,2000,descriptive only; environment equivalence not verified
+"RC1 minus Table 4 same-batch L4, flux",CLIP,0.0,0.0,0.0,50,2000,descriptive only; environment equivalence not verified
+"RC1 minus Table 4 same-batch L4, flux",DINOv2,0.0,0.0,0.0,50,2000,descriptive only; environment equivalence not verified
+"RC1 minus Table 4 same-batch L4, flux",LPIPS-Q,5.960464490029071e-10,-3.2782554603080775e-09,4.176050427538693e-09,50,2000,descriptive only; environment equivalence not verified
+"RC1 minus Table 4 same-batch L4, qwen",CLIP,-0.0004864710569381697,-0.0022669098302721957,0.0014249302670359637,50,2000,descriptive only; environment equivalence not verified
+"RC1 minus Table 4 same-batch L4, qwen",DINOv2,-0.0016904663294553762,-0.004333178889006375,0.0007797452323138728,50,2000,descriptive only; environment equivalence not verified
+"RC1 minus Table 4 same-batch L4, qwen",LPIPS-Q,0.0004856786131858846,-0.00044850546494126537,0.0013910754285752797,50,2000,descriptive only; environment equivalence not verified
+"RC1 minus Table 4 same-batch L4, zimage",CLIP,0.0,0.0,0.0,50,2000,descriptive only; environment equivalence not verified
+"RC1 minus Table 4 same-batch L4, zimage",DINOv2,0.0,0.0,0.0,50,2000,descriptive only; environment equivalence not verified
+"RC1 minus Table 4 same-batch L4, zimage",LPIPS-Q,-1.3411045072728166e-09,-5.364418027784152e-09,2.53319740285262e-09,50,2000,descriptive only; environment equivalence not verified
+"RC1 minus Table 4 same-batch L4, pooled",CLIP,-0.00012161776423454243,-0.0005667274575680489,0.0003562325667589909,50,2000,descriptive only; environment equivalence not verified
+"RC1 minus Table 4 same-batch L4, pooled",DINOv2,-0.00042261658236384406,-0.0010832947222515937,0.0001949363080784682,50,2000,descriptive only; environment equivalence not verified
+"RC1 minus Table 4 same-batch L4, pooled",LPIPS-Q,0.00012141916900873281,-0.00011212558764964324,0.0003477676352486024,50,2000,descriptive only; environment equivalence not verified

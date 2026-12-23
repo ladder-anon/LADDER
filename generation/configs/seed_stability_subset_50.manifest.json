@@ -1,0 +1,117 @@
+{
+  "experiment": "l1_l4_seed_stability",
+  "original_generation_seed": 2026,
+  "new_generation_seeds": [
+    2027,
+    2028
+  ],
+  "prompt_levels": [
+    "L1",
+    "L4"
+  ],
+  "decoders": [
+    "zimage",
+    "flux",
+    "qwen",
+    "ernie"
+  ],
+  "repeat_group": "seed_repeats",
+  "subset_selection": "random_without_replacement_from_complete_prompt_intersection",
+  "subset_seed": 20260725,
+  "subset_size": 50,
+  "common_pool_size": 500,
+  "subset_file": "external_refs/60efe67b93519bd61586aeac.txt",
+  "subset_sha256": "f10a718cd86828e530a4678906c5bdd2d15275cede0412416abba3766ba6b6b2",
+  "selected_image_ids": [
+    "qual_dev_00040",
+    "qual_dev_00099",
+    "test_00475",
+    "test_00488",
+    "test_00573",
+    "test_01326",
+    "test_01448",
+    "test_02078",
+    "test_02714",
+    "test_03110",
+    "test_03616",
+    "test_03733",
+    "test_03788",
+    "test_03849",
+    "test_04043",
+    "test_04299",
+    "test_04519",
+    "test_04616",
+    "train_00535",
+    "train_01161",
+    "train_01255",
+    "train_01712",
+    "train_01779",
+    "train_02705",
+    "train_02870",
+    "train_02972",
+    "train_03449",
+    "train_04098",
+    "train_04137",
+    "train_04225",
+    "train_04614",
+    "train_04967",
+    "train_05307",
+    "train_05826",
+    "train_06028",
+    "train_06284",
+    "train_06817",
+    "train_07467",
+    "train_07600",
+    "train_07632",
+    "train_07859",
+    "train_08036",
+    "train_08423",
+    "train_08580",
+    "train_08910",
+    "train_08936",
+    "train_09019",
+    "train_09247",
+    "train_09547",
+    "train_09646"
+  ],
+  "config_path": "generation/configs/config.json",
+  "config_sha256": "3638ef17763439c04d3d35b2f1974442db3062ab3bf567e6582134bcef549c84",
+  "caption_sources": [
+    {
+      "name": "internvl_chat_internvl",
+      "path": "descriptions/objects/internvl_chat_internvl.jsonl",
+      "sha256": "8722673760d374d87ab3623ca25e23824d685fbf16a8841ca0e76004f8c7a83c",
+      "level_counts": {
+        "L1": 500,
+        "L4": 500
+      }
+    },
+    {
+      "name": "openai_responses_gpt-5.4-mini",
+      "path": "descriptions/objects/openai_responses_gpt-5.4-mini.jsonl",
+      "sha256": "fe78b2831c1d855944e4d466181ac167ac8416d91ac76541cb2e83ea634068ff",
+      "level_counts": {
+        "L1": 500,
+        "L4": 500
+      }
+    },
+    {
+      "name": "doubao_chat_doubao-seed-2-0-mini-260428",
+      "path": "descriptions/objects/doubao_chat_doubao-seed-2-0-mini-260428.jsonl",
+      "sha256": "83e68cb1dafd01429ebd0f57c3d0bf4e8c7102e9c93565872edca12e84a3d9e7",
+      "level_counts": {
+        "L1": 500,
+        "L4": 500
+      }
+    },
+    {
+      "name": "qwen-vl_chat_qwen-vl",
+      "path": "descriptions/objects/qwen-vl_chat_qwen-vl.jsonl",
+      "sha256": "2b2adda61937277fac4d7d04c78b61cee58c2128511d5c1046cc90af5e7d1710",
+      "level_counts": {
+        "L1": 500,
+        "L4": 500
+      }
+    }
+  ]
+}

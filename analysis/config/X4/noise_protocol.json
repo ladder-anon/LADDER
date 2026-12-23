@@ -1,0 +1,27 @@
+{
+  "scope": "X4 noise simulation. B0-S9 follow the original construction; S10a and S10b are separate diagnostics.",
+  "simulation_seed": 0,
+  "replicates": 1000,
+  "batch": 20,
+  "diagnostic_floor": 0.000001,
+  "historical_shape": "Within each metric and encoder-decoder combination, use the four observed level means, subtract the L1 mean, and divide by the L4-minus-L1 mean gap.",
+  "historical_amplitude": "For each scenario, retain the historical denoising estimator: center each observed endpoint gap at the combination mean gap, scale the centered deviation by sqrt(max(s_obs^2 - (s1^2+s4^2-2*rho*s1*s4),0)/s_obs^2), then add back the mean gap. No sign restriction or truncation of individual amplitudes in B0-S9.",
+  "scenarios": {
+    "B0": "pair endpoint SDs and rho, linearly interpolate SD by level index, equicorrelation",
+    "S1": "B0 with 0.5*rho",
+    "S2": "B0 with min(1.5*rho,0.95), matching historical code",
+    "S3": "B0 with rho=0",
+    "S4": "B0 with all four SDs equal to mean of the two pair endpoint SDs",
+    "S5": "use globally pooled endpoint SDs and rho by metric; linear SD and equicorrelation",
+    "S6": "B0 with both middle SDs equal to the smaller pair endpoint SD",
+    "S7": "B0 with both middle SDs equal to the larger pair endpoint SD",
+    "S8": "B0 linear SD; AR(1) with r=cbrt(rho_end)",
+    "S9": "S6 SD; AR(1) as in S8"
+  },
+  "ar1_negative_rule": "If any original pair rho is negative in a metric, all pairs for that metric use its globally pooled nonnegative endpoint rho in S8/S9, with no pairwise zero clipping. Matched equicorrelation controls use identical endpoint rho, SD and latent trajectories; only correlation structure changes.",
+  "S10a_pos_floor": "Replace B0 latent amplitude Δ<=0 with +1e-6, leave all other amplitudes unchanged.",
+  "S10b_abs_amp": "Replace B0 latent amplitude Δ<=0 with max(abs(Δ),1e-6), leave all other amplitudes unchanged.",
+  "strict_shape_rule": "Where the historical B0 shapes fail the all-strict check, both diagnostic settings use the same four equally spaced level weights [0,1/3,2/3,1] for the entire affected metric. Report affected trajectories. Otherwise both retain historical weights. Verify all three adjacent latent increments for all 8000 trajectories separately in each metric and diagnostic setting.",
+  "common_noise": "Reproduce historical batch-wise RNG calls. Save the transformed float64 B0 noise per metric as NPY [1000,16,500,4] in outputs, then read the same immutable file for B0, S10a, S10b. For all other settings use the exact same standard-normal draws, transformed by the setting's covariance.",
+  "reporting": "Simulated mean and 2.5/97.5 percentiles of the 1000 simulated rates, E=(1-M_sim)/(1-M_obs), no capping, report all three adjacent rates and L4>L1."
+}

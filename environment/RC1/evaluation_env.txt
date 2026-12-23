@@ -1,0 +1,7 @@
+python: external_refs/8da1c7e99ff2bc6f09501e06 3.10.20 | packaged by conda-forge | (main, Mar  5 2026, 16:42:22) [GCC 14.3.0]
+torch: 2.6.0+cu124 CUDA: 12.4 available: True
+torchvision: 0.21.0+cu124 transformers: 5.9.0 Pillow: 12.2.0 LPIPS: external_refs/8b34c74ef1e6a6e237b77571.py
+Source: step6-evaluate/README_step6.md uses docciForclip; analysis/length_content_controls.py:273–300 reuses the same metric classes.
+RGB inputs; CLIP ViT-L/14 FP16/autocast, processor bicubic shortest edge 224, center crop 224 and native CLIP normalization; cosine of L2-normalized image embeddings.
+DINOv2-base FP16/autocast, PIL resize to 224x224 followed by native processor resize/crop/normalization; cosine of L2-normalized image embeddings.
+LPIPS AlexNet v0.1, RGB resized 224x224, tensor scale [-1,1]; report 1 - LPIPS exactly once.

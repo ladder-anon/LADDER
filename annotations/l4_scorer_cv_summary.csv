@@ -1,0 +1,2 @@
+model_name,feature_set,feature_count,task_count,image_count,pairwise_preference_count,cv_mean_learned_test_pairwise_accuracy,cv_mean_learned_test_srcc,cv_mean_learned_test_kendall_tau,cv_mean_learned_test_top1,train_pairwise_accuracy,train_mean_srcc,train_mean_kendall_tau,train_top1_agreement,output_model
+l4_regularized_pairwise_scorer,all,15,1200,100,7200,0.69250000,0.45450000,0.38500000,0.46500000,0.69555556,0.46050000,0.39111111,0.46666667,external_refs/6d10320912561522ee151c9c.json

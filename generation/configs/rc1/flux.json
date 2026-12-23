@@ -1,0 +1,26 @@
+{
+  "size": [
+    1024,
+    1024
+  ],
+  "prompt_node": "6",
+  "historical_example": "external_images/8b76e0a8f319318217402726.png",
+  "name": "FLUX.1-schnell",
+  "workflow": "generation/workflows/flux.json",
+  "source_workflow": "external_refs/d68edf176aa611dc5df12278.json",
+  "weights": {
+    "flux1-schnell.safetensors": "external_refs/439b31eadbbb1b614dc34d7e.safetensors",
+    "clip_l.safetensors": "external_refs/9827e8651779dbbf17807b9b.safetensors",
+    "t5xxl_fp16.safetensors": "external_refs/4993cc7d1ff3d55c11a8758a.safetensors",
+    "ae.safetensors": "external_refs/c86ea647d7f76452a1bf25eb.safetensors"
+  },
+  "sampling": {
+    "guidance": 1.0,
+    "sampler_name": "euler",
+    "scheduler": "simple",
+    "steps": 4
+  },
+  "seed": 2026,
+  "output_format": "PNG",
+  "historic_seconds_per_image": 7.05545546097031
+}

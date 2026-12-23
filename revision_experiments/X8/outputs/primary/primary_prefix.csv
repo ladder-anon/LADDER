@@ -1,0 +1,41 @@
+source,describer,group,eligible,retained,rate
+test_01448,Doubao Seed 2.0 mini,P1_L4,5,5,1.0
+test_01448,InternVL2.5-38B,P1_L4,9,9,1.0
+test_01448,GPT-5.4-mini,P1_L4,5,5,1.0
+test_01448,Qwen2.5-VL-72B,P1_L4,9,9,1.0
+test_02078,Doubao Seed 2.0 mini,P1_L4,6,6,1.0
+test_02078,InternVL2.5-38B,P1_L4,5,5,1.0
+test_02078,GPT-5.4-mini,P1_L4,6,6,1.0
+test_02078,Qwen2.5-VL-72B,P1_L4,3,2,0.6666666666666666
+test_04043,Doubao Seed 2.0 mini,P1_L4,4,4,1.0
+test_04043,InternVL2.5-38B,P1_L4,10,10,1.0
+test_04043,GPT-5.4-mini,P1_L4,7,7,1.0
+test_04043,Qwen2.5-VL-72B,P1_L4,8,7,0.875
+train_01255,Doubao Seed 2.0 mini,P1_L4,8,8,1.0
+train_01255,InternVL2.5-38B,P1_L4,9,9,1.0
+train_01255,GPT-5.4-mini,P1_L4,7,7,1.0
+train_01255,Qwen2.5-VL-72B,P1_L4,9,9,1.0
+train_05307,Doubao Seed 2.0 mini,P1_L4,4,3,0.75
+train_05307,InternVL2.5-38B,P1_L4,3,3,1.0
+train_05307,GPT-5.4-mini,P1_L4,5,4,0.8
+train_05307,Qwen2.5-VL-72B,P1_L4,6,5,0.8333333333333334
+train_06284,Doubao Seed 2.0 mini,P1_L4,5,5,1.0
+train_06284,InternVL2.5-38B,P1_L4,6,6,1.0
+train_06284,GPT-5.4-mini,P1_L4,5,5,1.0
+train_06284,Qwen2.5-VL-72B,P1_L4,8,8,1.0
+train_07600,Doubao Seed 2.0 mini,P1_L4,4,4,1.0
+train_07600,InternVL2.5-38B,P1_L4,5,5,1.0
+train_07600,GPT-5.4-mini,P1_L4,6,6,1.0
+train_07600,Qwen2.5-VL-72B,P1_L4,7,6,0.8571428571428571
+train_07632,Doubao Seed 2.0 mini,P1_L4,2,2,1.0
+train_07632,InternVL2.5-38B,P1_L4,5,5,1.0
+train_07632,GPT-5.4-mini,P1_L4,9,9,1.0
+train_07632,Qwen2.5-VL-72B,P1_L4,9,8,0.8888888888888888
+train_08036,Doubao Seed 2.0 mini,P1_L4,11,11,1.0
+train_08036,InternVL2.5-38B,P1_L4,6,6,1.0
+train_08036,GPT-5.4-mini,P1_L4,7,7,1.0
+train_08036,Qwen2.5-VL-72B,P1_L4,2,2,1.0
+train_09247,Doubao Seed 2.0 mini,P1_L4,5,4,0.8
+train_09247,InternVL2.5-38B,P1_L4,6,6,1.0
+train_09247,GPT-5.4-mini,P1_L4,6,6,1.0
+train_09247,Qwen2.5-VL-72B,P1_L4,5,5,1.0
